@@ -38,7 +38,10 @@ finsight-ai/
 ├── data/
 │   ├── raw/          # downloaded PDFs
 │   ├── processed/    # extracted text and chunks
+│   ├── reports.json  # report URLs and SHA-256 checksums
 │   └── sources.md    # list of reports and where to download them
+├── scripts/
+│   └── download_reports.py  # downloads and verifies the reports
 ├── src/finsight/     # application code
 ├── tests/
 ├── pyproject.toml
@@ -58,7 +61,13 @@ pip install -r requirements.txt
 pytest
 ```
 
-Then download the reports listed in `data/sources.md` into `data/raw/`.
+Then download the annual reports (8 PDFs, about 128 MB) into `data/raw/`:
+
+```bash
+python scripts/download_reports.py
+```
+
+The reports are listed in `data/sources.md`.
 
 ## Evaluation results
 
