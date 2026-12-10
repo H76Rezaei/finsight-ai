@@ -40,6 +40,8 @@ finsight-ai/
 │   ├── processed/    # extracted text and chunks
 │   ├── reports.json  # report URLs and SHA-256 checksums
 │   └── sources.md    # list of reports and where to download them
+├── eval/
+│   └── questions.md  # initial benchmark questions
 ├── scripts/
 │   └── download_reports.py  # downloads and verifies the reports
 ├── src/finsight/     # application code
