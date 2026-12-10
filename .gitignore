@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Data: PDFs and generated files stay local; data/sources.md lists where to download them
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Vector stores
+chroma_db/
+*.faiss
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
