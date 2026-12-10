@@ -1,0 +1,74 @@
+[
+  {
+    "company": "Deutsche Bank",
+    "fiscal_year": 2024,
+    "file": "deutsche_bank_2024_annual_report.pdf",
+    "url": "https://investor-relations.db.com/files/documents/other-presentations-and-events/2024/Annual-Report-2024.pdf",
+    "pages": 737,
+    "bytes": 20964348,
+    "sha256": "f5fc5d8a69443d9bad8feea6c13241f8a66e335c1ff91030fa4368f5048ea74b"
+  },
+  {
+    "company": "Deutsche Bank",
+    "fiscal_year": 2023,
+    "file": "deutsche_bank_2023_annual_report.pdf",
+    "url": "https://investor-relations.db.com/files/documents/annual-reports/2024/Annual-Report-2023.pdf",
+    "pages": 515,
+    "bytes": 9713834,
+    "sha256": "8e1d4eee97b0b4fe6ebdbb6890dc9d1dee1823a89ab2c59eccdb241ff0d244aa"
+  },
+  {
+    "company": "Commerzbank",
+    "fiscal_year": 2024,
+    "file": "commerzbank_2024_annual_report.pdf",
+    "url": "https://irpages2.eqs.com/download/companies/commerzbank/Annual%20Reports/Commerzbank_Group_Annual_Report_2024.pdf",
+    "pages": 548,
+    "bytes": 5733925,
+    "sha256": "75b73cc832ba67fa6ca5a8bc23ae7ffc9ea9856fc625d9146796ac7d68d94d2e"
+  },
+  {
+    "company": "Commerzbank",
+    "fiscal_year": 2023,
+    "file": "commerzbank_2023_annual_report.pdf",
+    "url": "https://ir-api.eqs.com/media/document/465882c6-f153-48db-bdb0-5e45dba25056/assets/Commerzbank%20Group_Annual%20Report%202023.pdf",
+    "pages": 428,
+    "bytes": 4913069,
+    "sha256": "83bf6862d0b49f920fe6a39bf5d11e12443ed7fde4834bf0c0ea3059fbb494ee"
+  },
+  {
+    "company": "ING Groep",
+    "fiscal_year": 2024,
+    "file": "ing_2024_annual_report.pdf",
+    "url": "https://ing.com/binaries/content/assets/documents/files/2024-ing-groep-nv-annual-report.pdf",
+    "pages": 446,
+    "bytes": 29170505,
+    "sha256": "4803baedf16798c3c6999acc7fe95732f0c66a4fadc2bec1bae8b43b7fb49bfd"
+  },
+  {
+    "company": "ING Groep",
+    "fiscal_year": 2023,
+    "file": "ing_2023_annual_report.pdf",
+    "url": "https://ing.com/binaries/content/assets/documents/files/2023-ing-groep-nv-annual-report.pdf",
+    "pages": 401,
+    "bytes": 32631757,
+    "sha256": "4aa764b085736ddeab3094f22a4f34a6df4b3581c88d443c3633638307ff5c61"
+  },
+  {
+    "company": "DZ BANK Group",
+    "fiscal_year": 2024,
+    "file": "dz_bank_2024_annual_report.pdf",
+    "url": "https://annualreport.dzbank.com/sites/default/files/2026-03/DZBANK_Group_AR2024.pdf",
+    "pages": 762,
+    "bytes": 16755142,
+    "sha256": "aac7910dd9187eb81cfcce3332ab34c15b72e42dd0f3b73dbf1c2424d48bea12"
+  },
+  {
+    "company": "DZ BANK Group",
+    "fiscal_year": 2023,
+    "file": "dz_bank_2023_annual_report.pdf",
+    "url": "https://annualreport.dzbank.com/sites/default/files/2024-03/DZBANK_Group_AR2023.pdf",
+    "pages": 430,
+    "bytes": 7465868,
+    "sha256": "2a479fc5de444cf56198048cdca306d0cc3d669a28defa91247b14d179a4c9c1"
+  }
+]
