@@ -36,8 +36,8 @@ question
 ```
 finsight-ai/
 ├── data/
-│   ├── raw/          # downloaded PDFs (not committed)
-│   ├── processed/    # extracted text and chunks (not committed)
+│   ├── raw/          # downloaded PDFs
+│   ├── processed/    # extracted text and chunks
 │   └── sources.md    # list of reports and where to download them
 ├── src/finsight/     # application code
 ├── tests/
