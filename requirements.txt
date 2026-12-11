@@ -1,3 +1,4 @@
 # Dependencies are added phase by phase as each step needs them.
 python-dotenv>=1.0
 pytest>=8.0
+pymupdf>=1.24  # PDF text extraction with positions (AGPL-3.0)
