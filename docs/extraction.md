@@ -81,6 +81,11 @@ left column, then the right). Pull quotes and navigation come at the end of the 
 not where they sit visually. DB 2024 has 57 double-width pages (p. 309, 310, 421, 672–725: wide tables), not checked
 in detail.
 
+**7. Charts and images.** Image blocks are dropped, so anything shown only in a picture is lost. 168 of 4,267 pages
+have an image covering more than 5% of the page (ING 2023: 42, DB 2024: 41, DZ 2024: 5); how many are charts rather
+than photos is not checked yet. Charts drawn as vector graphics do have their labels and values extracted, but as loose
+text without the link between a value and its bar or year.
+
 Not checked: every page. The notes above come from the pages listed and from counts over the whole corpus.
 
 ## Left for chunking (task 5)
