@@ -1,0 +1,33 @@
+# ing2024_p28  page=28  table bbox=[37.48, 70.92, 526.64, 386.11]  21x4
+cells with a box: 73/73
+PyMuPDF lines on page: 133, outside the table: 60
+
+## column names
+Consolidated results
+2024
+2023
+Change
+
+## first 5 row texts
+Profit or loss (in EUR million)
+Net interest income | 2024: 15,023; 2023: 15,976; Change: -6%
+Net fee and commission income | 2024: 4,008; 2023: 3,595; Change: 11%
+Total Investment and other income | 2024: 3,584; 2023: 3,005; Change: 19 %
+Total income | 2024: 22,615; 2023: 22,575; Change: 0%
+
+## ordinary text left outside the table
+1 / Net result reflects the net result attributable to shareholders of the parent. / 2 / For a reconciliation of net core lending growth to customer lending growth, and of net core deposits growth to customer deposits / growth, see the appendix 'Alternative performance measures'. / 3 / Net result divided by average IFRS-EU shareholders' equity excluding reserved profits not included in CET1 capital.
+Total income
+Total income rose to a record €22,615 million. This was supported by continued growth of our customer / base, double-digit growth in fee income and sharply increased lending and deposit volumes.
+We recorded outstanding commercial growth in 2024. Net core lending growth (which is the increase in / customer lending adjusted for currency impacts and excluding Treasury and the run-off portfolios) was / €27.7 billion. We were particularly successful in increasing our residential mortgages portfolio, by €18.9 / billion, spread across all our retail countries. In addition, we also grew our consumer lending and business / lending books (by €6.9 billion in total). And we recorded a net growth in Wholesale Banking of €1.8 billion, / while we continued to optimise our capital usage.
+Net core deposits growth (which excludes FX impacts and movements in Treasury deposits) was a record / €47.4 billion in 2024, with strong contributions from both Retail Banking and Wholesale Banking. At the end / of 2024, 68% of our balance sheet was funded by customer deposits.
+Net interest income (NII) from lending and liabilities held up well; however, total NII declined 6.0% to €15,023 / million due to lower NII in Financial Markets and Treasury. Lending NII rose by €139 million, reflecting volume / growth at a stabilising margin. Liability NII declined by €318 million as deposit growth could not entirely / offset the impact of normalising margins. Financial Markets NII was €494 million more negative than in 2023 / as higher interest rates led to an increase in funding costs. This impacted NII while the income from related / positions is reflected in other income due to accounting asymmetry. NII in Treasury dropped by €335 million, / primarily impacted by the ECB’s adjustment in September 2023 of the remuneration on the minimum / reserve requirements to zero basis points as well as by less favourable conditions in the money markets. / Other NII included a one-off income of €70 million in Wholesale Banking and a €-39 million impact from the / Polish mortgage moratorium. The net interest margin was 1.45% in 2024, which is 11 basis points lower than / in 2023, mainly due to a lower NII in Financial Markets and Treasury.
+Net fee and commission income strongly increased, in line with our ambition to diversify our income, and / was up 11% to over €4 billion. Fee income from retail investment products was significantly up, reflecting an / increase in accounts, in assets under management and customer trading activity. Daily banking fees rose on / the back of strong growth in the number of customers and an updated pricing for payment packages. The / increase in fee income for Wholesale Banking was mainly attributable to a higher income from Capital / Markets issuance.
+Total investment and other income increased 19% to €3,584 million. This was mainly due to the positive / effect of accounting asymmetry in Financial Markets, as well as to a smaller IAS 29 impact (reflecting lower / inflation in Türkiye). Furthermore, in 2024 we recorded €77 million as our share in the one-off profit of an / associate in Belgium and a €53 million receivable (recorded in the Corporate Line) related to a prior / insolvency of a financial institution in the Netherlands.
+Contents / ING at a glance / Strategy, business model / and value creation
+Our financial performance / Our leadership and / corporate governance
+Sustainability Statement / Capital management / Risk management / Consolidated / financial statements
+Parent company / financial statements
+Other information / and appendices
+> Our financial performance
+ING Group Annual Report 2024 / 28

@@ -1,0 +1,21 @@
+# cbk2024_p494  page=494  table bbox=[41.47, 134.98, 541.42, 568.09]  25x5
+cells with a box: 125/125
+PyMuPDF lines on page: 137, outside the table: 3
+
+## column names
+2024 Ι €m
+Private and Small Business Customers
+Corporate Clients
+Others and Consolidation
+Group
+
+## first 5 row texts
+Net interest income | Private and Small Business Customers: 4,765; Corporate Clients: 2,670; Others and Consolidation: 896; Group: 8,331
+Dividend income | Private and Small Business Customers: 37; Corporate Clients: 4; Others and Consolidation: 3; Group: 44
+Risk result | Private and Small Business Customers: - 166; Corporate Clients: - 564; Others and Consolidation: - 14; Group: - 743
+Net commission income | Private and Small Business Customers: 2,313; Corporate Clients: 1,379; Others and Consolidation: - 54; Group: 3,638
+Net income from financial assets and liabilities measured at fair value through profit or loss | Private and Small Business Customers: - 28; Corporate Clients: 637; Others and Consolidation: - 654; Group: - 46
+
+## ordinary text left outside the table
+492 / Commerzbank Annual Report 2024
+1 Average CET1 capital. Reconciliation carried out in Others and Consolidation.

@@ -1,0 +1,29 @@
+# db2024_p44  page=44  table bbox=[62.28, 192.98, 533.03, 536.46]  25x8
+cells with a box: 195/195
+PyMuPDF lines on page: 219, outside the table: 12
+
+## column names
+in € m. - (unless stated otherwise)
+2024
+2023
+2022
+2024 increase (decrease) from 2023 - in € m.
+2024 increase (decrease) from 2023 - in %
+2023 increase (decrease) from 2022 - in € m.
+2023 increase (decrease) from 2022 - in %
+
+## first 5 row texts
+Net interest income | 2024: 13,065; 2023: 13,602; 2022: 13,650; 2024 increase (decrease) from 2023 - in € m.: (536); 2024 increase (decrease) from 2023 - in %: (4); 2023 increase (decrease) from 2022 - in € m.: (48); 2023 increase (decrease) from 2022 - in %: (0)
+Provision for credit losses | 2024: 1,830; 2023: 1,505; 2022: 1,226; 2024 increase (decrease) from 2023 - in € m.: 325; 2024 increase (decrease) from 2023 - in %: 22; 2023 increase (decrease) from 2022 - in € m.: 280; 2023 increase (decrease) from 2022 - in %: 23
+Net interest income after provision for credit losses | 2024: 11,235; 2023: 12,097; 2022: 12,425; 2024 increase (decrease) from 2023 - in € m.: (861); 2024 increase (decrease) from 2023 - in %: (7); 2023 increase (decrease) from 2022 - in € m.: (328); 2023 increase (decrease) from 2022 - in %: (3)
+Net commissions and fee income¹ | 2024: 10,372; 2023: 9,206; 2022: 9,838; 2024 increase (decrease) from 2023 - in € m.: 1,166; 2024 increase (decrease) from 2023 - in %: 13; 2023 increase (decrease) from 2022 - in € m.: (632); 2023 increase (decrease) from 2022 - in %: (6)
+Net gains (losses) on financial assets/liabilities at fair value through profit or loss¹ | 2024: 5,987; 2023: 4,947; 2022: 2,999; 2024 increase (decrease) from 2023 - in € m.: 1,040; 2024 increase (decrease) from 2023 - in %: 21; 2023 increase (decrease) from 2022 - in € m.: 1,948; 2023 increase (decrease) from 2022 - in %: 65
+
+## ordinary text left outside the table
+12
+Deutsche Bank / Operating and financial review / Annual Report 2024 / Results of operations
+Results of operations
+Consolidated results of operations
+The following discussion and analysis should be read in conjunction with the consolidated financial statements.
+Condensed consolidated statement of income
+N/M – Not meaningful / 1 For further details please refer to Note 1 “Material accounting policies and critical accounting estimates” of this report / 2 Total net revenues defined as net interest income before provision for credit losses plus noninterest income

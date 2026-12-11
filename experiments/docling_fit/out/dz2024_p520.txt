@@ -1,0 +1,21 @@
+# dz2024_p520  page=520  table bbox=[66.82, 192.21, 528.04, 537.53]  31x4
+cells with a box: 108/108
+PyMuPDF lines on page: 117, outside the table: 7
+
+## column names
+€ million
+(Note)
+2024
+2023
+
+## first 5 row texts
+Net interest income | (Note): (33); 2024: 4,670; 2023: 4,333
+Interest income | 2024: 15,716; 2023: 13,733
+Interest income calculated using the effective interest method | 2024: 15,533; 2023: 13,485
+Interest income not calculated using the effective interest method | 2024: 183; 2023: 248
+Current income and expense | 2024: 127; 2023: 101
+
+## ordinary text left outside the table
+DZ BANK / 2024 Annual Report / Consolidated financial statements / Income statement
+Income statement for the period January 1 to / December 31, 2024
+518
