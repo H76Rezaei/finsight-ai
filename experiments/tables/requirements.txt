@@ -1,0 +1,3 @@
+# Extra dependencies for the table experiment only (not part of the main pipeline)
+pdfplumber>=0.11
+docling>=2.0
