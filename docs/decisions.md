@@ -31,3 +31,11 @@ Find blocks that repeat on more than 30% of a report's pages. Treat them in two 
 Page number and document stay on every chunk, so citations are unaffected. Keep the cleanup conservative.
 Test: run the benchmark questions before and after the cleanup and compare retrieval, especially for questions about
 risk, strategy and the financial statements.
+
+## D4. Hyphens at line ends: join only when the report confirms the word (planned, task 5)
+
+Example: `sustain-` / `ability` (DZ 2024 p.234). When chunking joins lines, a line ending in `letter-` followed by a
+line starting in lowercase is joined without the hyphen only if the joined word (`sustainability`) appears elsewhere
+in the same report without a hyphen. Otherwise the hyphen stays, so real compounds such as `stronger-than-` /
+`expected` (CBK 2024 p.319) are not damaged. The extracted lines and their boxes are not changed, so highlighting
+still matches the PDF. PyMuPDF's own de-hyphenation flag was not chosen because it changes text without changing boxes.
