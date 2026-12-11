@@ -97,11 +97,23 @@ Removing the table region from the PyMuPDF text means a table is stored once, no
 exactly the non-table text: e.g. ING p.28 keeps the six paragraphs beside the table, the footnotes, the menu and the
 footer (60 of 133 lines); CBK p.494 keeps only the header and the footnote (3 of 137 lines).
 
+## Decision and full run
+
+Docling runs on **all pages** (~8 h): completeness over the ~2 h saved, and it also catches word-only tables.
+
+`scripts/extract_tables.py` does the run and can be stopped and restarted (`src/finsight/table_run.py`):
+each finished page is written as one line to `data/processed/tables/<report>.progress.jsonl` and flushed to disk;
+a restart skips those pages, redoes a page whose line was cut off mid-write, and retries pages that raised an error.
+The final `<report>.jsonl` (one table per line) is written only when every page is done.
+
+Tested: unit tests simulate a crash, a half-written line and a failing page (`tests/test_table_run.py`).
+Real test on ING 2024: killed with `kill -9` after 40 pages, restarted, it continued at page 41 and was killed again
+at page 73; the progress file then held 73 pages with no duplicates.
+
 ## Open decisions
 
-1. **Which pages go to Docling:** detector pages (~5.9 h, misses word-only tables) or all pages (~7.9 h).
-2. **Where Docling runs:** it is a one-off batch job; the output is a generated file like the PyMuPDF output.
-3. **Table captions:** the title above a table ("Condensed consolidated statement of income") is ordinary text, not
+1. **Where Docling runs:** it is a one-off batch job; the output is a generated file like the PyMuPDF output.
+2. **Table captions:** the title above a table ("Condensed consolidated statement of income") is ordinary text, not
    part of the Docling table. Chunking should attach it to the table's rows.
 
 ## Not tested
