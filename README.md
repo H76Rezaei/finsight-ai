@@ -23,7 +23,7 @@ question
 | Phase | Scope | Status |
 | ----- | ----- | ------ |
 | 1. Setup | Repo, environment, document selection, first questions | In progress |
-| 2. Documents | PDF text extraction, chunking with page metadata | Planned |
+| 2. Documents | PDF text extraction, chunking with page metadata | In progress (extraction done) |
 | 3. Retrieval | Embeddings + vector DB, BM25, hybrid search | Planned |
 | 4. Generation | RAG answers with citations, reranker | Planned |
 | 5. Evaluation | Golden question set, RAGAS/DeepEval metrics, configuration comparisons | Planned |
@@ -40,11 +40,15 @@ finsight-ai/
 │   ├── processed/    # extracted text and chunks
 │   ├── reports.json  # report URLs and SHA-256 checksums
 │   └── sources.md    # list of reports and where to download them
+├── docs/
+│   └── extraction.md # extraction output format and known weaknesses
 ├── eval/
 │   └── questions.md  # initial benchmark questions
 ├── scripts/
-│   └── download_reports.py  # downloads and verifies the reports
-├── src/finsight/     # application code
+│   ├── download_reports.py  # downloads and verifies the reports
+│   ├── extract_text.py      # PDF → per-page text with block/line bounding boxes
+│   └── preview_boxes.py     # renders a page with the extracted boxes, for checking
+├── src/finsight/     # application code (extract.py: text extraction)
 ├── tests/
 ├── pyproject.toml
 └── requirements.txt
@@ -70,6 +74,16 @@ python scripts/download_reports.py
 ```
 
 The reports are listed in `data/sources.md`.
+
+Extract the text (about 45 seconds for all eight reports):
+
+```bash
+python scripts/extract_text.py
+```
+
+This writes one JSON line per PDF page to `data/processed/pages/`, with each text block and line and its bounding box,
+plus a readable `.txt` per report in `data/processed/text/`. The format and the problems found (tables, footnote
+markers, repeated headers, hyphenation) are in [`docs/extraction.md`](docs/extraction.md).
 
 ## Evaluation results
 
