@@ -39,3 +39,16 @@ line starting in lowercase is joined without the hyphen only if the joined word 
 in the same report without a hyphen. Otherwise the hyphen stays, so real compounds such as `stronger-than-` /
 `expected` (CBK 2024 p.319) are not damaged. The extracted lines and their boxes are not changed, so highlighting
 still matches the PDF. PyMuPDF's own de-hyphenation flag was not chosen because it changes text without changing boxes.
+
+## D5. Rebuild paragraphs from line-blocks for Commerzbank (planned, task 5)
+
+In Commerzbank reports every justified line is its own PyMuPDF block (69% one-line blocks; CBK 2024 p.319: one
+paragraph = 7 blocks). During chunking, consecutive blocks are merged into one paragraph when their left edges are
+about aligned and the vertical gap is normal line spacing; a larger gap or an indented first line starts a new
+paragraph. Blocks are taken in extraction order (which keeps the two columns apart, see `docs/extraction.md`), not
+re-sorted by position across the whole page. No merging across pages at first. Headings, bullet points and table
+text must not be pulled into a paragraph. Deutsche Bank, DZ BANK and ING keep their block grouping unless tests show
+the same problem.
+
+Validation: CBK 2024 p.319 should give one paragraph instead of seven blocks; also check pages with headings, lists
+and tables; then compare chunk quality and retrieval.
