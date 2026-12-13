@@ -1,5 +1,5 @@
 {
-  "_note": "German versions of the 10 benchmark questions in eval/questions.md, to test German questions over the English reports. DRAFT translations by Claude, awaiting the project owner's review. Same evidence pages as the English questions (eval/evidence_pages.json).",
+  "_note": "German versions of the 10 benchmark questions in eval/questions.md, to test German questions over the English reports. Translations drafted by Claude and approved by the project owner on 2026-12-13 (Q1 without the English term in brackets, as a real user would ask). Same evidence pages as the English questions (eval/evidence_pages.json).",
   "1": "Wie hoch waren die Gesamterträge der Deutschen Bank im Geschäftsjahr 2024?",
   "2": "Wie hoch waren die Gesamterträge der Commerzbank im Geschäftsjahr 2024, und wie haben sie sich prozentual gegenüber 2023 verändert?",
   "3": "Wie hoch war der den Anteilseignern zurechenbare Konzernüberschuss der DZ BANK im Geschäftsjahr 2024?",
