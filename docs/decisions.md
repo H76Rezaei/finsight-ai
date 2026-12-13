@@ -107,3 +107,12 @@ Requirement from the project owner: the app answers English and German questions
 embedding model must be multilingual (a German question and the English passage that answers it must get similar
 vectors). English-only models (bge-small/base/large-en) are kept only as a baseline. German versions of the 10
 benchmark questions are in `eval/questions_de.json` (approved by the project owner) and use the same evidence pages.
+
+## D8. Embedding model: bge-m3, chunks without overlap (task 6)
+
+Chosen by the project owner on 2026-12-13 after `experiments/vector_search/RESULTS.md`. On the 10 benchmark
+questions bge-m3 and Qwen3-Embedding-0.6B are within one question of each other in English and German (corpus
+hit@10 EN 0.60 vs 0.50, DE 0.80 vs 0.80); bge-m3 is about 4x cheaper to embed and 2.5x faster per query on CPU, and
+can also produce sparse vectors for hybrid search (task 8). English-only bge-small-en fails on German questions.
+Overlap (~50 tokens) made no measurable difference with BM25 (task 5) or bge-m3, so the no-overlap chunks (`s400_o0`)
+are used. Re-check both choices on the golden set (task 11) and in the configuration comparison (task 13).
