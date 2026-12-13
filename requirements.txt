@@ -3,3 +3,5 @@ python-dotenv>=1.0
 pytest>=8.0
 pymupdf>=1.24  # PDF text extraction with positions (AGPL-3.0)
 rank-bm25>=0.2  # BM25 keyword search (used to compare chunking settings, task 5)
+sentence-transformers>=5.0  # embedding models: Qwen3-Embedding-0.6B, bge-m3, bge-small-en (task 6)
+qdrant-client>=1.15  # vector database, in-process now, server later (task 6, decision D6)

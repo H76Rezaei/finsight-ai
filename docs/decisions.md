@@ -87,3 +87,23 @@ cases checked by eye were all correct continuations. A pull quote in the middle 
 
 CBK 2024 p.319: 97 blocks → 6 text paragraphs plus the pull quote (2 pieces). Paragraphs per report: CBK 2023 8,888
 (from 23,427 blocks), CBK 2024 12,414 (from 32,340).
+
+## D6. Vector database: Qdrant (task 6)
+
+Chosen by the project owner on 2026-12-13, over Chroma, FAISS and pgvector. Qdrant stores each chunk vector with its
+payload (doc_id, page, section, text), has metadata filters (e.g. only one report), and has dense + sparse vectors
+with RRF fusion built in, which task 8 (hybrid search) can use. It runs in-process from a folder now
+(`QdrantClient(path=...)`, no server) and as the official Docker image later (task 22) with the same code.
+FAISS is a search library without payloads or filters and only pays off at millions of vectors; pgvector would add a
+Postgres server we don't otherwise need, and Postgres full-text search is not BM25.
+
+Check: on the 10 benchmark questions in English and German, with and without a report filter (40 queries),
+Qdrant's top 10 was identical to exact numpy search (`experiments/vector_search/check_qdrant.py`). The in-process
+mode searches exactly; a Qdrant server uses approximate HNSW search, so repeat this check after moving to a server.
+
+## D7. German questions over English reports (task 6)
+
+Requirement from the project owner: the app answers English and German questions; the reports are English. So the
+embedding model must be multilingual (a German question and the English passage that answers it must get similar
+vectors). English-only models (bge-small/base/large-en) are kept only as a baseline. German versions of the 10
+benchmark questions are in `eval/questions_de.json` (approved by the project owner) and use the same evidence pages.
