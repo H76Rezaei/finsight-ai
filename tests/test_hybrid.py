@@ -43,3 +43,27 @@ def test_sparse_index_scores_and_filter():
     assert [h.chunk_id for h in idx.search(q)] == ["c2", "c0", "c1"]
     assert [h.chunk_id for h in idx.search(q, doc_ids=["cbk_2024"])] == ["c1"]
     assert idx.search({}) == []
+
+
+class FakeBM25:
+    def __init__(self):
+        self.queries = []
+
+    def search(self, query, k, doc_ids):
+        self.queries.append(query)
+        return [hit("kw"), hit("both")]
+
+
+def fake_dense(question, k, doc_ids):
+    return [hit("both", method="vector"), hit("sem", method="vector")]
+
+
+def test_hybrid_searcher_fuses_and_can_skip_bm25():
+    from finsight.hybrid import HybridSearcher
+    bm = FakeBM25()
+    s = HybridSearcher(bm, fake_dense)
+    assert [h.chunk_id for h in s.search("q")][0] == "both"
+    s.search("Frage", bm25_query="question")
+    assert bm.queries == ["q", "question"]
+    assert [h.chunk_id for h in s.search("Frage", use_bm25=False)] == ["both", "sem"]
+    assert s.search("q", doc_ids=[]) == []

@@ -17,10 +17,12 @@ dense only gets 1/61 = 0.0164.
 from __future__ import annotations
 
 from dataclasses import dataclass, replace
+from typing import Callable
 
 import numpy as np
 from scipy import sparse
 
+from finsight.bm25 import BM25Index
 from finsight.retrieval import Hit
 
 RRF_K = 60
@@ -91,3 +93,44 @@ class SparseIndex:
         idx = np.flatnonzero(mask)
         top = idx[np.argsort(-s[idx], kind="stable")[:k]]
         return [Hit(**self.meta[i], score=float(s[i]), method="sparse") for i in top]
+
+
+DenseSearch = Callable[[str, int, "list[str] | None"], list[Hit]]
+
+
+class HybridSearcher:
+    """BM25 + dense vector search fused with RRF: the retriever the RAG pipeline uses (task 8 decision, D10).
+
+    ``bm25_query`` lets a caller give BM25 a different text than the vector search, e.g. the question rewritten
+    into the reports' language (D9, task 15). ``use_bm25=False`` returns dense results only, for a question whose
+    language differs from the reports' when no rewrite is available (German BM25 adds noise; see
+    experiments/hybrid/RESULTS.md).
+    """
+
+    def __init__(self, bm25: BM25Index, dense: DenseSearch, depth: int = 50, k: int = RRF_K):
+        self.bm25, self.dense, self.depth, self.k = bm25, dense, depth, k
+
+    def search(self, question: str, k: int = 10, doc_ids: list[str] | None = None,
+               bm25_query: str | None = None, use_bm25: bool = True) -> list[Hit]:
+        if doc_ids is not None and not doc_ids:
+            return []
+        lists = {"dense": self.dense(question, self.depth, doc_ids)}
+        if use_bm25:
+            lists["bm25"] = self.bm25.search(bm25_query or question, self.depth, doc_ids)
+        return rrf_fuse(lists, k=self.k, top=k)
+
+
+def open_default(variant: str = "s400_o0") -> HybridSearcher:
+    """Load the BM25 index, the Qdrant collection and bge-m3 as built by scripts/build_bm25.py and
+    scripts/build_index.py bge-m3."""
+    from finsight.config import PROCESSED_DIR
+    from finsight.embed import MODELS, encode_queries, load_model
+    from finsight.vector_store import collection_name, open_client, search_hits
+
+    spec = MODELS["bge-m3"]
+    model, client, name = load_model(spec), open_client(), collection_name(variant, "bge-m3")
+
+    def dense(question: str, depth: int, doc_ids: list[str] | None) -> list[Hit]:
+        return search_hits(client, name, encode_queries(model, spec, [question])[0], depth, doc_ids)
+
+    return HybridSearcher(BM25Index.load(PROCESSED_DIR / "bm25" / variant), dense)
