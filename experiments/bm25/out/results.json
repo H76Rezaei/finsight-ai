@@ -1,0 +1,3602 @@
+[
+ {
+  "method": "BM25 task-5 tokens",
+  "questions_lang": "en",
+  "scope": "corpus",
+  "mean": {
+   "hit@5": 0.3,
+   "hit@10": 0.6,
+   "recall@5": 0.03253588516746412,
+   "recall@10": 0.14046129309287203,
+   "precision@5": 0.08,
+   "precision@10": 0.12
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.09090909090909091,
+    "recall@10": 0.2727272727272727,
+    "precision@5": 0.2,
+    "precision@10": 0.3,
+    "first_rank": 4,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2024_annual_report:p462:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2023_annual_report:p424:c1",
+     "deutsche_bank_2024_annual_report:p729:c0",
+     "deutsche_bank_2024_annual_report:p25:c1"
+    ]
+   },
+   "2": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 7,
+    "top10": [
+     "ing_2023_annual_report:p167:c0",
+     "commerzbank_2024_annual_report:p315:c1",
+     "deutsche_bank_2024_annual_report:p288:c1",
+     "commerzbank_2023_annual_report:p197:c1",
+     "commerzbank_2024_annual_report:p104:c2",
+     "ing_2024_annual_report:p193:c0",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p68:c0",
+     "commerzbank_2023_annual_report:p195:c0",
+     "deutsche_bank_2023_annual_report:p2:c2"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2023_annual_report:p241:c1",
+     "dz_bank_2023_annual_report:p243:c0",
+     "deutsche_bank_2023_annual_report:p508:c1",
+     "deutsche_bank_2023_annual_report:p504:c0",
+     "deutsche_bank_2024_annual_report:p727:c0",
+     "deutsche_bank_2023_annual_report:p44:c2",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "dz_bank_2023_annual_report:p46:c1"
+    ]
+   },
+   "4": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.5,
+    "precision@5": 0.0,
+    "precision@10": 0.2,
+    "first_rank": 6,
+    "top10": [
+     "commerzbank_2023_annual_report:p292:c0",
+     "commerzbank_2024_annual_report:p412:c0",
+     "ing_2023_annual_report:p256:c2",
+     "commerzbank_2023_annual_report:p202:c0",
+     "commerzbank_2023_annual_report:p203:c0",
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p29:c0",
+     "deutsche_bank_2023_annual_report:p236:c0",
+     "commerzbank_2023_annual_report:p205:c1",
+     "commerzbank_2023_annual_report:p204:c0"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.18181818181818182,
+    "recall@10": 0.18181818181818182,
+    "precision@5": 0.4,
+    "precision@10": 0.2,
+    "first_rank": 3,
+    "top10": [
+     "ing_2023_annual_report:p307:c0",
+     "ing_2024_annual_report:p155:c0",
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2023_annual_report:p216:c2",
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2023_annual_report:p2:c1",
+     "commerzbank_2023_annual_report:p191:c1",
+     "commerzbank_2023_annual_report:p199:c0",
+     "ing_2024_annual_report:p323:c0",
+     "ing_2024_annual_report:p154:c1"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 31,
+    "top10": [
+     "commerzbank_2023_annual_report:p277:c1",
+     "commerzbank_2024_annual_report:p396:c1",
+     "commerzbank_2023_annual_report:p376:c0",
+     "commerzbank_2024_annual_report:p498:c0",
+     "commerzbank_2024_annual_report:p498:c1",
+     "dz_bank_2023_annual_report:p198:c0",
+     "dz_bank_2024_annual_report:p524:c0",
+     "ing_2023_annual_report:p233:c1",
+     "ing_2024_annual_report:p250:c0",
+     "commerzbank_2023_annual_report:p277:c0"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "dz_bank_2024_annual_report:p62:c0",
+     "commerzbank_2024_annual_report:p84:c0",
+     "ing_2024_annual_report:p98:c0",
+     "deutsche_bank_2024_annual_report:p311:c2",
+     "deutsche_bank_2024_annual_report:p291:c0",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "deutsche_bank_2023_annual_report:p412:c1",
+     "ing_2023_annual_report:p131:c1",
+     "deutsche_bank_2024_annual_report:p625:c0"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "commerzbank_2023_annual_report:p84:c0",
+     "commerzbank_2024_annual_report:p77:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p18:c1",
+     "commerzbank_2023_annual_report:p261:c2",
+     "commerzbank_2023_annual_report:p260:c0",
+     "commerzbank_2023_annual_report:p16:c1",
+     "commerzbank_2024_annual_report:p546:c0",
+     "commerzbank_2024_annual_report:p342:c2",
+     "commerzbank_2024_annual_report:p377:c1"
+    ]
+   },
+   "9": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.23076923076923078,
+    "precision@5": 0.0,
+    "precision@10": 0.3,
+    "first_rank": 7,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p442:c0",
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2023_annual_report:p2:c2",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2023_annual_report:p44:c2",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "deutsche_bank_2023_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p2:c0"
+    ]
+   },
+   "10": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.05263157894736842,
+    "recall@10": 0.05263157894736842,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 4,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p2:c2",
+     "deutsche_bank_2023_annual_report:p277:c0",
+     "deutsche_bank_2024_annual_report:p452:c1",
+     "ing_2024_annual_report:p274:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2023_annual_report:p461:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "dz_bank_2023_annual_report:p151:c0",
+     "deutsche_bank_2023_annual_report:p61:c0",
+     "dz_bank_2024_annual_report:p581:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 task-5 tokens",
+  "questions_lang": "en",
+  "scope": "report",
+  "mean": {
+   "hit@5": 0.6,
+   "hit@10": 0.8,
+   "recall@5": 0.15864311127469022,
+   "recall@10": 0.4247454300085879,
+   "precision@5": 0.27999999999999997,
+   "precision@10": 0.26
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.18181818181818182,
+    "recall@10": 0.36363636363636365,
+    "precision@5": 0.4,
+    "precision@10": 0.4,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p462:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2024_annual_report:p729:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p564:c0",
+     "deutsche_bank_2024_annual_report:p669:c2",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p75:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 3,
+    "top10": [
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p104:c2",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p68:c0",
+     "commerzbank_2024_annual_report:p409:c1",
+     "commerzbank_2024_annual_report:p365:c0",
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2024_annual_report:p314:c0",
+     "commerzbank_2024_annual_report:p304:c0",
+     "commerzbank_2024_annual_report:p126:c1"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 9,
+    "top10": [
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p45:c0",
+     "dz_bank_2024_annual_report:p581:c0",
+     "dz_bank_2024_annual_report:p521:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p566:c2",
+     "dz_bank_2024_annual_report:p565:c0",
+     "dz_bank_2024_annual_report:p520:c0",
+     "dz_bank_2024_annual_report:p39:c1"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.4,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p29:c0",
+     "ing_2024_annual_report:p159:c1",
+     "ing_2024_annual_report:p244:c0",
+     "ing_2024_annual_report:p49:c0",
+     "ing_2024_annual_report:p48:c0",
+     "ing_2024_annual_report:p32:c2",
+     "ing_2024_annual_report:p255:c1",
+     "ing_2024_annual_report:p280:c0",
+     "ing_2024_annual_report:p138:c3"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.45454545454545453,
+    "recall@10": 0.7272727272727273,
+    "precision@5": 1.0,
+    "precision@10": 0.9,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p306:c2",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p501:c0",
+     "commerzbank_2024_annual_report:p2:c0",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p309:c1",
+     "commerzbank_2024_annual_report:p334:c2",
+     "commerzbank_2024_annual_report:p25:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 10,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p447:c0",
+     "deutsche_bank_2024_annual_report:p291:c1",
+     "deutsche_bank_2024_annual_report:p446:c1",
+     "deutsche_bank_2024_annual_report:p547:c0",
+     "deutsche_bank_2024_annual_report:p66:c1",
+     "deutsche_bank_2024_annual_report:p671:c1",
+     "deutsche_bank_2024_annual_report:p64:c1",
+     "deutsche_bank_2024_annual_report:p411:c1",
+     "deutsche_bank_2024_annual_report:p130:c1",
+     "deutsche_bank_2024_annual_report:p422:c0"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 19,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p311:c2",
+     "deutsche_bank_2024_annual_report:p291:c0",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p416:c0",
+     "deutsche_bank_2024_annual_report:p93:c0",
+     "deutsche_bank_2024_annual_report:p319:c1",
+     "deutsche_bank_2024_annual_report:p367:c1",
+     "deutsche_bank_2024_annual_report:p73:c2"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 42,
+    "top10": [
+     "commerzbank_2024_annual_report:p77:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p18:c1",
+     "commerzbank_2024_annual_report:p546:c0",
+     "commerzbank_2024_annual_report:p342:c2",
+     "commerzbank_2024_annual_report:p377:c1",
+     "commerzbank_2024_annual_report:p548:c0",
+     "commerzbank_2024_annual_report:p30:c0",
+     "commerzbank_2024_annual_report:p307:c1",
+     "commerzbank_2024_annual_report:p309:c0"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.23076923076923078,
+    "recall@10": 0.38461538461538464,
+    "precision@5": 0.6,
+    "precision@10": 0.6,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2024_annual_report:p727:c0",
+     "deutsche_bank_2024_annual_report:p2:c1",
+     "deutsche_bank_2024_annual_report:p419:c1",
+     "deutsche_bank_2024_annual_report:p728:c0",
+     "deutsche_bank_2024_annual_report:p66:c1"
+    ]
+   },
+   "10": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.05263157894736842,
+    "recall@10": 0.10526315789473684,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p452:c1",
+     "ing_2024_annual_report:p274:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "dz_bank_2024_annual_report:p581:c0",
+     "deutsche_bank_2024_annual_report:p451:c1",
+     "dz_bank_2024_annual_report:p170:c0",
+     "deutsche_bank_2024_annual_report:p2:c1",
+     "ing_2024_annual_report:p379:c2",
+     "deutsche_bank_2024_annual_report:p451:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + numbers whole",
+  "questions_lang": "en",
+  "scope": "corpus",
+  "mean": {
+   "hit@5": 0.3,
+   "hit@10": 0.6,
+   "recall@5": 0.03253588516746412,
+   "recall@10": 0.14046129309287203,
+   "precision@5": 0.08,
+   "precision@10": 0.12
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.09090909090909091,
+    "recall@10": 0.2727272727272727,
+    "precision@5": 0.2,
+    "precision@10": 0.3,
+    "first_rank": 3,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2024_annual_report:p462:c0",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p729:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2023_annual_report:p424:c1",
+     "deutsche_bank_2024_annual_report:p25:c1"
+    ]
+   },
+   "2": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 7,
+    "top10": [
+     "ing_2023_annual_report:p167:c0",
+     "commerzbank_2024_annual_report:p315:c1",
+     "deutsche_bank_2024_annual_report:p288:c1",
+     "commerzbank_2023_annual_report:p197:c1",
+     "commerzbank_2024_annual_report:p104:c2",
+     "ing_2024_annual_report:p193:c0",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2023_annual_report:p195:c0",
+     "commerzbank_2024_annual_report:p68:c0",
+     "deutsche_bank_2023_annual_report:p2:c2"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2023_annual_report:p241:c1",
+     "dz_bank_2023_annual_report:p243:c0",
+     "deutsche_bank_2023_annual_report:p508:c1",
+     "deutsche_bank_2023_annual_report:p44:c2",
+     "deutsche_bank_2023_annual_report:p504:c0",
+     "deutsche_bank_2024_annual_report:p727:c0",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "deutsche_bank_2023_annual_report:p505:c0"
+    ]
+   },
+   "4": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.5,
+    "precision@5": 0.0,
+    "precision@10": 0.2,
+    "first_rank": 6,
+    "top10": [
+     "commerzbank_2023_annual_report:p292:c0",
+     "commerzbank_2024_annual_report:p412:c0",
+     "commerzbank_2023_annual_report:p203:c0",
+     "commerzbank_2023_annual_report:p202:c0",
+     "ing_2023_annual_report:p256:c2",
+     "ing_2024_annual_report:p274:c0",
+     "deutsche_bank_2023_annual_report:p236:c0",
+     "ing_2024_annual_report:p29:c0",
+     "deutsche_bank_2024_annual_report:p411:c0",
+     "commerzbank_2023_annual_report:p205:c1"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.18181818181818182,
+    "recall@10": 0.18181818181818182,
+    "precision@5": 0.4,
+    "precision@10": 0.2,
+    "first_rank": 3,
+    "top10": [
+     "ing_2023_annual_report:p307:c0",
+     "ing_2024_annual_report:p155:c0",
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2023_annual_report:p216:c2",
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2023_annual_report:p2:c1",
+     "ing_2023_annual_report:p307:c1",
+     "commerzbank_2023_annual_report:p199:c0",
+     "commerzbank_2023_annual_report:p191:c1",
+     "ing_2024_annual_report:p323:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 29,
+    "top10": [
+     "commerzbank_2023_annual_report:p277:c1",
+     "commerzbank_2024_annual_report:p396:c1",
+     "commerzbank_2023_annual_report:p376:c0",
+     "commerzbank_2024_annual_report:p498:c0",
+     "dz_bank_2023_annual_report:p198:c0",
+     "dz_bank_2024_annual_report:p524:c0",
+     "commerzbank_2024_annual_report:p498:c1",
+     "commerzbank_2023_annual_report:p340:c0",
+     "commerzbank_2023_annual_report:p277:c0",
+     "ing_2023_annual_report:p233:c1"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "dz_bank_2024_annual_report:p62:c0",
+     "commerzbank_2024_annual_report:p84:c0",
+     "deutsche_bank_2024_annual_report:p311:c2",
+     "ing_2024_annual_report:p98:c0",
+     "deutsche_bank_2024_annual_report:p291:c0",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "ing_2023_annual_report:p131:c1",
+     "deutsche_bank_2023_annual_report:p412:c1",
+     "deutsche_bank_2024_annual_report:p625:c0"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "commerzbank_2023_annual_report:p84:c0",
+     "commerzbank_2024_annual_report:p77:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p18:c1",
+     "commerzbank_2023_annual_report:p261:c2",
+     "commerzbank_2023_annual_report:p260:c0",
+     "commerzbank_2023_annual_report:p16:c1",
+     "commerzbank_2024_annual_report:p546:c0",
+     "commerzbank_2023_annual_report:p428:c0",
+     "commerzbank_2023_annual_report:p426:c0"
+    ]
+   },
+   "9": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.23076923076923078,
+    "precision@5": 0.0,
+    "precision@10": 0.3,
+    "first_rank": 7,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p442:c0",
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2023_annual_report:p2:c2",
+     "deutsche_bank_2023_annual_report:p44:c2",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "deutsche_bank_2023_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p36:c2"
+    ]
+   },
+   "10": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.05263157894736842,
+    "recall@10": 0.05263157894736842,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 4,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p2:c2",
+     "deutsche_bank_2023_annual_report:p277:c0",
+     "deutsche_bank_2024_annual_report:p452:c1",
+     "ing_2024_annual_report:p274:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2023_annual_report:p461:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "dz_bank_2023_annual_report:p151:c0",
+     "deutsche_bank_2023_annual_report:p61:c0",
+     "dz_bank_2024_annual_report:p581:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + numbers whole",
+  "questions_lang": "en",
+  "scope": "report",
+  "mean": {
+   "hit@5": 0.6,
+   "hit@10": 0.8,
+   "recall@5": 0.14955220218378112,
+   "recall@10": 0.43000858790332475,
+   "precision@5": 0.3,
+   "precision@10": 0.29
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.18181818181818182,
+    "recall@10": 0.36363636363636365,
+    "precision@5": 0.4,
+    "precision@10": 0.4,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p462:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p729:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p669:c2",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p564:c0",
+     "deutsche_bank_2024_annual_report:p75:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 3,
+    "top10": [
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p104:c2",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p68:c0",
+     "commerzbank_2024_annual_report:p365:c0",
+     "commerzbank_2024_annual_report:p409:c1",
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2024_annual_report:p95:c0",
+     "commerzbank_2024_annual_report:p314:c0",
+     "commerzbank_2024_annual_report:p390:c0"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 8,
+    "top10": [
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p45:c0",
+     "dz_bank_2024_annual_report:p581:c0",
+     "dz_bank_2024_annual_report:p521:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p566:c2",
+     "dz_bank_2024_annual_report:p520:c0",
+     "dz_bank_2024_annual_report:p565:c0",
+     "dz_bank_2024_annual_report:p39:c1"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.4,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p29:c0",
+     "ing_2024_annual_report:p244:c0",
+     "ing_2024_annual_report:p159:c1",
+     "ing_2024_annual_report:p49:c0",
+     "ing_2024_annual_report:p48:c0",
+     "ing_2024_annual_report:p32:c2",
+     "ing_2024_annual_report:p255:c1",
+     "ing_2024_annual_report:p280:c0",
+     "ing_2024_annual_report:p138:c3"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.36363636363636365,
+    "recall@10": 0.7272727272727273,
+    "precision@5": 1.0,
+    "precision@10": 0.9,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p306:c2",
+     "commerzbank_2024_annual_report:p2:c0",
+     "commerzbank_2024_annual_report:p501:c0",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p309:c1",
+     "commerzbank_2024_annual_report:p334:c2",
+     "commerzbank_2024_annual_report:p25:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "precision@10": 0.2,
+    "first_rank": 7,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p447:c0",
+     "deutsche_bank_2024_annual_report:p291:c1",
+     "deutsche_bank_2024_annual_report:p446:c1",
+     "deutsche_bank_2024_annual_report:p547:c0",
+     "deutsche_bank_2024_annual_report:p66:c1",
+     "deutsche_bank_2024_annual_report:p671:c1",
+     "deutsche_bank_2024_annual_report:p422:c1",
+     "deutsche_bank_2024_annual_report:p64:c1",
+     "deutsche_bank_2024_annual_report:p422:c0",
+     "deutsche_bank_2024_annual_report:p411:c1"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 19,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p311:c2",
+     "deutsche_bank_2024_annual_report:p291:c0",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p93:c0",
+     "deutsche_bank_2024_annual_report:p416:c0",
+     "deutsche_bank_2024_annual_report:p319:c1",
+     "deutsche_bank_2024_annual_report:p367:c1",
+     "deutsche_bank_2024_annual_report:p73:c2"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 40,
+    "top10": [
+     "commerzbank_2024_annual_report:p77:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p18:c1",
+     "commerzbank_2024_annual_report:p546:c0",
+     "commerzbank_2024_annual_report:p548:c0",
+     "commerzbank_2024_annual_report:p342:c2",
+     "commerzbank_2024_annual_report:p377:c1",
+     "commerzbank_2024_annual_report:p30:c0",
+     "commerzbank_2024_annual_report:p307:c1",
+     "commerzbank_2024_annual_report:p309:c0"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.23076923076923078,
+    "recall@10": 0.38461538461538464,
+    "precision@5": 0.8,
+    "precision@10": 0.7,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p2:c1",
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2024_annual_report:p727:c0",
+     "deutsche_bank_2024_annual_report:p728:c1",
+     "deutsche_bank_2024_annual_report:p728:c0",
+     "deutsche_bank_2024_annual_report:p419:c1"
+    ]
+   },
+   "10": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.05263157894736842,
+    "recall@10": 0.15789473684210525,
+    "precision@5": 0.2,
+    "precision@10": 0.3,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p452:c1",
+     "ing_2024_annual_report:p274:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "dz_bank_2024_annual_report:p581:c0",
+     "deutsche_bank_2024_annual_report:p2:c1",
+     "deutsche_bank_2024_annual_report:p451:c1",
+     "dz_bank_2024_annual_report:p170:c0",
+     "ing_2024_annual_report:p379:c2",
+     "commerzbank_2024_annual_report:p47:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + stemming",
+  "questions_lang": "en",
+  "scope": "corpus",
+  "mean": {
+   "hit@5": 0.3,
+   "hit@10": 0.5,
+   "recall@5": 0.06136363636363636,
+   "recall@10": 0.11159673659673659,
+   "precision@5": 0.1,
+   "precision@10": 0.1
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.18181818181818182,
+    "recall@10": 0.36363636363636365,
+    "precision@5": 0.4,
+    "precision@10": 0.4,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p462:c0",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2023_annual_report:p424:c1",
+     "deutsche_bank_2024_annual_report:p36:c2"
+    ]
+   },
+   "2": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 6,
+    "top10": [
+     "commerzbank_2024_annual_report:p315:c1",
+     "deutsche_bank_2023_annual_report:p2:c2",
+     "commerzbank_2024_annual_report:p2:c1",
+     "dz_bank_2023_annual_report:p2:c1",
+     "dz_bank_2024_annual_report:p2:c1",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2023_annual_report:p2:c1",
+     "ing_2023_annual_report:p167:c0",
+     "commerzbank_2023_annual_report:p195:c0",
+     "commerzbank_2023_annual_report:p197:c1"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2023_annual_report:p241:c1",
+     "dz_bank_2023_annual_report:p243:c0",
+     "deutsche_bank_2023_annual_report:p508:c1",
+     "dz_bank_2023_annual_report:p242:c0",
+     "deutsche_bank_2023_annual_report:p44:c2",
+     "dz_bank_2024_annual_report:p566:c2",
+     "deutsche_bank_2023_annual_report:p504:c0",
+     "deutsche_bank_2024_annual_report:p727:c0"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.25,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 1,
+    "top10": [
+     "ing_2024_annual_report:p274:c0",
+     "ing_2023_annual_report:p256:c1",
+     "ing_2023_annual_report:p256:c2",
+     "ing_2023_annual_report:p204:c0",
+     "ing_2024_annual_report:p280:c0",
+     "ing_2023_annual_report:p88:c0",
+     "ing_2024_annual_report:p49:c0",
+     "commerzbank_2023_annual_report:p292:c0",
+     "ing_2024_annual_report:p48:c0",
+     "ing_2023_annual_report:p89:c0"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.18181818181818182,
+    "recall@10": 0.18181818181818182,
+    "precision@5": 0.4,
+    "precision@10": 0.2,
+    "first_rank": 3,
+    "top10": [
+     "ing_2024_annual_report:p155:c0",
+     "ing_2023_annual_report:p307:c0",
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2023_annual_report:p216:c2",
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2023_annual_report:p2:c1",
+     "ing_2023_annual_report:p307:c1",
+     "ing_2024_annual_report:p323:c0",
+     "ing_2024_annual_report:p154:c1",
+     "commerzbank_2023_annual_report:p199:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 19,
+    "top10": [
+     "dz_bank_2023_annual_report:p198:c0",
+     "dz_bank_2024_annual_report:p524:c0",
+     "ing_2023_annual_report:p233:c1",
+     "ing_2024_annual_report:p250:c0",
+     "deutsche_bank_2024_annual_report:p446:c1",
+     "commerzbank_2024_annual_report:p498:c1",
+     "dz_bank_2024_annual_report:p524:c1",
+     "dz_bank_2023_annual_report:p198:c1",
+     "deutsche_bank_2024_annual_report:p63:c0",
+     "deutsche_bank_2023_annual_report:p63:c1"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p416:c1",
+     "dz_bank_2024_annual_report:p62:c0",
+     "commerzbank_2023_annual_report:p223:c3",
+     "deutsche_bank_2024_annual_report:p367:c1",
+     "commerzbank_2024_annual_report:p84:c1",
+     "deutsche_bank_2024_annual_report:p311:c2",
+     "deutsche_bank_2023_annual_report:p412:c1",
+     "deutsche_bank_2024_annual_report:p291:c0",
+     "ing_2023_annual_report:p131:c1"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "commerzbank_2023_annual_report:p84:c0",
+     "commerzbank_2023_annual_report:p47:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2023_annual_report:p82:c1",
+     "commerzbank_2024_annual_report:p77:c1",
+     "commerzbank_2024_annual_report:p309:c0",
+     "commerzbank_2023_annual_report:p260:c0",
+     "ing_2024_annual_report:p57:c0",
+     "commerzbank_2024_annual_report:p377:c1",
+     "commerzbank_2023_annual_report:p261:c2"
+    ]
+   },
+   "9": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.15384615384615385,
+    "precision@5": 0.0,
+    "precision@10": 0.2,
+    "first_rank": 6,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2023_annual_report:p2:c2",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2023_annual_report:p442:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2023_annual_report:p508:c1",
+     "deutsche_bank_2023_annual_report:p44:c2",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "deutsche_bank_2023_annual_report:p2:c0"
+    ]
+   },
+   "10": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 11,
+    "top10": [
+     "dz_bank_2024_annual_report:p271:c1",
+     "commerzbank_2024_annual_report:p105:c0",
+     "deutsche_bank_2023_annual_report:p2:c2",
+     "deutsche_bank_2023_annual_report:p277:c0",
+     "deutsche_bank_2024_annual_report:p452:c1",
+     "deutsche_bank_2023_annual_report:p461:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "ing_2024_annual_report:p273:c0",
+     "ing_2024_annual_report:p379:c2"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + stemming",
+  "questions_lang": "en",
+  "scope": "report",
+  "mean": {
+   "hit@5": 0.6,
+   "hit@10": 0.8,
+   "recall@5": 0.22837995337995337,
+   "recall@10": 0.433836339099497,
+   "precision@5": 0.3,
+   "precision@10": 0.29
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.2727272727272727,
+    "recall@10": 0.45454545454545453,
+    "precision@5": 0.6,
+    "precision@10": 0.5,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p462:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p412:c0",
+     "deutsche_bank_2024_annual_report:p729:c0",
+     "deutsche_bank_2024_annual_report:p90:c2",
+     "deutsche_bank_2024_annual_report:p6:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 3,
+    "top10": [
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p104:c2",
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2024_annual_report:p132:c0",
+     "commerzbank_2024_annual_report:p409:c1",
+     "commerzbank_2024_annual_report:p326:c0",
+     "commerzbank_2024_annual_report:p365:c0",
+     "commerzbank_2024_annual_report:p105:c0"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 10,
+    "top10": [
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2024_annual_report:p566:c2",
+     "dz_bank_2024_annual_report:p45:c0",
+     "dz_bank_2024_annual_report:p565:c0",
+     "dz_bank_2024_annual_report:p581:c0",
+     "dz_bank_2024_annual_report:p564:c0",
+     "dz_bank_2024_annual_report:p521:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p520:c0"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.5,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p280:c0",
+     "ing_2024_annual_report:p49:c0",
+     "ing_2024_annual_report:p48:c0",
+     "ing_2024_annual_report:p57:c0",
+     "ing_2024_annual_report:p302:c1",
+     "ing_2024_annual_report:p138:c3",
+     "ing_2024_annual_report:p29:c0",
+     "ing_2024_annual_report:p243:c1",
+     "ing_2024_annual_report:p159:c1"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.36363636363636365,
+    "recall@10": 0.7272727272727273,
+    "precision@5": 1.0,
+    "precision@10": 0.9,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p306:c2",
+     "commerzbank_2024_annual_report:p2:c0",
+     "commerzbank_2024_annual_report:p501:c0",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p309:c1",
+     "commerzbank_2024_annual_report:p334:c2",
+     "commerzbank_2024_annual_report:p25:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 4,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p446:c1",
+     "deutsche_bank_2024_annual_report:p63:c0",
+     "deutsche_bank_2024_annual_report:p447:c0",
+     "deutsche_bank_2024_annual_report:p422:c0",
+     "deutsche_bank_2024_annual_report:p671:c1",
+     "deutsche_bank_2024_annual_report:p422:c1",
+     "deutsche_bank_2024_annual_report:p291:c1",
+     "deutsche_bank_2024_annual_report:p66:c1",
+     "deutsche_bank_2024_annual_report:p547:c0",
+     "deutsche_bank_2024_annual_report:p130:c2"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p416:c1",
+     "deutsche_bank_2024_annual_report:p367:c1",
+     "deutsche_bank_2024_annual_report:p311:c2",
+     "deutsche_bank_2024_annual_report:p291:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p416:c0",
+     "deutsche_bank_2024_annual_report:p224:c0",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "deutsche_bank_2024_annual_report:p224:c1"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 48,
+    "top10": [
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p77:c1",
+     "commerzbank_2024_annual_report:p309:c0",
+     "commerzbank_2024_annual_report:p377:c1",
+     "commerzbank_2024_annual_report:p57:c2",
+     "commerzbank_2024_annual_report:p138:c0",
+     "commerzbank_2024_annual_report:p18:c1",
+     "commerzbank_2024_annual_report:p412:c1",
+     "commerzbank_2024_annual_report:p31:c0",
+     "commerzbank_2024_annual_report:p546:c0"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.23076923076923078,
+    "recall@10": 0.38461538461538464,
+    "precision@5": 0.8,
+    "precision@10": 0.7,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "deutsche_bank_2024_annual_report:p2:c1",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2024_annual_report:p727:c0",
+     "deutsche_bank_2024_annual_report:p728:c1",
+     "deutsche_bank_2024_annual_report:p26:c1",
+     "deutsche_bank_2024_annual_report:p728:c0"
+    ]
+   },
+   "10": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.10526315789473684,
+    "precision@5": 0.0,
+    "precision@10": 0.2,
+    "first_rank": 8,
+    "top10": [
+     "dz_bank_2024_annual_report:p271:c1",
+     "commerzbank_2024_annual_report:p105:c0",
+     "deutsche_bank_2024_annual_report:p452:c1",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "ing_2024_annual_report:p273:c0",
+     "ing_2024_annual_report:p379:c2",
+     "ing_2024_annual_report:p274:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "dz_bank_2024_annual_report:p301:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + FY2024, possessives (final)",
+  "questions_lang": "en",
+  "scope": "corpus",
+  "mean": {
+   "hit@5": 0.5,
+   "hit@10": 0.7,
+   "recall@5": 0.11072261072261072,
+   "recall@10": 0.23943074469390258,
+   "precision@5": 0.16,
+   "precision@10": 0.13
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.2727272727272727,
+    "recall@10": 0.36363636363636365,
+    "precision@5": 0.6,
+    "precision@10": 0.4,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p462:c0",
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "dz_bank_2024_annual_report:p271:c1",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2023_annual_report:p71:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 2,
+    "top10": [
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p365:c0",
+     "deutsche_bank_2024_annual_report:p288:c1",
+     "dz_bank_2023_annual_report:p55:c1",
+     "commerzbank_2023_annual_report:p195:c0",
+     "deutsche_bank_2024_annual_report:p45:c1",
+     "commerzbank_2023_annual_report:p216:c1",
+     "commerzbank_2023_annual_report:p197:c0",
+     "deutsche_bank_2023_annual_report:p2:c2"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 43,
+    "top10": [
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2023_annual_report:p241:c1",
+     "dz_bank_2023_annual_report:p243:c0",
+     "deutsche_bank_2023_annual_report:p508:c1",
+     "deutsche_bank_2024_annual_report:p727:c0",
+     "dz_bank_2024_annual_report:p566:c2",
+     "deutsche_bank_2023_annual_report:p44:c2",
+     "dz_bank_2024_annual_report:p45:c0",
+     "dz_bank_2024_annual_report:p565:c0"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.4,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p280:c0",
+     "ing_2024_annual_report:p29:c0",
+     "deutsche_bank_2024_annual_report:p45:c1",
+     "ing_2023_annual_report:p256:c2",
+     "commerzbank_2024_annual_report:p412:c0",
+     "ing_2023_annual_report:p256:c1",
+     "dz_bank_2024_annual_report:p34:c0",
+     "deutsche_bank_2024_annual_report:p50:c1",
+     "deutsche_bank_2024_annual_report:p453:c0"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.09090909090909091,
+    "recall@10": 0.18181818181818182,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 3,
+    "top10": [
+     "ing_2024_annual_report:p155:c0",
+     "commerzbank_2023_annual_report:p216:c2",
+     "commerzbank_2024_annual_report:p317:c0",
+     "ing_2023_annual_report:p307:c0",
+     "commerzbank_2023_annual_report:p191:c1",
+     "ing_2024_annual_report:p323:c1",
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2023_annual_report:p199:c0",
+     "commerzbank_2023_annual_report:p2:c1",
+     "ing_2023_annual_report:p307:c1"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 9,
+    "top10": [
+     "dz_bank_2024_annual_report:p524:c0",
+     "dz_bank_2023_annual_report:p198:c0",
+     "ing_2023_annual_report:p233:c1",
+     "ing_2024_annual_report:p250:c0",
+     "commerzbank_2024_annual_report:p498:c1",
+     "dz_bank_2024_annual_report:p524:c1",
+     "commerzbank_2024_annual_report:p396:c0",
+     "commerzbank_2024_annual_report:p498:c0",
+     "deutsche_bank_2024_annual_report:p422:c0",
+     "deutsche_bank_2024_annual_report:p446:c1"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p416:c1",
+     "ing_2024_annual_report:p95:c0",
+     "commerzbank_2024_annual_report:p82:c0",
+     "dz_bank_2024_annual_report:p62:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p291:c0",
+     "deutsche_bank_2024_annual_report:p311:c2",
+     "commerzbank_2024_annual_report:p59:c2",
+     "commerzbank_2024_annual_report:p84:c1"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "commerzbank_2024_annual_report:p309:c0",
+     "ing_2024_annual_report:p44:c0",
+     "commerzbank_2024_annual_report:p548:c0",
+     "commerzbank_2023_annual_report:p82:c1",
+     "commerzbank_2023_annual_report:p84:c0",
+     "commerzbank_2023_annual_report:p214:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p18:c1",
+     "ing_2024_annual_report:p44:c1",
+     "deutsche_bank_2024_annual_report:p607:c2"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.07692307692307693,
+    "recall@10": 0.07692307692307693,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 5,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2023_annual_report:p2:c2",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2023_annual_report:p442:c0",
+     "deutsche_bank_2023_annual_report:p508:c1",
+     "deutsche_bank_2023_annual_report:p57:c2",
+     "deutsche_bank_2023_annual_report:p2:c0",
+     "deutsche_bank_2023_annual_report:p26:c1"
+    ]
+   },
+   "10": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.10526315789473684,
+    "precision@5": 0.0,
+    "precision@10": 0.2,
+    "first_rank": 8,
+    "top10": [
+     "dz_bank_2024_annual_report:p271:c1",
+     "commerzbank_2024_annual_report:p105:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2023_annual_report:p277:c0",
+     "deutsche_bank_2024_annual_report:p452:c1",
+     "deutsche_bank_2023_annual_report:p2:c2",
+     "ing_2024_annual_report:p274:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2023_annual_report:p461:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + FY2024, possessives (final)",
+  "questions_lang": "en",
+  "scope": "report",
+  "mean": {
+   "hit@5": 0.6,
+   "hit@10": 0.8,
+   "recall@5": 0.2624708624708625,
+   "recall@10": 0.4247454300085879,
+   "precision@5": 0.32,
+   "precision@10": 0.27
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.36363636363636365,
+    "recall@10": 0.36363636363636365,
+    "precision@5": 0.8,
+    "precision@10": 0.4,
+    "first_rank": 1,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p462:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p75:c0",
+     "deutsche_bank_2024_annual_report:p412:c0",
+     "deutsche_bank_2024_annual_report:p564:c0",
+     "deutsche_bank_2024_annual_report:p6:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 2,
+    "top10": [
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p365:c0",
+     "commerzbank_2024_annual_report:p325:c1",
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p326:c0",
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2024_annual_report:p104:c2",
+     "commerzbank_2024_annual_report:p414:c0",
+     "commerzbank_2024_annual_report:p2:c1"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 10,
+    "top10": [
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2024_annual_report:p566:c2",
+     "dz_bank_2024_annual_report:p45:c0",
+     "dz_bank_2024_annual_report:p565:c0",
+     "dz_bank_2024_annual_report:p581:c0",
+     "dz_bank_2024_annual_report:p521:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p564:c0",
+     "dz_bank_2024_annual_report:p520:c0"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.4,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p280:c0",
+     "ing_2024_annual_report:p29:c0",
+     "ing_2024_annual_report:p32:c2",
+     "ing_2024_annual_report:p138:c3",
+     "ing_2024_annual_report:p322:c1",
+     "ing_2024_annual_report:p88:c0",
+     "ing_2024_annual_report:p302:c1",
+     "ing_2024_annual_report:p257:c1",
+     "ing_2024_annual_report:p19:c1"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.36363636363636365,
+    "recall@10": 0.7272727272727273,
+    "precision@5": 1.0,
+    "precision@10": 0.9,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2024_annual_report:p306:c2",
+     "commerzbank_2024_annual_report:p2:c0",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p501:c0",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p309:c1",
+     "commerzbank_2024_annual_report:p334:c2",
+     "commerzbank_2024_annual_report:p47:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p422:c0",
+     "deutsche_bank_2024_annual_report:p446:c1",
+     "deutsche_bank_2024_annual_report:p63:c0",
+     "deutsche_bank_2024_annual_report:p447:c0",
+     "deutsche_bank_2024_annual_report:p66:c1",
+     "deutsche_bank_2024_annual_report:p671:c1",
+     "deutsche_bank_2024_annual_report:p547:c0",
+     "deutsche_bank_2024_annual_report:p422:c1",
+     "deutsche_bank_2024_annual_report:p291:c1",
+     "deutsche_bank_2024_annual_report:p73:c1"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 47,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p416:c1",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p291:c0",
+     "deutsche_bank_2024_annual_report:p311:c2",
+     "deutsche_bank_2024_annual_report:p593:c0",
+     "deutsche_bank_2024_annual_report:p367:c1",
+     "deutsche_bank_2024_annual_report:p224:c0",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "deutsche_bank_2024_annual_report:p416:c0"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 35,
+    "top10": [
+     "commerzbank_2024_annual_report:p309:c0",
+     "commerzbank_2024_annual_report:p548:c0",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p18:c1",
+     "commerzbank_2024_annual_report:p397:c0",
+     "commerzbank_2024_annual_report:p19:c0",
+     "commerzbank_2024_annual_report:p307:c1",
+     "commerzbank_2024_annual_report:p315:c0",
+     "commerzbank_2024_annual_report:p346:c0",
+     "commerzbank_2024_annual_report:p505:c0"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.23076923076923078,
+    "recall@10": 0.38461538461538464,
+    "precision@5": 0.6,
+    "precision@10": 0.6,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p727:c0",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p59:c3",
+     "deutsche_bank_2024_annual_report:p2:c1",
+     "deutsche_bank_2024_annual_report:p60:c1",
+     "deutsche_bank_2024_annual_report:p735:c0"
+    ]
+   },
+   "10": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.10526315789473684,
+    "precision@5": 0.0,
+    "precision@10": 0.2,
+    "first_rank": 6,
+    "top10": [
+     "dz_bank_2024_annual_report:p271:c1",
+     "commerzbank_2024_annual_report:p105:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p6:c0",
+     "deutsche_bank_2024_annual_report:p452:c1",
+     "ing_2024_annual_report:p274:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "dz_bank_2024_annual_report:p45:c0",
+     "dz_bank_2024_annual_report:p301:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + FY2024, possessives (final)",
+  "questions_lang": "de",
+  "scope": "corpus",
+  "mean": {
+   "hit@5": 0.1,
+   "hit@10": 0.1,
+   "recall@5": 0.00909090909090909,
+   "recall@10": 0.00909090909090909,
+   "precision@5": 0.02,
+   "precision@10": 0.01
+  },
+  "questions": {
+   "1": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p488:c0",
+     "commerzbank_2023_annual_report:p100:c1",
+     "commerzbank_2023_annual_report:p68:c1",
+     "dz_bank_2023_annual_report:p404:c3",
+     "deutsche_bank_2024_annual_report:p657:c1",
+     "dz_bank_2024_annual_report:p713:c0",
+     "deutsche_bank_2024_annual_report:p658:c0",
+     "dz_bank_2024_annual_report:p319:c0",
+     "dz_bank_2024_annual_report:p19:c1",
+     "dz_bank_2024_annual_report:p201:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p470:c1",
+     "commerzbank_2023_annual_report:p68:c1",
+     "dz_bank_2023_annual_report:p19:c0",
+     "deutsche_bank_2023_annual_report:p464:c0",
+     "dz_bank_2023_annual_report:p404:c3",
+     "commerzbank_2023_annual_report:p100:c1",
+     "commerzbank_2024_annual_report:p57:c0",
+     "dz_bank_2024_annual_report:p382:c0",
+     "dz_bank_2024_annual_report:p564:c0",
+     "dz_bank_2024_annual_report:p729:c1"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "commerzbank_2023_annual_report:p68:c1",
+     "commerzbank_2023_annual_report:p100:c1",
+     "dz_bank_2024_annual_report:p19:c1",
+     "dz_bank_2023_annual_report:p19:c0",
+     "dz_bank_2024_annual_report:p708:c0",
+     "dz_bank_2024_annual_report:p145:c0",
+     "dz_bank_2023_annual_report:p430:c0",
+     "dz_bank_2024_annual_report:p762:c0",
+     "dz_bank_2024_annual_report:p732:c1",
+     "ing_2023_annual_report:p130:c1"
+    ]
+   },
+   "4": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p470:c1",
+     "dz_bank_2024_annual_report:p382:c0",
+     "dz_bank_2024_annual_report:p729:c1",
+     "deutsche_bank_2024_annual_report:p650:c1",
+     "deutsche_bank_2024_annual_report:p9:c0",
+     "deutsche_bank_2023_annual_report:p19:c0",
+     "deutsche_bank_2024_annual_report:p613:c3",
+     "deutsche_bank_2023_annual_report:p8:c0",
+     "dz_bank_2023_annual_report:p19:c0",
+     "dz_bank_2023_annual_report:p401:c0"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.09090909090909091,
+    "recall@10": 0.09090909090909091,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 3,
+    "top10": [
+     "commerzbank_2023_annual_report:p216:c2",
+     "commerzbank_2023_annual_report:p68:c1",
+     "commerzbank_2024_annual_report:p335:c0",
+     "deutsche_bank_2023_annual_report:p249:c2",
+     "dz_bank_2023_annual_report:p404:c3",
+     "commerzbank_2023_annual_report:p191:c1",
+     "commerzbank_2023_annual_report:p100:c1",
+     "commerzbank_2024_annual_report:p57:c0",
+     "ing_2023_annual_report:p308:c2",
+     "deutsche_bank_2024_annual_report:p424:c2"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "dz_bank_2024_annual_report:p708:c0",
+     "deutsche_bank_2024_annual_report:p569:c2",
+     "dz_bank_2024_annual_report:p222:c0",
+     "dz_bank_2023_annual_report:p386:c0",
+     "dz_bank_2024_annual_report:p713:c0",
+     "dz_bank_2023_annual_report:p19:c0",
+     "dz_bank_2024_annual_report:p201:c0",
+     "deutsche_bank_2023_annual_report:p395:c2",
+     "dz_bank_2024_annual_report:p63:c1",
+     "deutsche_bank_2023_annual_report:p488:c0"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p470:c1",
+     "dz_bank_2024_annual_report:p728:c0",
+     "dz_bank_2024_annual_report:p732:c1",
+     "dz_bank_2023_annual_report:p19:c0",
+     "commerzbank_2024_annual_report:p537:c0",
+     "dz_bank_2024_annual_report:p382:c0",
+     "dz_bank_2023_annual_report:p401:c0",
+     "commerzbank_2023_annual_report:p417:c0",
+     "deutsche_bank_2024_annual_report:p634:c0",
+     "dz_bank_2024_annual_report:p729:c1"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 23,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p470:c1",
+     "deutsche_bank_2023_annual_report:p464:c0",
+     "dz_bank_2024_annual_report:p731:c2",
+     "commerzbank_2024_annual_report:p541:c1",
+     "dz_bank_2023_annual_report:p404:c3",
+     "commerzbank_2023_annual_report:p100:c1",
+     "dz_bank_2023_annual_report:p402:c0",
+     "commerzbank_2024_annual_report:p57:c0",
+     "dz_bank_2024_annual_report:p729:c1",
+     "commerzbank_2024_annual_report:p536:c0"
+    ]
+   },
+   "9": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p470:c1",
+     "commerzbank_2023_annual_report:p100:c1",
+     "dz_bank_2024_annual_report:p732:c1",
+     "deutsche_bank_2023_annual_report:p464:c0",
+     "dz_bank_2024_annual_report:p729:c1",
+     "deutsche_bank_2024_annual_report:p569:c2",
+     "dz_bank_2023_annual_report:p386:c0",
+     "dz_bank_2024_annual_report:p713:c0",
+     "deutsche_bank_2023_annual_report:p488:c0",
+     "dz_bank_2024_annual_report:p201:c0"
+    ]
+   },
+   "10": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p470:c1",
+     "deutsche_bank_2024_annual_report:p634:c0",
+     "dz_bank_2024_annual_report:p713:c0",
+     "dz_bank_2023_annual_report:p386:c0",
+     "commerzbank_2024_annual_report:p57:c0",
+     "dz_bank_2024_annual_report:p564:c0",
+     "dz_bank_2023_annual_report:p12:c0",
+     "dz_bank_2023_annual_report:p430:c0",
+     "dz_bank_2024_annual_report:p762:c0",
+     "dz_bank_2024_annual_report:p201:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + FY2024, possessives (final)",
+  "questions_lang": "de",
+  "scope": "report",
+  "mean": {
+   "hit@5": 0.1,
+   "hit@10": 0.2,
+   "recall@5": 0.02727272727272727,
+   "recall@10": 0.05227272727272727,
+   "precision@5": 0.06,
+   "precision@10": 0.04
+  },
+  "questions": {
+   "1": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 17,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p657:c1",
+     "deutsche_bank_2024_annual_report:p658:c0",
+     "deutsche_bank_2024_annual_report:p569:c2",
+     "deutsche_bank_2024_annual_report:p512:c1",
+     "deutsche_bank_2024_annual_report:p570:c1",
+     "deutsche_bank_2024_annual_report:p342:c0",
+     "deutsche_bank_2024_annual_report:p339:c0",
+     "deutsche_bank_2024_annual_report:p628:c0",
+     "deutsche_bank_2024_annual_report:p512:c0",
+     "deutsche_bank_2024_annual_report:p634:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 17,
+    "top10": [
+     "commerzbank_2024_annual_report:p57:c0",
+     "commerzbank_2024_annual_report:p541:c1",
+     "commerzbank_2024_annual_report:p511:c0",
+     "commerzbank_2024_annual_report:p121:c0",
+     "commerzbank_2024_annual_report:p53:c0",
+     "commerzbank_2024_annual_report:p514:c2",
+     "commerzbank_2024_annual_report:p515:c0",
+     "commerzbank_2024_annual_report:p537:c0",
+     "commerzbank_2024_annual_report:p49:c1",
+     "commerzbank_2024_annual_report:p309:c0"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "dz_bank_2024_annual_report:p19:c1",
+     "dz_bank_2024_annual_report:p708:c0",
+     "dz_bank_2024_annual_report:p145:c0",
+     "dz_bank_2024_annual_report:p762:c0",
+     "dz_bank_2024_annual_report:p732:c1",
+     "dz_bank_2024_annual_report:p564:c0",
+     "dz_bank_2024_annual_report:p526:c0",
+     "dz_bank_2024_annual_report:p756:c1",
+     "dz_bank_2024_annual_report:p326:c1",
+     "dz_bank_2024_annual_report:p201:c0"
+    ]
+   },
+   "4": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.25,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 7,
+    "top10": [
+     "ing_2024_annual_report:p314:c1",
+     "ing_2024_annual_report:p278:c0",
+     "ing_2024_annual_report:p279:c0",
+     "ing_2024_annual_report:p270:c0",
+     "ing_2024_annual_report:p314:c2",
+     "ing_2024_annual_report:p320:c0",
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p332:c0",
+     "ing_2024_annual_report:p263:c1",
+     "ing_2024_annual_report:p244:c1"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.2727272727272727,
+    "recall@10": 0.2727272727272727,
+    "precision@5": 0.6,
+    "precision@10": 0.3,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p335:c0",
+     "commerzbank_2024_annual_report:p57:c0",
+     "commerzbank_2024_annual_report:p346:c2",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p309:c1",
+     "commerzbank_2024_annual_report:p13:c2",
+     "commerzbank_2024_annual_report:p24:c1",
+     "commerzbank_2024_annual_report:p26:c0",
+     "commerzbank_2024_annual_report:p308:c0",
+     "commerzbank_2024_annual_report:p19:c1"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p569:c2",
+     "deutsche_bank_2024_annual_report:p662:c0",
+     "deutsche_bank_2024_annual_report:p657:c1",
+     "deutsche_bank_2024_annual_report:p658:c0",
+     "deutsche_bank_2024_annual_report:p570:c1",
+     "deutsche_bank_2024_annual_report:p512:c1",
+     "deutsche_bank_2024_annual_report:p575:c0",
+     "deutsche_bank_2024_annual_report:p577:c1",
+     "deutsche_bank_2024_annual_report:p342:c0",
+     "deutsche_bank_2024_annual_report:p516:c2"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 29,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p634:c0",
+     "deutsche_bank_2024_annual_report:p650:c0",
+     "deutsche_bank_2024_annual_report:p658:c0",
+     "deutsche_bank_2024_annual_report:p516:c2",
+     "deutsche_bank_2024_annual_report:p105:c0",
+     "deutsche_bank_2024_annual_report:p577:c1",
+     "deutsche_bank_2024_annual_report:p251:c1",
+     "deutsche_bank_2024_annual_report:p569:c2",
+     "deutsche_bank_2024_annual_report:p517:c1",
+     "deutsche_bank_2024_annual_report:p516:c1"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 12,
+    "top10": [
+     "commerzbank_2024_annual_report:p541:c1",
+     "commerzbank_2024_annual_report:p57:c0",
+     "commerzbank_2024_annual_report:p536:c0",
+     "commerzbank_2024_annual_report:p524:c0",
+     "commerzbank_2024_annual_report:p346:c0",
+     "commerzbank_2024_annual_report:p25:c0",
+     "commerzbank_2024_annual_report:p309:c1",
+     "commerzbank_2024_annual_report:p308:c1",
+     "commerzbank_2024_annual_report:p309:c0",
+     "commerzbank_2024_annual_report:p548:c0"
+    ]
+   },
+   "9": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p569:c2",
+     "deutsche_bank_2024_annual_report:p657:c1",
+     "deutsche_bank_2024_annual_report:p634:c0",
+     "deutsche_bank_2024_annual_report:p658:c0",
+     "deutsche_bank_2024_annual_report:p9:c0",
+     "deutsche_bank_2024_annual_report:p575:c0",
+     "deutsche_bank_2024_annual_report:p364:c0",
+     "deutsche_bank_2024_annual_report:p649:c1",
+     "deutsche_bank_2024_annual_report:p570:c1",
+     "deutsche_bank_2024_annual_report:p650:c1"
+    ]
+   },
+   "10": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p634:c0",
+     "dz_bank_2024_annual_report:p713:c0",
+     "commerzbank_2024_annual_report:p57:c0",
+     "dz_bank_2024_annual_report:p564:c0",
+     "dz_bank_2024_annual_report:p762:c0",
+     "dz_bank_2024_annual_report:p201:c0",
+     "dz_bank_2024_annual_report:p569:c0",
+     "dz_bank_2024_annual_report:p63:c1",
+     "dz_bank_2024_annual_report:p12:c1",
+     "dz_bank_2024_annual_report:p222:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + FY2024, possessives (final)",
+  "questions_lang": "de→en (MT)",
+  "scope": "corpus",
+  "mean": {
+   "hit@5": 0.4,
+   "hit@10": 0.6,
+   "recall@5": 0.08344988344988344,
+   "recall@10": 0.11458716721874618,
+   "precision@5": 0.1,
+   "precision@10": 0.09
+  },
+  "questions": {
+   "1": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.09090909090909091,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 6,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2023_annual_report:p26:c1",
+     "deutsche_bank_2023_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "dz_bank_2024_annual_report:p569:c0",
+     "deutsche_bank_2024_annual_report:p209:c1",
+     "deutsche_bank_2024_annual_report:p625:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p365:c0",
+     "commerzbank_2023_annual_report:p202:c1",
+     "deutsche_bank_2024_annual_report:p45:c1",
+     "deutsche_bank_2023_annual_report:p442:c0",
+     "deutsche_bank_2024_annual_report:p288:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2023_annual_report:p197:c0"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 42,
+    "top10": [
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2023_annual_report:p243:c0",
+     "dz_bank_2024_annual_report:p566:c2",
+     "dz_bank_2023_annual_report:p241:c1",
+     "dz_bank_2024_annual_report:p565:c0",
+     "deutsche_bank_2023_annual_report:p26:c1",
+     "deutsche_bank_2023_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2024_annual_report:p59:c3"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.4,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "ing_2024_annual_report:p274:c0",
+     "commerzbank_2024_annual_report:p412:c0",
+     "ing_2024_annual_report:p29:c0",
+     "deutsche_bank_2024_annual_report:p45:c1",
+     "dz_bank_2024_annual_report:p34:c0",
+     "deutsche_bank_2024_annual_report:p51:c0",
+     "deutsche_bank_2024_annual_report:p453:c0",
+     "commerzbank_2023_annual_report:p292:c0",
+     "ing_2024_annual_report:p280:c0",
+     "commerzbank_2023_annual_report:p202:c0"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.09090909090909091,
+    "recall@10": 0.18181818181818182,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 3,
+    "top10": [
+     "ing_2024_annual_report:p155:c0",
+     "commerzbank_2023_annual_report:p216:c2",
+     "commerzbank_2024_annual_report:p317:c0",
+     "ing_2023_annual_report:p307:c0",
+     "commerzbank_2023_annual_report:p191:c1",
+     "ing_2024_annual_report:p323:c1",
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2023_annual_report:p199:c0",
+     "commerzbank_2023_annual_report:p2:c1",
+     "ing_2023_annual_report:p307:c1"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 22,
+    "top10": [
+     "dz_bank_2024_annual_report:p524:c0",
+     "ing_2023_annual_report:p233:c1",
+     "commerzbank_2024_annual_report:p498:c0",
+     "ing_2024_annual_report:p250:c0",
+     "deutsche_bank_2024_annual_report:p446:c1",
+     "dz_bank_2023_annual_report:p198:c0",
+     "dz_bank_2024_annual_report:p524:c1",
+     "dz_bank_2023_annual_report:p199:c0",
+     "commerzbank_2023_annual_report:p376:c0",
+     "commerzbank_2024_annual_report:p396:c0"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p73:c2",
+     "deutsche_bank_2024_annual_report:p416:c1",
+     "ing_2024_annual_report:p3:c0",
+     "deutsche_bank_2024_annual_report:p224:c0",
+     "dz_bank_2024_annual_report:p62:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p247:c0",
+     "deutsche_bank_2023_annual_report:p241:c0",
+     "deutsche_bank_2024_annual_report:p416:c0"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "commerzbank_2024_annual_report:p309:c0",
+     "ing_2024_annual_report:p44:c0",
+     "commerzbank_2024_annual_report:p548:c0",
+     "commerzbank_2023_annual_report:p82:c1",
+     "commerzbank_2023_annual_report:p84:c0",
+     "commerzbank_2023_annual_report:p214:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p18:c1",
+     "ing_2024_annual_report:p44:c1",
+     "deutsche_bank_2024_annual_report:p607:c2"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.07692307692307693,
+    "recall@10": 0.15384615384615385,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 5,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p26:c1",
+     "deutsche_bank_2023_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2023_annual_report:p442:c0",
+     "deutsche_bank_2024_annual_report:p727:c0",
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2023_annual_report:p440:c0",
+     "deutsche_bank_2024_annual_report:p728:c0",
+     "commerzbank_2023_annual_report:p296:c0",
+     "commerzbank_2024_annual_report:p416:c1"
+    ]
+   },
+   "10": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.05263157894736842,
+    "precision@5": 0.0,
+    "precision@10": 0.1,
+    "first_rank": 8,
+    "top10": [
+     "dz_bank_2024_annual_report:p170:c0",
+     "dz_bank_2023_annual_report:p55:c1",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "dz_bank_2024_annual_report:p119:c1",
+     "dz_bank_2024_annual_report:p12:c2",
+     "dz_bank_2024_annual_report:p53:c1",
+     "dz_bank_2023_annual_report:p165:c1",
+     "commerzbank_2024_annual_report:p47:c0",
+     "dz_bank_2023_annual_report:p56:c0",
+     "dz_bank_2024_annual_report:p199:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "BM25 + FY2024, possessives (final)",
+  "questions_lang": "de→en (MT)",
+  "scope": "report",
+  "mean": {
+   "hit@5": 0.6,
+   "hit@10": 0.7,
+   "recall@5": 0.2351981351981352,
+   "recall@10": 0.3064470617102196,
+   "precision@5": 0.26,
+   "precision@10": 0.22000000000000003
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.09090909090909091,
+    "recall@10": 0.09090909090909091,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 3,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p209:c1",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p580:c0",
+     "deutsche_bank_2024_annual_report:p371:c2",
+     "deutsche_bank_2024_annual_report:p66:c1",
+     "deutsche_bank_2024_annual_report:p37:c0",
+     "deutsche_bank_2024_annual_report:p325:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.3333333333333333,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p365:c0",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2024_annual_report:p325:c0",
+     "commerzbank_2024_annual_report:p314:c0",
+     "commerzbank_2024_annual_report:p104:c2",
+     "commerzbank_2024_annual_report:p319:c1"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 11,
+    "top10": [
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2024_annual_report:p566:c2",
+     "dz_bank_2024_annual_report:p565:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p581:c0",
+     "dz_bank_2024_annual_report:p521:c0",
+     "dz_bank_2024_annual_report:p45:c0",
+     "dz_bank_2024_annual_report:p39:c1",
+     "dz_bank_2024_annual_report:p32:c0"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "precision@5": 0.4,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p29:c0",
+     "ing_2024_annual_report:p280:c0",
+     "ing_2024_annual_report:p302:c1",
+     "ing_2024_annual_report:p322:c1",
+     "ing_2024_annual_report:p234:c0",
+     "ing_2024_annual_report:p32:c2",
+     "ing_2024_annual_report:p138:c3",
+     "ing_2024_annual_report:p244:c1",
+     "ing_2024_annual_report:p270:c1"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.36363636363636365,
+    "recall@10": 0.7272727272727273,
+    "precision@5": 1.0,
+    "precision@10": 0.9,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2024_annual_report:p306:c2",
+     "commerzbank_2024_annual_report:p2:c0",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p501:c0",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p309:c1",
+     "commerzbank_2024_annual_report:p334:c2",
+     "commerzbank_2024_annual_report:p47:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 4,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p446:c1",
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2024_annual_report:p63:c0",
+     "deutsche_bank_2024_annual_report:p422:c0",
+     "deutsche_bank_2024_annual_report:p65:c1",
+     "deutsche_bank_2024_annual_report:p671:c1",
+     "deutsche_bank_2024_annual_report:p291:c1",
+     "deutsche_bank_2024_annual_report:p64:c1",
+     "deutsche_bank_2024_annual_report:p447:c0",
+     "deutsche_bank_2024_annual_report:p547:c0"
+    ]
+   },
+   "7": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p73:c2",
+     "deutsche_bank_2024_annual_report:p416:c1",
+     "deutsche_bank_2024_annual_report:p224:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "deutsche_bank_2024_annual_report:p247:c0",
+     "deutsche_bank_2024_annual_report:p416:c0",
+     "deutsche_bank_2024_annual_report:p580:c0",
+     "deutsche_bank_2024_annual_report:p336:c1",
+     "deutsche_bank_2024_annual_report:p415:c0"
+    ]
+   },
+   "8": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 35,
+    "top10": [
+     "commerzbank_2024_annual_report:p309:c0",
+     "commerzbank_2024_annual_report:p548:c0",
+     "commerzbank_2024_annual_report:p324:c0",
+     "commerzbank_2024_annual_report:p18:c1",
+     "commerzbank_2024_annual_report:p397:c0",
+     "commerzbank_2024_annual_report:p19:c0",
+     "commerzbank_2024_annual_report:p307:c1",
+     "commerzbank_2024_annual_report:p315:c0",
+     "commerzbank_2024_annual_report:p346:c0",
+     "commerzbank_2024_annual_report:p505:c0"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.23076923076923078,
+    "recall@10": 0.3076923076923077,
+    "precision@5": 0.6,
+    "precision@10": 0.5,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p73:c1",
+     "deutsche_bank_2024_annual_report:p727:c0",
+     "deutsche_bank_2024_annual_report:p728:c0",
+     "deutsche_bank_2024_annual_report:p418:c0",
+     "deutsche_bank_2024_annual_report:p44:c1",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p728:c1",
+     "deutsche_bank_2024_annual_report:p59:c3",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p371:c1"
+    ]
+   },
+   "10": {
+    "hit@5": 0.0,
+    "hit@10": 1.0,
+    "recall@5": 0.0,
+    "recall@10": 0.10526315789473684,
+    "precision@5": 0.0,
+    "precision@10": 0.2,
+    "first_rank": 6,
+    "top10": [
+     "dz_bank_2024_annual_report:p170:c0",
+     "deutsche_bank_2024_annual_report:p625:c0",
+     "dz_bank_2024_annual_report:p119:c1",
+     "dz_bank_2024_annual_report:p12:c2",
+     "dz_bank_2024_annual_report:p53:c1",
+     "commerzbank_2024_annual_report:p47:c0",
+     "dz_bank_2024_annual_report:p199:c0",
+     "commerzbank_2024_annual_report:p319:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "dz_bank_2024_annual_report:p54:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "bge-m3",
+  "questions_lang": "en",
+  "scope": "corpus",
+  "mean": {
+   "hit@5": 0.8,
+   "hit@10": 0.8,
+   "recall@5": 0.1487946264262054,
+   "recall@10": 0.212926328057907,
+   "precision@5": 0.27999999999999997,
+   "precision@10": 0.2
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.2727272727272727,
+    "recall@10": 0.36363636363636365,
+    "precision@5": 0.6,
+    "precision@10": 0.4,
+    "first_rank": 3,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2024_annual_report:p1:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2023_annual_report:p36:c0",
+     "deutsche_bank_2023_annual_report:p2:c0",
+     "deutsche_bank_2023_annual_report:p422:c1",
+     "deutsche_bank_2024_annual_report:p72:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.3333333333333333,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 3,
+    "top10": [
+     "commerzbank_2024_annual_report:p416:c0",
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2023_annual_report:p216:c1",
+     "commerzbank_2024_annual_report:p25:c1",
+     "commerzbank_2024_annual_report:p325:c1",
+     "commerzbank_2023_annual_report:p185:c0",
+     "commerzbank_2024_annual_report:p47:c0",
+     "commerzbank_2024_annual_report:p314:c0",
+     "commerzbank_2024_annual_report:p315:c0"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 19,
+    "top10": [
+     "dz_bank_2024_annual_report:p758:c2",
+     "dz_bank_2024_annual_report:p4:c0",
+     "dz_bank_2024_annual_report:p32:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p521:c0",
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p2:c0",
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2023_annual_report:p56:c1",
+     "dz_bank_2024_annual_report:p5:c2"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.25,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 3,
+    "top10": [
+     "ing_2024_annual_report:p4:c0",
+     "ing_2024_annual_report:p1:c0",
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p257:c1",
+     "ing_2024_annual_report:p268:c0",
+     "ing_2024_annual_report:p60:c0",
+     "ing_2024_annual_report:p265:c1",
+     "ing_2024_annual_report:p282:c0",
+     "ing_2024_annual_report:p270:c1",
+     "ing_2023_annual_report:p185:c0"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.18181818181818182,
+    "recall@10": 0.36363636363636365,
+    "precision@5": 0.4,
+    "precision@10": 0.4,
+    "first_rank": 2,
+    "top10": [
+     "commerzbank_2023_annual_report:p216:c2",
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p2:c1",
+     "deutsche_bank_2023_annual_report:p72:c0",
+     "commerzbank_2023_annual_report:p199:c0",
+     "commerzbank_2024_annual_report:p306:c1",
+     "deutsche_bank_2024_annual_report:p67:c0",
+     "commerzbank_2024_annual_report:p26:c0",
+     "commerzbank_2024_annual_report:p25:c1",
+     "commerzbank_2023_annual_report:p191:c1"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2023_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p412:c0",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2023_annual_report:p2:c0"
+    ]
+   },
+   "7": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.08333333333333333,
+    "recall@10": 0.08333333333333333,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p76:c0",
+     "deutsche_bank_2024_annual_report:p76:c0",
+     "deutsche_bank_2024_annual_report:p96:c1",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "deutsche_bank_2023_annual_report:p72:c3",
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2023_annual_report:p108:c0",
+     "deutsche_bank_2024_annual_report:p107:c0",
+     "deutsche_bank_2024_annual_report:p1:c0",
+     "deutsche_bank_2023_annual_report:p86:c2"
+    ]
+   },
+   "8": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.375,
+    "precision@5": 0.4,
+    "precision@10": 0.3,
+    "first_rank": 2,
+    "top10": [
+     "commerzbank_2023_annual_report:p214:c1",
+     "commerzbank_2024_annual_report:p331:c1",
+     "commerzbank_2023_annual_report:p4:c0",
+     "commerzbank_2024_annual_report:p47:c0",
+     "commerzbank_2024_annual_report:p332:c2",
+     "commerzbank_2023_annual_report:p6:c0",
+     "commerzbank_2024_annual_report:p4:c0",
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2023_annual_report:p4:c1",
+     "commerzbank_2024_annual_report:p4:c1"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.23076923076923078,
+    "recall@10": 0.3076923076923077,
+    "precision@5": 0.6,
+    "precision@10": 0.4,
+    "first_rank": 3,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2023_annual_report:p36:c2",
+     "deutsche_bank_2023_annual_report:p422:c1"
+    ]
+   },
+   "10": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.05263157894736842,
+    "recall@10": 0.05263157894736842,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 5,
+    "top10": [
+     "commerzbank_2024_annual_report:p324:c0",
+     "dz_bank_2024_annual_report:p735:c0",
+     "dz_bank_2024_annual_report:p526:c0",
+     "dz_bank_2024_annual_report:p39:c1",
+     "commerzbank_2024_annual_report:p47:c0",
+     "dz_bank_2024_annual_report:p4:c0",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "dz_bank_2024_annual_report:p520:c0",
+     "dz_bank_2024_annual_report:p521:c0",
+     "dz_bank_2024_annual_report:p31:c2"
+    ]
+   }
+  }
+ },
+ {
+  "method": "bge-m3",
+  "questions_lang": "en",
+  "scope": "report",
+  "mean": {
+   "hit@5": 0.8,
+   "hit@10": 0.8,
+   "recall@5": 0.19625966139124035,
+   "recall@10": 0.2771745798061588,
+   "precision@5": 0.38,
+   "precision@10": 0.3
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.36363636363636365,
+    "recall@10": 0.45454545454545453,
+    "precision@5": 0.8,
+    "precision@10": 0.6,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p1:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p412:c0",
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p5:c0",
+     "deutsche_bank_2024_annual_report:p36:c2"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.3333333333333333,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 3,
+    "top10": [
+     "commerzbank_2024_annual_report:p416:c0",
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p25:c1",
+     "commerzbank_2024_annual_report:p325:c1",
+     "commerzbank_2024_annual_report:p47:c0",
+     "commerzbank_2024_annual_report:p314:c0",
+     "commerzbank_2024_annual_report:p315:c0",
+     "commerzbank_2024_annual_report:p414:c0",
+     "commerzbank_2024_annual_report:p334:c2"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 12,
+    "top10": [
+     "dz_bank_2024_annual_report:p758:c2",
+     "dz_bank_2024_annual_report:p4:c0",
+     "dz_bank_2024_annual_report:p32:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p521:c0",
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p2:c0",
+     "dz_bank_2024_annual_report:p564:c1",
+     "dz_bank_2024_annual_report:p5:c2",
+     "dz_bank_2024_annual_report:p711:c0"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.25,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 3,
+    "top10": [
+     "ing_2024_annual_report:p4:c0",
+     "ing_2024_annual_report:p1:c0",
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p257:c1",
+     "ing_2024_annual_report:p268:c0",
+     "ing_2024_annual_report:p60:c0",
+     "ing_2024_annual_report:p265:c1",
+     "ing_2024_annual_report:p282:c0",
+     "ing_2024_annual_report:p270:c1",
+     "ing_2024_annual_report:p286:c0"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.36363636363636365,
+    "recall@10": 0.6363636363636364,
+    "precision@5": 0.8,
+    "precision@10": 0.8,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p2:c1",
+     "commerzbank_2024_annual_report:p306:c1",
+     "commerzbank_2024_annual_report:p26:c0",
+     "commerzbank_2024_annual_report:p25:c1",
+     "commerzbank_2024_annual_report:p2:c0",
+     "commerzbank_2024_annual_report:p47:c0",
+     "commerzbank_2024_annual_report:p501:c0",
+     "commerzbank_2024_annual_report:p4:c1",
+     "commerzbank_2024_annual_report:p315:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p412:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p94:c1",
+     "deutsche_bank_2024_annual_report:p5:c0",
+     "deutsche_bank_2024_annual_report:p241:c1"
+    ]
+   },
+   "7": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.08333333333333333,
+    "recall@10": 0.08333333333333333,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 1,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p76:c0",
+     "deutsche_bank_2024_annual_report:p96:c1",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p107:c0",
+     "deutsche_bank_2024_annual_report:p1:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p95:c1",
+     "deutsche_bank_2024_annual_report:p36:c0"
+    ]
+   },
+   "8": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.375,
+    "recall@10": 0.5,
+    "precision@5": 0.6,
+    "precision@10": 0.5,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p331:c1",
+     "commerzbank_2024_annual_report:p47:c0",
+     "commerzbank_2024_annual_report:p332:c2",
+     "commerzbank_2024_annual_report:p4:c0",
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2024_annual_report:p4:c1",
+     "commerzbank_2024_annual_report:p332:c1",
+     "commerzbank_2024_annual_report:p8:c0",
+     "commerzbank_2024_annual_report:p24:c1",
+     "commerzbank_2024_annual_report:p305:c0"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.3076923076923077,
+    "recall@10": 0.46153846153846156,
+    "precision@5": 0.8,
+    "precision@10": 0.6,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p418:c1",
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p5:c0",
+     "deutsche_bank_2024_annual_report:p735:c1",
+     "deutsche_bank_2024_annual_report:p412:c0"
+    ]
+   },
+   "10": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.05263157894736842,
+    "recall@10": 0.05263157894736842,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 5,
+    "top10": [
+     "commerzbank_2024_annual_report:p324:c0",
+     "dz_bank_2024_annual_report:p735:c0",
+     "dz_bank_2024_annual_report:p526:c0",
+     "dz_bank_2024_annual_report:p39:c1",
+     "commerzbank_2024_annual_report:p47:c0",
+     "dz_bank_2024_annual_report:p4:c0",
+     "dz_bank_2024_annual_report:p520:c0",
+     "dz_bank_2024_annual_report:p521:c0",
+     "dz_bank_2024_annual_report:p31:c2",
+     "dz_bank_2024_annual_report:p58:c1"
+    ]
+   }
+  }
+ },
+ {
+  "method": "bge-m3",
+  "questions_lang": "de",
+  "scope": "corpus",
+  "mean": {
+   "hit@5": 0.8,
+   "hit@10": 0.8,
+   "recall@5": 0.16129462642620537,
+   "recall@10": 0.21818948595264387,
+   "precision@5": 0.3,
+   "precision@10": 0.22000000000000003
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.2727272727272727,
+    "recall@10": 0.36363636363636365,
+    "precision@5": 0.6,
+    "precision@10": 0.4,
+    "first_rank": 3,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p1:c0",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2023_annual_report:p422:c1",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2023_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p412:c0"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.3333333333333333,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 3,
+    "top10": [
+     "commerzbank_2023_annual_report:p216:c1",
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2023_annual_report:p185:c0",
+     "commerzbank_2024_annual_report:p416:c0",
+     "commerzbank_2024_annual_report:p25:c1",
+     "commerzbank_2023_annual_report:p215:c0",
+     "commerzbank_2024_annual_report:p334:c2",
+     "commerzbank_2024_annual_report:p47:c0",
+     "commerzbank_2024_annual_report:p325:c1"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 22,
+    "top10": [
+     "dz_bank_2024_annual_report:p4:c0",
+     "dz_bank_2023_annual_report:p56:c1",
+     "dz_bank_2024_annual_report:p2:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p32:c0",
+     "dz_bank_2024_annual_report:p758:c2",
+     "dz_bank_2023_annual_report:p2:c0",
+     "dz_bank_2023_annual_report:p4:c0",
+     "dz_bank_2024_annual_report:p5:c2",
+     "dz_bank_2024_annual_report:p115:c1"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.25,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 2,
+    "top10": [
+     "ing_2024_annual_report:p4:c0",
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p1:c0",
+     "ing_2024_annual_report:p60:c0",
+     "ing_2024_annual_report:p268:c0",
+     "ing_2023_annual_report:p185:c0",
+     "ing_2023_annual_report:p35:c2",
+     "ing_2024_annual_report:p265:c1",
+     "ing_2024_annual_report:p286:c0",
+     "ing_2024_annual_report:p257:c1"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.18181818181818182,
+    "recall@10": 0.36363636363636365,
+    "precision@5": 0.4,
+    "precision@10": 0.4,
+    "first_rank": 3,
+    "top10": [
+     "commerzbank_2023_annual_report:p216:c2",
+     "commerzbank_2023_annual_report:p191:c1",
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p25:c1",
+     "deutsche_bank_2023_annual_report:p72:c0",
+     "commerzbank_2024_annual_report:p332:c2",
+     "commerzbank_2024_annual_report:p4:c1",
+     "commerzbank_2023_annual_report:p6:c0",
+     "commerzbank_2024_annual_report:p26:c0",
+     "commerzbank_2024_annual_report:p2:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p73:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2023_annual_report:p71:c2",
+     "deutsche_bank_2023_annual_report:p71:c0",
+     "deutsche_bank_2023_annual_report:p422:c1"
+    ]
+   },
+   "7": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.08333333333333333,
+    "recall@10": 0.08333333333333333,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p96:c1",
+     "deutsche_bank_2024_annual_report:p76:c0",
+     "deutsche_bank_2023_annual_report:p76:c0",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "deutsche_bank_2023_annual_report:p73:c0",
+     "commerzbank_2024_annual_report:p337:c0",
+     "commerzbank_2023_annual_report:p219:c0",
+     "commerzbank_2023_annual_report:p208:c0",
+     "deutsche_bank_2023_annual_report:p72:c3",
+     "deutsche_bank_2024_annual_report:p225:c1"
+    ]
+   },
+   "8": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.375,
+    "recall@10": 0.375,
+    "precision@5": 0.6,
+    "precision@10": 0.4,
+    "first_rank": 2,
+    "top10": [
+     "commerzbank_2023_annual_report:p214:c1",
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2024_annual_report:p332:c2",
+     "commerzbank_2023_annual_report:p4:c0",
+     "commerzbank_2024_annual_report:p331:c1",
+     "commerzbank_2024_annual_report:p334:c2",
+     "commerzbank_2024_annual_report:p47:c0",
+     "commerzbank_2024_annual_report:p8:c0",
+     "commerzbank_2023_annual_report:p185:c0",
+     "deutsche_bank_2024_annual_report:p7:c1"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.23076923076923078,
+    "recall@10": 0.3076923076923077,
+    "precision@5": 0.6,
+    "precision@10": 0.4,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2023_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2023_annual_report:p422:c1",
+     "deutsche_bank_2024_annual_report:p735:c1",
+     "deutsche_bank_2024_annual_report:p418:c1",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "deutsche_bank_2023_annual_report:p71:c0"
+    ]
+   },
+   "10": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.05263157894736842,
+    "recall@10": 0.10526315789473684,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p47:c0",
+     "dz_bank_2024_annual_report:p4:c0",
+     "dz_bank_2024_annual_report:p526:c0",
+     "ing_2024_annual_report:p278:c0",
+     "dz_bank_2024_annual_report:p39:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "deutsche_bank_2023_annual_report:p71:c1",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2023_annual_report:p32:c0",
+     "dz_bank_2024_annual_report:p32:c0"
+    ]
+   }
+  }
+ },
+ {
+  "method": "bge-m3",
+  "questions_lang": "de",
+  "scope": "report",
+  "mean": {
+   "hit@5": 0.8,
+   "hit@10": 0.8,
+   "recall@5": 0.18716875230033125,
+   "recall@10": 0.30853422892896576,
+   "precision@5": 0.38,
+   "precision@10": 0.33999999999999997
+  },
+  "questions": {
+   "1": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.36363636363636365,
+    "recall@10": 0.45454545454545453,
+    "precision@5": 0.8,
+    "precision@10": 0.6,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p1:c0",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p412:c0",
+     "deutsche_bank_2024_annual_report:p36:c2",
+     "deutsche_bank_2024_annual_report:p5:c0",
+     "deutsche_bank_2024_annual_report:p72:c1"
+    ]
+   },
+   "2": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.3333333333333333,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 2,
+    "top10": [
+     "commerzbank_2024_annual_report:p315:c1",
+     "commerzbank_2024_annual_report:p313:c0",
+     "commerzbank_2024_annual_report:p416:c0",
+     "commerzbank_2024_annual_report:p25:c1",
+     "commerzbank_2024_annual_report:p334:c2",
+     "commerzbank_2024_annual_report:p47:c0",
+     "commerzbank_2024_annual_report:p325:c1",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2024_annual_report:p314:c0"
+    ]
+   },
+   "3": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": 17,
+    "top10": [
+     "dz_bank_2024_annual_report:p4:c0",
+     "dz_bank_2024_annual_report:p2:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p32:c0",
+     "dz_bank_2024_annual_report:p758:c2",
+     "dz_bank_2024_annual_report:p5:c2",
+     "dz_bank_2024_annual_report:p115:c1",
+     "dz_bank_2024_annual_report:p710:c0",
+     "dz_bank_2024_annual_report:p566:c1",
+     "dz_bank_2024_annual_report:p117:c1"
+    ]
+   },
+   "4": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.25,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 2,
+    "top10": [
+     "ing_2024_annual_report:p4:c0",
+     "ing_2024_annual_report:p274:c0",
+     "ing_2024_annual_report:p1:c0",
+     "ing_2024_annual_report:p60:c0",
+     "ing_2024_annual_report:p268:c0",
+     "ing_2024_annual_report:p265:c1",
+     "ing_2024_annual_report:p286:c0",
+     "ing_2024_annual_report:p257:c1",
+     "ing_2024_annual_report:p270:c1",
+     "ing_2024_annual_report:p282:c0"
+    ]
+   },
+   "5": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.2727272727272727,
+    "recall@10": 0.6363636363636364,
+    "precision@5": 0.6,
+    "precision@10": 0.7,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p317:c0",
+     "commerzbank_2024_annual_report:p25:c1",
+     "commerzbank_2024_annual_report:p332:c2",
+     "commerzbank_2024_annual_report:p4:c1",
+     "commerzbank_2024_annual_report:p26:c0",
+     "commerzbank_2024_annual_report:p2:c0",
+     "commerzbank_2024_annual_report:p306:c1",
+     "commerzbank_2024_annual_report:p320:c0",
+     "commerzbank_2024_annual_report:p335:c0",
+     "commerzbank_2024_annual_report:p368:c0"
+    ]
+   },
+   "6": {
+    "hit@5": 0.0,
+    "hit@10": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "precision@5": 0.0,
+    "precision@10": 0.0,
+    "first_rank": null,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p457:c0",
+     "deutsche_bank_2024_annual_report:p55:c0",
+     "deutsche_bank_2024_annual_report:p94:c1",
+     "deutsche_bank_2024_annual_report:p72:c1",
+     "deutsche_bank_2024_annual_report:p5:c0"
+    ]
+   },
+   "7": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.08333333333333333,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 2,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p96:c1",
+     "deutsche_bank_2024_annual_report:p76:c0",
+     "deutsche_bank_2024_annual_report:p357:c1",
+     "deutsche_bank_2024_annual_report:p225:c1",
+     "deutsche_bank_2024_annual_report:p1:c0",
+     "deutsche_bank_2024_annual_report:p170:c0",
+     "deutsche_bank_2024_annual_report:p84:c2",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p95:c1"
+    ]
+   },
+   "8": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.375,
+    "recall@10": 0.625,
+    "precision@5": 0.8,
+    "precision@10": 0.7,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p334:c0",
+     "commerzbank_2024_annual_report:p332:c2",
+     "commerzbank_2024_annual_report:p331:c1",
+     "commerzbank_2024_annual_report:p334:c2",
+     "commerzbank_2024_annual_report:p47:c0",
+     "commerzbank_2024_annual_report:p8:c0",
+     "commerzbank_2024_annual_report:p305:c0",
+     "commerzbank_2024_annual_report:p332:c1",
+     "commerzbank_2024_annual_report:p330:c0",
+     "commerzbank_2024_annual_report:p24:c1"
+    ]
+   },
+   "9": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.3076923076923077,
+    "recall@10": 0.46153846153846156,
+    "precision@5": 0.8,
+    "precision@10": 0.6,
+    "first_rank": 1,
+    "top10": [
+     "deutsche_bank_2024_annual_report:p2:c0",
+     "deutsche_bank_2024_annual_report:p594:c0",
+     "deutsche_bank_2024_annual_report:p36:c0",
+     "deutsche_bank_2024_annual_report:p72:c0",
+     "deutsche_bank_2024_annual_report:p735:c1",
+     "deutsche_bank_2024_annual_report:p418:c1",
+     "deutsche_bank_2024_annual_report:p728:c0",
+     "deutsche_bank_2024_annual_report:p25:c1",
+     "deutsche_bank_2024_annual_report:p412:c0",
+     "deutsche_bank_2024_annual_report:p72:c1"
+    ]
+   },
+   "10": {
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.05263157894736842,
+    "recall@10": 0.15789473684210525,
+    "precision@5": 0.2,
+    "precision@10": 0.3,
+    "first_rank": 1,
+    "top10": [
+     "commerzbank_2024_annual_report:p47:c0",
+     "dz_bank_2024_annual_report:p4:c0",
+     "dz_bank_2024_annual_report:p526:c0",
+     "ing_2024_annual_report:p278:c0",
+     "dz_bank_2024_annual_report:p39:c1",
+     "commerzbank_2024_annual_report:p324:c0",
+     "dz_bank_2024_annual_report:p34:c2",
+     "dz_bank_2024_annual_report:p32:c0",
+     "dz_bank_2024_annual_report:p520:c0",
+     "commerzbank_2024_annual_report:p313:c0"
+    ]
+   }
+  }
+ }
+]
