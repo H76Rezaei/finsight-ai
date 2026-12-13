@@ -32,6 +32,27 @@ Page number and document stay on every chunk, so citations are unaffected. Keep 
 Test: run the benchmark questions before and after the cleanup and compare retrieval, especially for questions about
 risk, strategy and the financial statements.
 
+**Implemented (task 5, `src/finsight/paragraphs.py`), with two changes found while measuring:**
+
+- **Edges only.** Repeated blocks are compared with every number replaced by `#`, so page numbers match. That made
+  number-only blocks in the body of the page match too: the first version would have removed 188 real blocks from
+  DB 2024 (e.g. chart years `2024` on p.52), 68 from DB 2023 and 61 from DZ. So a repeated block is removed only if it
+  also lies entirely in the top or bottom 10% of the page. After the change: 0 blocks removed from the body of any page.
+- **Section names need their own rule.** DB and DZ running headers change per section, so no single header repeats on
+  30% of pages. A block starting in the top 10% that contains "Annual Report" (any case) is the running header: it is
+  removed from the text and its other lines become the paragraph's `section`, without lines found in at least 80% of
+  headers (the bank's name) and without bare page numbers. ING's breadcrumb line (`> Credit risk`) in the top strip is
+  used the same way.
+- **Commerzbank chapter menus.** Besides the side menu, Commerzbank prints a contents list of the current chapter at
+  the top (`302 Basis of the Commerzbank Group / 309 Economic report / ...`). It changes per chapter, so it stays under
+  30% (the largest is on 26% of pages). A top-strip block in which every line is a page number plus a title is removed
+  as navigation.
+
+Result on all 8 reports: 10,177 blocks left out (6,212 repeated, 3,589 headers, 376 chapter menus), listed per report in
+`data/processed/removed/<report>.tsv` by `scripts/build_paragraphs.py`. The longest removed text is 265 characters
+(a two-level DB header). Paragraphs with a section name: DB 94–96%, DZ 98–99%, ING 85–93%, Commerzbank 0% (its header
+holds only the page number and report title).
+
 ## D4. Hyphens at line ends: join only when the report confirms the word (planned, task 5)
 
 Example: `sustain-` / `ability` (DZ 2024 p.234). When chunking joins lines, a line ending in `letter-` followed by a
@@ -52,3 +73,17 @@ the same problem.
 
 Validation: CBK 2024 p.319 should give one paragraph instead of seven blocks; also check pages with headings, lists
 and tables; then compare chunk quality and retrieval.
+
+**Implemented (task 5, `merge_line_blocks` in `src/finsight/paragraphs.py`).** A one-line block joins the current
+paragraph unless it is indented (more than 5 pt right of the paragraph's left edge), the gap above it is larger than one
+line height, or its line height differs by more than 1.5 pt (a heading). Blocks with more than one visual line
+(two-line headings, table regions) are never merged. Lines at the same height are joined with a space, because in some
+justified lines PyMuPDF returns every word as its own line (CBK 2024 p.319, `secondary / effects / resulting`).
+
+Added after review with the project owner: a paragraph that ends without `. ! ? :` at the bottom of a column continues
+at the top of the next column if that block is not indented (CBK 2024 p.319: `... We also selectively` /
+`expanded our asset management services ...`). This fired 41 times in CBK 2023 and 63 times in CBK 2024; 12 random
+cases checked by eye were all correct continuations. A pull quote in the middle of the page is not joined.
+
+CBK 2024 p.319: 97 blocks → 6 text paragraphs plus the pull quote (2 pieces). Paragraphs per report: CBK 2023 8,888
+(from 23,427 blocks), CBK 2024 12,414 (from 32,340).
