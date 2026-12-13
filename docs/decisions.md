@@ -160,3 +160,27 @@ PyMuPDF text loses (DZ 2024 p.520: "Shareholders of DZ BANK / 2,221 / 2,130" wit
 Chunk set to use: `s400_o0_tables_nolabel` (16,280 chunks). Measured in `experiments/tables_in_chunks/RESULTS.md`:
 on the 10 benchmark questions hit@10 over all reports goes from 0.70 to 0.80 (BM25, English) and from 0.80 to 0.90
 (bge-m3, English and German).
+
+## D11. Hybrid search: BM25 + bge-m3 dense, fused with RRF (task 8)
+
+Chosen by the project owner on 2026-12-13 after `experiments/hybrid/RESULTS.md`. The retriever runs BM25 and bge-m3
+dense search (top 50 each, same report filter), and merges the two lists with Reciprocal Rank Fusion,
+`score = Σ 1/(60 + rank)`, so each chunk appears once and chunks found by both rank highest
+(`finsight.hybrid.HybridSearcher`). Scores are not combined directly because BM25 and cosine scores are on different
+scales.
+
+Measured on the 10 benchmark questions (text + table chunks, D10), English, within the right report: hit@10 1.00 vs
+0.90 for dense alone and 0.80 for BM25 alone; recall@10 0.45 vs 0.38 / 0.42. Cost: descriptive answers that dense
+puts at rank 1 (Q7 risks, Q8 strategy) move to rank 6–7, hit@5 0.80 → 0.70; the reranker (task 10) is meant to fix
+the order. Hybrid adds ~2 ms per query; encoding the question (~50 ms) dominates.
+
+Questions in another language than the reports: BM25 on the untranslated question is noise and lowers results
+(German: corpus hit@10 0.90 → 0.80), so the caller switches BM25 off (`use_bm25=False`) until the task-15 rewrite
+(D9) gives BM25 a query in the reports' language (`bm25_query=`). With a translated query, hybrid beats dense for
+German too (report hit@10 1.00 vs 0.90).
+
+Alternatives measured: bge-m3's own sparse vectors instead of BM25 (Qdrant could fuse dense + sparse by itself; it
+returns the same top 10 as our fusion). On text-only chunks it missed the table-label answers BM25 finds (Q4 not in top
+50, Q6 rank 20–31); with table chunks it is within one question of BM25 + dense. All three lists together: within
+one question as well, with a third index to keep. k = 10 instead of 60 looked better but was picked after seeing the
+same 10 questions. Re-test sparse and k on the golden set (task 13).

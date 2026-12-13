@@ -4,7 +4,7 @@ own ``rrf_fuse`` (tracker task 8).
 Qdrant's RRF formula is 1 / (rank + k - 1) with rank from 1, so Qdrant k = 61 equals our k = 60.
 Builds a throw-away in-memory collection with both bge-m3 vectors for all chunks.
 
-  python experiments/hybrid/check_qdrant_fusion.py
+  python experiments/hybrid/check_qdrant_fusion.py [chunk variant, default s400_o0_tables_nolabel]
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ DEPTH = 50
 
 
 def main() -> None:
-    meta = BM25Index.load(PROCESSED_DIR / "bm25" / "s400_o0").meta
+    meta = BM25Index.load(PROCESSED_DIR / "bm25" / (sys.argv[1] if len(sys.argv) > 1 else "s400_o0_tables_nolabel")).meta
     texts = [m["text"] for m in meta]
     dense = VectorCache(MODELS["bge-m3"]).matrix(texts)
     sparse_vecs = SparseCache().get(texts)

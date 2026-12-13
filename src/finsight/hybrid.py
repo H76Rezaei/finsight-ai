@@ -99,7 +99,7 @@ DenseSearch = Callable[[str, int, "list[str] | None"], list[Hit]]
 
 
 class HybridSearcher:
-    """BM25 + dense vector search fused with RRF: the retriever the RAG pipeline uses (task 8 decision, D10).
+    """BM25 + dense vector search fused with RRF: the retriever the RAG pipeline uses (task 8 decision, D11).
 
     ``bm25_query`` lets a caller give BM25 a different text than the vector search, e.g. the question rewritten
     into the reports' language (D9, task 15). ``use_bm25=False`` returns dense results only, for a question whose
@@ -120,7 +120,7 @@ class HybridSearcher:
         return rrf_fuse(lists, k=self.k, top=k)
 
 
-def open_default(variant: str = "s400_o0") -> HybridSearcher:
+def open_default(variant: str = "s400_o0_tables_nolabel") -> HybridSearcher:
     """Load the BM25 index, the Qdrant collection and bge-m3 as built by scripts/build_bm25.py and
     scripts/build_index.py bge-m3."""
     from finsight.config import PROCESSED_DIR

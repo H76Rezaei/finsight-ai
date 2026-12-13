@@ -17,11 +17,13 @@ Dense and sparse always get the original question.
 Scopes: corpus = all 8 reports; report = every method searches only the report(s) holding the evidence
 (as a bank/year filter would), then fusion. Relevance: page-level, eval/evidence_pages.json.
 
-  python experiments/hybrid/compare.py
+  python experiments/hybrid/compare.py --variant s400_o0_tables_nolabel   (default; text + Docling table chunks, D10)
+  python experiments/hybrid/compare.py --variant s400_o0                  (text chunks only, first run)
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 import time
@@ -63,7 +65,10 @@ def metrics(hits: list[Hit], ev: set) -> dict:
 
 
 def main() -> None:
-    bm25 = BM25Index.load(PROCESSED_DIR / "bm25" / "s400_o0")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--variant", default="s400_o0_tables_nolabel")
+    variant = ap.parse_args().variant
+    bm25 = BM25Index.load(PROCESSED_DIR / "bm25" / variant)
     meta = bm25.meta
     texts = [m["text"] for m in meta]
     doc_of = np.array([m["doc_id"] for m in meta])
@@ -117,7 +122,7 @@ def main() -> None:
                              "per_question": qs})
 
     OUT.mkdir(exist_ok=True)
-    (OUT / "results.json").write_text(json.dumps({"rows": rows, "timing_ms": {
+    (OUT / f"results_{variant}.json").write_text(json.dumps({"rows": rows, "timing_ms": {
         k: round(1000 * float(np.median(v)), 2) for k, v in timing.items()}}, indent=1, ensure_ascii=False),
         encoding="utf-8")
 
