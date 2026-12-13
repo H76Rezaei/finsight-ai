@@ -18,6 +18,7 @@ from qdrant_client import QdrantClient, models
 
 from finsight.chunks import Chunk
 from finsight.config import PROJECT_ROOT
+from finsight.retrieval import Hit
 
 DEFAULT_PATH = PROJECT_ROOT / "qdrant_db"
 
@@ -63,3 +64,13 @@ def search(client: QdrantClient, name: str, query_vector: np.ndarray, k: int = 1
 
 def _local(client: QdrantClient) -> bool:
     return client._client.__class__.__name__ == "QdrantLocal"  # payload indexes only matter on a server
+
+
+def search_hits(client: QdrantClient, name: str, query_vector: np.ndarray, k: int = 10,
+                doc_ids: list[str] | None = None) -> list[Hit]:
+    """Same as ``search`` but returns the shared ``Hit`` type (as BM25 does). ``doc_ids=[]`` returns nothing."""
+    if doc_ids is not None and not doc_ids:
+        return []
+    return [Hit(chunk_id=p.payload["chunk_id"], doc_id=p.payload["doc_id"], page=p.payload["page"],
+                section=p.payload["section"], text=p.payload["text"], score=float(p.score), method="vector")
+            for p in search(client, name, query_vector, k, doc_ids)]
