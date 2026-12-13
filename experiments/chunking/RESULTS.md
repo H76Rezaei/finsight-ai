@@ -26,8 +26,8 @@ one or two chunks and overlap only happens between chunks of the same page.
   every listed page was checked against the extracted text and the lists were extended with other pages that state
   the same figure with its label (e.g. Q5: CBK CET1 ratio 15.1% also on p.309, 320, 335; Q1: DB total net revenues
   also on p.25, 52, 454, 462, 735). Q8 now has p.330–334 (planned investments and outlook for 2025) instead of
-  p.331–335 (p.335 is risk factors and the start of the risk report). These lists are pending confirmation by the
-  project owner.
+  p.331–335 (p.335 is risk factors and the start of the risk report). The project owner confirmed these lists on
+  2026-12-13.
 - **Two search scopes:** *corpus* searches all 8 reports; *report* searches only the report(s) that hold the evidence,
   as if a bank/year filter had picked the right report. The second isolates chunking from the separate problem of
   finding the right report.

@@ -1,5 +1,5 @@
 {
-  "_note": "Evidence pages per benchmark question: PDF pages (1-based) where the answer is stated with its label. Started from 'Where the answer is' in eval/questions.md; checked against the extracted text on 2026-12-13 and extended with other pages that state the same figure (see experiments/chunking/RESULTS.md). Pending confirmation by the project owner.",
+  "_note": "Evidence pages per benchmark question: PDF pages (1-based) where the answer is stated with its label. Started from 'Where the answer is' in eval/questions.md; checked against the extracted text on 2026-12-13 and extended with other pages that state the same figure (see experiments/chunking/RESULTS.md). Confirmed by the project owner on 2026-12-13.",
   "1": {"deutsche_bank_2024_annual_report": [2, 25, 44, 52, 454, 462, 735]},
   "2": {"commerzbank_2024_annual_report": [47, 313, 319, 494, 495, 497]},
   "3": {"dz_bank_2024_annual_report": [520]},
