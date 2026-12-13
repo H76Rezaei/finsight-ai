@@ -116,3 +116,21 @@ hit@10 EN 0.60 vs 0.50, DE 0.80 vs 0.80); bge-m3 is about 4x cheaper to embed an
 can also produce sparse vectors for hybrid search (task 8). English-only bge-small-en fails on German questions.
 Overlap (~50 tokens) made no measurable difference with BM25 (task 5) or bge-m3, so the no-overlap chunks (`s400_o0`)
 are used. Re-check both choices on the golden set (task 11) and in the configuration comparison (task 13).
+
+## D9. Questions in another language than the reports: LLM rewrites the BM25 query (task 7, built in task 15)
+
+Decided by the project owner on 2026-12-13. BM25 matches words, so a German question over English reports finds
+almost nothing (BM25 hit@10 on the 10 German benchmark questions: 0.10 over all reports, 0.20 within the right
+report; English: 0.70 / 0.80; `experiments/bm25/RESULTS.md`). The question's language can be anything, and so can the
+reports' (e.g. an English question over German reports). So a query-rewriting step in the agent layer (tracker task 15,
+LangGraph) will compare the question's language with the language of the reports being searched and, if they differ,
+write the BM25 query in the reports' language. The same step can extract bank and year for the report filter. The
+vector search keeps the original question (bge-m3 is multilingual, D7/D8). The BM25 component itself stays
+language-neutral.
+
+Alternatives measured or considered: a local translation model (Helsinki-NLP/opus-mt-de-en, ~300 MB, ~0.7 s per
+question on CPU) raised German BM25 hit@10 to 0.60 / 0.70; it is kept as the baseline the LLM rewrite must beat in
+task 15, but not used (it covers only German→English and adds a model to ship). Skipping BM25 for other languages loses
+exact table-label matches (e.g. Q6 cash flow). A hand-made glossary breaks on unknown words.
+Until task 15, BM25 adds nothing for German questions; task 8 checks that this does not pull hybrid search below
+vector search alone.
