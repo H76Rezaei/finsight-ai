@@ -22,6 +22,7 @@ data/processed/*
 
 # Vector stores
 chroma_db/
+qdrant_db/
 *.faiss
 
 # Editors / OS
