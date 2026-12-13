@@ -29,6 +29,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from finsight.chunks import Chunk, page_chunks, read_chunks  # noqa: E402
 from finsight.extract import read_jsonl  # noqa: E402
+from finsight.benchmark import load_evidence, load_questions  # noqa: E402,F401  (re-exported for other experiments)
 from finsight.metrics import first_relevant_rank, hit_at_k, page_recall_at_k, precision_at_k  # noqa: E402
 from finsight.paragraphs import Paragraph  # noqa: E402
 
@@ -43,33 +44,6 @@ than that the their there these this to was were what which who with""".split())
 
 def tokenize(text: str) -> list[str]:
     return [t for t in re.findall(r"\w+", text.lower()) if t not in STOP]
-
-
-def load_questions() -> dict[str, str]:
-    qs = {}
-    for line in (ROOT / "eval" / "questions.md").read_text(encoding="utf-8").splitlines():
-        m = re.match(r"\|\s*(\d+)\s*\|[^|]*\|([^|]*)\|", line)
-        if m:
-            qs[m.group(1)] = m.group(2).strip()
-    return qs
-
-
-def load_evidence() -> dict[str, set[tuple[str, int]]]:
-    raw = json.loads((ROOT / "eval" / "evidence_pages.json").read_text(encoding="utf-8"))
-    return {q: {(doc, p) for doc, pages in v.items() for p in pages} for q, v in raw.items() if not q.startswith("_")}
-
-
-def raw_chunks() -> list[Chunk]:
-    """Baseline: every extracted block is a 'paragraph', nothing removed, no hyphen joining."""
-    out: list[Chunk] = []
-    for path in sorted((ROOT / "data" / "processed" / "pages").glob("*.jsonl")):
-        paras = [Paragraph(p.doc_id, p.page, None, b.text, b.lines) for p in read_jsonl(path) for b in p.blocks]
-        by_page: dict[int, list[Paragraph]] = {}
-        for para in paras:
-            by_page.setdefault(para.page, []).append(para)
-        for page in sorted(by_page):
-            out.extend(page_chunks(by_page[page], vocab=set(), max_tokens=400, overlap_tokens=0))
-    return out
 
 
 def load_variant(name: str) -> list[Chunk]:
