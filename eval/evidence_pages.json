@@ -1,14 +1,13 @@
 {
-  "_note": "Evidence pages per benchmark question: PDF pages (1-based) where the answer is stated with its label. Started from 'Where the answer is' in eval/questions.md; checked against the extracted text on 2026-12-13 and extended with other pages that state the same figure (see experiments/chunking/RESULTS.md). Confirmed by the project owner on 2026-12-13.",
-  "1": {"deutsche_bank_2024_annual_report": [2, 25, 44, 52, 454, 462, 735]},
+  "_note": "Evidence pages per benchmark question: PDF pages (1-based) where the answer is stated with its label. Started from 'Where the answer is' in eval/questions.md; checked against the extracted text on 2026-12-13 and extended with other pages that state the same figure (see experiments/chunking/RESULTS.md). Confirmed by the project owner on 2026-12-13. Extended again on 2026-12-13 (task 6) by pooling: every page in the top 10 of any method (BM25, bge-small-en, bge-m3, Qwen3; English and German; corpus and report scope) was checked; pages that state an asked figure with its label were added (partial answers count, as before). The project owner asked Claude to make these checks; reasons per page in experiments/vector_search/RESULTS.md.",
+  "1": {"deutsche_bank_2024_annual_report": [2, 5, 25, 36, 44, 52, 454, 462, 594, 729, 735]},
   "2": {"commerzbank_2024_annual_report": [47, 313, 319, 494, 495, 497]},
   "3": {"dz_bank_2024_annual_report": [520]},
-  "4": {"ing_2024_annual_report": [28, 29, 274]},
-  "5": {"commerzbank_2024_annual_report": [2, 309, 320, 335]},
+  "4": {"ing_2024_annual_report": [28, 29, 274, 276]},
+  "5": {"commerzbank_2024_annual_report": [2, 4, 25, 47, 306, 309, 313, 317, 320, 335, 501]},
   "6": {"deutsche_bank_2024_annual_report": [422]},
   "7": {"deutsche_bank_2024_annual_report": [76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87]},
   "8": {"commerzbank_2024_annual_report": [304, 305, 306, 330, 331, 332, 333, 334]},
-  "9": {"deutsche_bank_2024_annual_report": [44]},
-  "10": {"deutsche_bank_2024_annual_report": [2, 25, 44], "commerzbank_2024_annual_report": [319, 494],
-         "dz_bank_2024_annual_report": [2, 32], "ing_2024_annual_report": [28]}
+  "9": {"deutsche_bank_2024_annual_report": [2, 5, 25, 36, 44, 52, 454, 462, 594, 727, 728, 729, 735]},
+  "10": {"deutsche_bank_2024_annual_report": [2, 5, 25, 36, 44, 52, 454, 462, 594, 729, 735], "commerzbank_2024_annual_report": [47, 313, 319, 494], "dz_bank_2024_annual_report": [2, 32], "ing_2024_annual_report": [28]}
 }
