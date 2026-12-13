@@ -5,7 +5,8 @@ Vectors are cached per model, keyed by a hash of the chunk text, so
 - chunks that are identical in both variants (no overlap / overlap) are embedded only once.
 
 Cache layout: data/processed/embeddings/<model_slug>/shard_00000.npz  (keys: hashes, vectors)
-All vectors are L2-normalised, so cosine similarity = dot product.
+All vectors are L2-normalised in float32 (again after a bfloat16 model, whose own normalisation leaves norms off
+by up to ~0.3%), so cosine similarity = dot product and matches Qdrant's cosine scores.
 """
 
 from __future__ import annotations
@@ -68,7 +69,12 @@ def encode_queries(model, spec: ModelSpec, queries: list[str]) -> np.ndarray:
     elif spec.query_prompt:
         kwargs["prompt"] = spec.query_prompt
     kwargs["convert_to_tensor"], kwargs["convert_to_numpy"] = True, False
-    return model.encode(queries, **kwargs).float().cpu().numpy()
+    return _unit(model.encode(queries, **kwargs).float().cpu().numpy())
+
+
+def _unit(vectors: np.ndarray) -> np.ndarray:
+    vectors = vectors.astype(np.float32)
+    return vectors / np.linalg.norm(vectors, axis=1, keepdims=True)
 
 
 class VectorCache:
@@ -100,7 +106,7 @@ class VectorCache:
         self.vectors.update(zip(hashes, vectors))
 
     def matrix(self, texts: list[str]) -> np.ndarray:
-        return np.stack([self.vectors[text_hash(t)] for t in texts])
+        return _unit(np.stack([self.vectors[text_hash(t)] for t in texts]))
 
 
 def fill_cache(model, cache: VectorCache, texts: list[str], batch: int = 64,

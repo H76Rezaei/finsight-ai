@@ -14,7 +14,10 @@ Code: `src/finsight/embed.py` (models, resumable vector cache), `src/finsight/ve
 - **Questions:** the 10 benchmark questions (`eval/questions.md`) and their German versions
   (`eval/questions_de.json`, approved by the project owner). Same evidence pages for both languages.
 - **Search:** exact cosine similarity over all chunks. Qdrant (D6) returned the identical top 10 on all
-  40 checked queries (10 questions x 2 languages x with/without report filter).
+  40 checked queries (10 questions x 2 languages x with/without report filter) for each of the three models.
+  At first bge-m3 matched only 8/40 (same chunks, a few swapped near-ties): bfloat16 output left vector lengths
+  off by up to ~0.3%, so Qdrant's cosine and the plain dot product differed by up to 0.003. Vectors are now
+  re-normalised in float32; after that 40/40 for all models.
 - **BM25:** as in task 5 (rank_bm25, English stop words). It is the task-5 stand-in, not the task-7 BM25.
 - **Metrics, scopes:** as in `experiments/chunking/RESULTS.md` (page-level relevance; *corpus* = all 8 reports,
   *report* = only the report(s) that hold the evidence).
@@ -51,33 +54,33 @@ evidence lists grew.
 | corpus | BM25 | en | 0.10 | 0.40 | 0.02 | 0.06 | 0.04 | 0.06 |
 | corpus | bge-small-en | en | 0.40 | 0.40 | 0.06 | 0.13 | 0.16 | 0.16 |
 | corpus | Qwen3-0.6B | en | 0.50 | 0.50 | 0.12 | 0.20 | 0.26 | 0.22 |
-| corpus | bge-m3 | en | 0.60 | 0.60 | 0.10 | 0.18 | 0.22 | 0.18 |
+| corpus | bge-m3 | en | 0.60 | 0.60 | 0.12 | 0.18 | 0.24 | 0.18 |
 | corpus | BM25 | de | 0.10 | 0.10 | 0.01 | 0.02 | 0.02 | 0.02 |
 | corpus | bge-small-en | de | 0.10 | 0.30 | 0.01 | 0.05 | 0.02 | 0.05 |
 | corpus | Qwen3-0.6B | de | 0.70 | 0.80 | 0.12 | 0.20 | 0.20 | 0.21 |
-| corpus | bge-m3 | de | 0.80 | 0.80 | 0.17 | 0.22 | 0.32 | 0.22 |
+| corpus | bge-m3 | de | 0.80 | 0.80 | 0.16 | 0.22 | 0.30 | 0.22 |
 | report | BM25 | en | 0.40 | 0.60 | 0.09 | 0.36 | 0.22 | 0.24 |
 | report | bge-small-en | en | 0.40 | 0.60 | 0.12 | 0.21 | 0.28 | 0.26 |
 | report | Qwen3-0.6B | en | 0.50 | 0.50 | 0.16 | 0.26 | 0.34 | 0.29 |
-| report | bge-m3 | en | 0.60 | 0.60 | 0.16 | 0.25 | 0.34 | 0.30 |
+| report | bge-m3 | en | 0.60 | 0.60 | 0.16 | 0.24 | 0.34 | 0.29 |
 | report | BM25 | de | 0.20 | 0.30 | 0.04 | 0.07 | 0.06 | 0.07 |
 | report | bge-small-en | de | 0.50 | 0.70 | 0.08 | 0.11 | 0.14 | 0.11 |
 | report | Qwen3-0.6B | de | 0.70 | 0.80 | 0.18 | 0.26 | 0.34 | 0.29 |
-| report | bge-m3 | de | 0.80 | 0.80 | 0.20 | 0.32 | 0.40 | 0.35 |
+| report | bge-m3 | de | 0.80 | 0.80 | 0.19 | 0.31 | 0.38 | 0.34 |
 
 Rank of the first relevant chunk, corpus scope (— = not in top 50):
 
 | Q | BM25 en | BM25 de | bge-small en | bge-small de | Qwen3 en | Qwen3 de | bge-m3 en | bge-m3 de |
 |---|---|---|---|---|---|---|---|---|
-| 1 DB total net revenues | 7 | — | 1 | 5 | 1 | 2 | 2 | 3 |
-| 2 CBK total income | 9 | — | 14 | — | 1 | 1 | 3 | 2 |
-| 3 DZ net profit attributable | — | — | — | — | 20 | — | 19 | 19 |
+| 1 DB total net revenues | 7 | — | 1 | 5 | 1 | 2 | 3 | 3 |
+| 2 CBK total income | 9 | — | 14 | — | 1 | 1 | 3 | 3 |
+| 3 DZ net profit attributable | — | — | — | — | 20 | — | 19 | 22 |
 | 4 ING operating expenses | — | — | — | 47 | — | 4 | — | 2 |
 | 5 CBK CET1 ratio | 3 | 3 | 1 | 11 | 3 | 3 | 2 | 3 |
 | 6 DB operating cash flow | 25 | — | 32 | — | — | — | — | — |
 | 7 DB risks | — | — | — | 14 | — | 1 | 42 | 2 |
-| 8 CBK strategy 2025 | — | 28 | 3 | 6 | 2 | 2 | 3 | 2 |
-| 9 DB revenues/profit 2022–24 | 7 | — | 1 | 6 | 2 | 2 | 2 | 2 |
+| 8 CBK strategy 2025 | — | 28 | 3 | 6 | 2 | 2 | 2 | 2 |
+| 9 DB revenues/profit 2022–24 | 7 | — | 1 | 6 | 2 | 2 | 3 | 2 |
 | 10 cross-bank income | — | — | 13 | 15 | 40 | 7 | 4 | 1 |
 
 ## Overlap vs no overlap (bge-m3)
@@ -88,8 +91,8 @@ Rank of the first relevant chunk, corpus scope (— = not in top 50):
 | corpus | s400_o50 | en | 0.50 | 0.60 | 0.16 | 0.19 |
 | corpus | s400_o0 | de | 0.80 | 0.80 | 0.22 | 0.22 |
 | corpus | s400_o50 | de | 0.80 | 0.80 | 0.24 | 0.23 |
-| report | s400_o0 | en | 0.60 | 0.60 | 0.25 | 0.30 |
-| report | s400_o50 | en | 0.60 | 0.60 | 0.26 | 0.30 |
+| report | s400_o0 | en | 0.60 | 0.60 | 0.24 | 0.29 |
+| report | s400_o50 | en | 0.60 | 0.60 | 0.23 | 0.29 |
 
 Differences are one question or less, as with BM25 in task 5. Overlap adds 3% chunks for no measured gain.
 Qwen3 was not run on the overlap variant (another ~1.2 h of embedding for a question the bge-m3 run already

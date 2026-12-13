@@ -912,35 +912,35 @@
   "lang": "en",
   "scope": "corpus",
   "variant": "s400_o50",
-  "query_s": 0.02944154739379883,
+  "query_s": 0.03309764862060547,
   "mean": {
    "hit@5": 0.5,
    "hit@10": 0.6,
-   "recall@5": 0.0948135198135198,
+   "recall@5": 0.1039044289044289,
    "recall@10": 0.1617035742035742,
-   "precision@5": 0.18,
+   "precision@5": 0.2,
    "precision@10": 0.19
   },
   "questions": {
    "1": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 0.2727272727272727,
+    "recall@5": 0.36363636363636365,
     "recall@10": 0.36363636363636365,
-    "precision@5": 0.6,
+    "precision@5": 0.8,
     "precision@10": 0.5,
     "first_rank": 2,
     "top10": [
      "deutsche_bank_2024_annual_report:p1:c0 'Deutsche\\xa0Bank\\n\\nAnnual Report 2024'",
      "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
-     "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
-     "deutsche_bank_2023_annual_report:p71:c1 '7 Distributions in form of common share dividend paid and share buybacks for can'",
+     "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2024_annual_report:p25:c2 'more predictable revenue streams. Deutsche Bank confirms its revenue goal of aro'",
+     "deutsche_bank_2023_annual_report:p71:c1 '7 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p409:c1 'In 2024, Deutsche Bank AG recorded a net profit of € 2.9 billion compared to net'",
+     "deutsche_bank_2023_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank reported a net profit of € 4.9 billion '",
      "deutsche_bank_2023_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2023 2022 Group financial targets Post-tax ret'",
-     "deutsche_bank_2024_annual_report:p25:c1 'disciplined execution, driving revenue growth as well as operational and capital'",
-     "deutsche_bank_2023_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank reported a net profit of € 4.9 billion '"
+     "deutsche_bank_2024_annual_report:p25:c1 'disciplined execution, driving revenue growth as well as operational and capital'"
     ]
    },
    "2": {
@@ -952,14 +952,14 @@
     "precision@10": 0.2,
     "first_rank": 5,
     "top10": [
-     "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
      "commerzbank_2024_annual_report:p416:c0 '(23) Net income by measurement category\\n\\nNet income consists of remeasurements t'",
+     "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
      "commerzbank_2024_annual_report:p325:c1 'Tax expenses amounted to €213m for the year under review, compared with €410m in'",
      "commerzbank_2023_annual_report:p197:c1 'Total comprehensive income, which includes both consolidated profit/loss and oth'",
      "commerzbank_2024_annual_report:p313:c0 'Financial performance, assets, liabilities and financial position\\n\\n2024 was anot'",
      "commerzbank_2023_annual_report:p215:c1 'focused approach, Commerzbank, like mBank, seeks to achieve income that is as hi'",
-     "commerzbank_2024_annual_report:p47:c0 'Combined Management Report\\n\\n› In the Combined Management Report, we provide in-d'",
      "commerzbank_2023_annual_report:p185:c0 'Group management report\\n\\n› In the Group management report, we provide in-depth i'",
+     "commerzbank_2024_annual_report:p47:c0 'Combined Management Report\\n\\n› In the Combined Management Report, we provide in-d'",
      "commerzbank_2023_annual_report:p347:c1 '1 Adjusted presentation.\\n\\nThe total value of fixed assets in Commerzbank Group w'",
      "commerzbank_2024_annual_report:p314:c0 'Statement of comprehensive income I €m 2024 2023 Change\\n\\nNet interest income 8,3'"
     ]
@@ -971,18 +971,18 @@
     "recall@10": 0.0,
     "precision@5": 0.0,
     "precision@10": 0.0,
-    "first_rank": 20,
+    "first_rank": 21,
     "top10": [
      "dz_bank_2024_annual_report:p34:c1 'The DZ BANK Group increased its net profit to €2,390 million in 2024, compared w'",
      "dz_bank_2024_annual_report:p4:c0 'Dr. Cornelius Riese, Chief Executive Officer\\n\\nDear Shareholders,\\n\\nIn 2024, we we'",
      "dz_bank_2024_annual_report:p32:c0 '3 Financial performance\\n\\n3.1 Financial performance at a glance Against a backdro'",
-     "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'",
      "dz_bank_2024_annual_report:p521:c0 'Statement of comprehensive income for the period January 1 to December 31, 2024\\n'",
+     "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'",
      "dz_bank_2024_annual_report:p5:c2 '€4.60 billion), primarily due to the absence of the bank levy. By contrast, ther'",
      "dz_bank_2024_annual_report:p753:c2 'year financial report for the period ended June 30, 2024 and any other interim f'",
      "dz_bank_2024_annual_report:p2:c0 'Key figures\\n\\nDZ BANK GROUP\\n\\n€ million 2024 2023\\n\\nFINANCIAL PERFORMANCE\\n\\nIncome 1'",
-     "dz_bank_2023_annual_report:p4:c0 'Uwe Fröhlich (left) and Dr. Cornelius Riese, Co-Chief Executive Officers\\n\\nDear S'",
-     "dz_bank_2024_annual_report:p116:c1 'relevant to DZ BANK. The mandatory minimum capital requirements relevant to the '"
+     "dz_bank_2024_annual_report:p116:c1 'relevant to DZ BANK. The mandatory minimum capital requirements relevant to the '",
+     "dz_bank_2023_annual_report:p4:c0 'Uwe Fröhlich (left) and Dr. Cornelius Riese, Co-Chief Executive Officers\\n\\nDear S'"
     ]
    },
    "4": {
@@ -997,9 +997,9 @@
      "ing_2024_annual_report:p7:c0 'ING\\n\\nat a glance'",
      "ing_2023_annual_report:p332:c3 'EU Taxonomy The EU Taxonomy reporting is prepared according to the prudential co'",
      "ing_2024_annual_report:p157:c0 'Ratings\\n\\nING’s credit ratings and outlook are shown in the table below. Each of '",
-     "ing_2023_annual_report:p90:c2 'There were no transactions reported in 2023 in which there were conflicts of int'",
      "ing_2023_annual_report:p400:c0 'such ESEF reporting package is also available on ing.com. In the event of any di'",
      "ing_2023_annual_report:p309:c0 'Main credit ratings of ING at 31 December 2023\\n\\nS&P Moody’s Fitch GBB-Rating ING'",
+     "ing_2023_annual_report:p90:c2 'There were no transactions reported in 2023 in which there were conflicts of int'",
      "ing_2023_annual_report:p304:c1 'creation of these structured entity counterparties. These entities are generally'",
      "ing_2023_annual_report:p302:c1 'Statutory place of Incorporation Country of operation ING Bank N.V. Amsterdam th'",
      "ing_2024_annual_report:p48:c0 'Corporate governance\\n\\nThis section contains an overview of ING’s corporate gover'",
@@ -1039,13 +1039,13 @@
      "deutsche_bank_2024_annual_report:p409:c1 'In 2024, Deutsche Bank AG recorded a net profit of € 2.9 billion compared to net'",
      "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
-     "deutsche_bank_2023_annual_report:p71:c1 '7 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2023_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank reported a net profit of € 4.9 billion '",
+     "deutsche_bank_2023_annual_report:p71:c1 '7 Distributions in form of common share dividend paid and share buybacks for can'",
+     "deutsche_bank_2024_annual_report:p25:c2 'more predictable revenue streams. Deutsche Bank confirms its revenue goal of aro'",
      "deutsche_bank_2023_annual_report:p234:c1 'In 2023, Deutsche Bank AG recorded a net profit of € 5.0 billion compared to net'",
      "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
-     "deutsche_bank_2024_annual_report:p25:c2 'more predictable revenue streams. Deutsche Bank confirms its revenue goal of aro'",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
-     "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'"
+     "deutsche_bank_2023_annual_report:p36:c3 '7 Distributions in form of common share dividend paid and share buybacks for can'"
     ]
    },
    "7": {
@@ -1084,8 +1084,8 @@
      "commerzbank_2024_annual_report:p47:c0 'Combined Management Report\\n\\n› In the Combined Management Report, we provide in-d'",
      "commerzbank_2024_annual_report:p331:c1 'Managing opportunities at Commerzbank\\n\\nAs already described in the industry outl'",
      "commerzbank_2024_annual_report:p4:c1 'significantly better than our most recent forecast last autumn. With an increase'",
-     "commerzbank_2023_annual_report:p6:c0 'With our updated strategy communicated on 8 November 2023, we are sending a clea'",
      "commerzbank_2024_annual_report:p332:c2 'The “Momentum” strategy focuses on growth and transformation. The Bank is aiming'",
+     "commerzbank_2023_annual_report:p6:c0 'With our updated strategy communicated on 8 November 2023, we are sending a clea'",
      "commerzbank_2024_annual_report:p4:c0 'We are living in turbulent times of profound political, social and economic uphe'",
      "commerzbank_2024_annual_report:p334:c0 'Commerzbank wants to offer every customer the right model for their everyday ban'"
     ]
@@ -1097,15 +1097,15 @@
     "recall@10": 0.3076923076923077,
     "precision@5": 0.2,
     "precision@10": 0.4,
-    "first_rank": 3,
+    "first_rank": 5,
     "top10": [
      "deutsche_bank_2023_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2023 2022 Group financial targets Post-tax ret'",
      "deutsche_bank_2023_annual_report:p71:c1 '7 Distributions in form of common share dividend paid and share buybacks for can'",
-     "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2023_annual_report:p36:c3 '7 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
-     "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
+     "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2024_annual_report:p735:c1 'Net income attributable to noncontrolling interests 139 119 134 144 129 Net inco'",
+     "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
      "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2023_annual_report:p234:c1 'In 2023, Deutsche Bank AG recorded a net profit of € 5.0 billion compared to net'"
@@ -1118,7 +1118,7 @@
     "recall@10": 0.05555555555555555,
     "precision@5": 0.0,
     "precision@10": 0.1,
-    "first_rank": 9,
+    "first_rank": 10,
     "top10": [
      "deutsche_bank_2024_annual_report:p309:c2 'thereof: Retail 10.5 8.9 19.3 6.6 0.4 0.7 8.2 14.7 4.4 4.1 4.5 4.3\\n\\nthereof: Con'",
      "dz_bank_2023_annual_report:p406:c2 '4) Profit-and-loss transfer agreement with DZ BANK (direct or indirect).\\n\\n5) Sec'",
@@ -1128,8 +1128,8 @@
      "deutsche_bank_2023_annual_report:p5:c2 'book, we were able to limit loan losses and loan loss provisions. The latter was'",
      "dz_bank_2023_annual_report:p59:c2 'the same level as in 2023 but, based on current assessments, general and adminis'",
      "deutsche_bank_2024_annual_report:p310:c2 'thereof: Retail 8.8 8.7 17.0 6.5 0.3 0.6 7.1 12.7 4.4 4.1 4.5 4.4\\n\\nthereof: Cons'",
-     "deutsche_bank_2024_annual_report:p36:c1 'reaffirms its ambition to exceed its capital distribution goal of € 8 billion in'",
-     "deutsche_bank_2024_annual_report:p310:c3 'thereof: Others2 41.6 41.1 107.4 41.1 4.4 8.9 18.5 38.5 4.5 3.8 4.7 4.4 In the s'"
+     "deutsche_bank_2024_annual_report:p310:c3 'thereof: Others2 41.6 41.1 107.4 41.1 4.4 8.9 18.5 38.5 4.5 3.8 4.7 4.4 In the s'",
+     "deutsche_bank_2024_annual_report:p36:c1 'reaffirms its ambition to exceed its capital distribution goal of € 8 billion in'"
     ]
    }
   }
@@ -1139,14 +1139,14 @@
   "lang": "en",
   "scope": "report",
   "variant": "s400_o50",
-  "query_s": 0.02944154739379883,
+  "query_s": 0.03309764862060547,
   "mean": {
    "hit@5": 0.6,
    "hit@10": 0.6,
    "recall@5": 0.1506021756021756,
-   "recall@10": 0.25586635586635587,
+   "recall@10": 0.23225524475524476,
    "precision@5": 0.33999999999999997,
-   "precision@10": 0.3
+   "precision@10": 0.29
   },
   "questions": {
    "1": {
@@ -1160,8 +1160,8 @@
     "top10": [
      "deutsche_bank_2024_annual_report:p1:c0 'Deutsche\\xa0Bank\\n\\nAnnual Report 2024'",
      "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
-     "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
+     "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2024_annual_report:p25:c2 'more predictable revenue streams. Deutsche Bank confirms its revenue goal of aro'",
      "deutsche_bank_2024_annual_report:p409:c1 'In 2024, Deutsche Bank AG recorded a net profit of € 2.9 billion compared to net'",
      "deutsche_bank_2024_annual_report:p25:c1 'disciplined execution, driving revenue growth as well as operational and capital'",
@@ -1174,13 +1174,13 @@
     "hit@5": 1.0,
     "hit@10": 1.0,
     "recall@5": 0.3333333333333333,
-    "recall@10": 0.5,
+    "recall@10": 0.3333333333333333,
     "precision@5": 0.4,
-    "precision@10": 0.3,
+    "precision@10": 0.2,
     "first_rank": 4,
     "top10": [
-     "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
      "commerzbank_2024_annual_report:p416:c0 '(23) Net income by measurement category\\n\\nNet income consists of remeasurements t'",
+     "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
      "commerzbank_2024_annual_report:p325:c1 'Tax expenses amounted to €213m for the year under review, compared with €410m in'",
      "commerzbank_2024_annual_report:p313:c0 'Financial performance, assets, liabilities and financial position\\n\\n2024 was anot'",
      "commerzbank_2024_annual_report:p47:c0 'Combined Management Report\\n\\n› In the Combined Management Report, we provide in-d'",
@@ -1188,7 +1188,7 @@
      "commerzbank_2024_annual_report:p315:c0 'Net of non-controlling interests, a consolidated profit of €2,677m was attributa'",
      "commerzbank_2024_annual_report:p25:c1 'Commerzbank share – key figures\\n\\nWith a lower number of shares following the suc'",
      "commerzbank_2024_annual_report:p414:c0 '(21) Restructuring expenses\\n\\n€m 2024 2023 Change in % Expenses for restructuring'",
-     "commerzbank_2024_annual_report:p319:c1 'income ratio. As a result of our sustained cost discipline and dynamic earnings '"
+     "commerzbank_2024_annual_report:p324:c0 'Introduction\\n\\nSupplementing the reporting on the Commerzbank Group, Commerzbank '"
     ]
    },
    "3": {
@@ -1198,13 +1198,13 @@
     "recall@10": 0.0,
     "precision@5": 0.0,
     "precision@10": 0.0,
-    "first_rank": 15,
+    "first_rank": 16,
     "top10": [
      "dz_bank_2024_annual_report:p34:c1 'The DZ BANK Group increased its net profit to €2,390 million in 2024, compared w'",
      "dz_bank_2024_annual_report:p4:c0 'Dr. Cornelius Riese, Chief Executive Officer\\n\\nDear Shareholders,\\n\\nIn 2024, we we'",
      "dz_bank_2024_annual_report:p32:c0 '3 Financial performance\\n\\n3.1 Financial performance at a glance Against a backdro'",
-     "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'",
      "dz_bank_2024_annual_report:p521:c0 'Statement of comprehensive income for the period January 1 to December 31, 2024\\n'",
+     "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'",
      "dz_bank_2024_annual_report:p5:c2 '€4.60 billion), primarily due to the absence of the bank levy. By contrast, ther'",
      "dz_bank_2024_annual_report:p753:c2 'year financial report for the period ended June 30, 2024 and any other interim f'",
      "dz_bank_2024_annual_report:p2:c0 'Key figures\\n\\nDZ BANK GROUP\\n\\n€ million 2024 2023\\n\\nFINANCIAL PERFORMANCE\\n\\nIncome 1'",
@@ -1219,15 +1219,15 @@
     "recall@10": 0.0,
     "precision@5": 0.0,
     "precision@10": 0.0,
-    "first_rank": 42,
+    "first_rank": 44,
     "top10": [
      "ing_2024_annual_report:p7:c0 'ING\\n\\nat a glance'",
      "ing_2024_annual_report:p157:c0 'Ratings\\n\\nING’s credit ratings and outlook are shown in the table below. Each of '",
      "ing_2024_annual_report:p48:c0 'Corporate governance\\n\\nThis section contains an overview of ING’s corporate gover'",
      "ing_2024_annual_report:p320:c0 '4. Unconsolidated Securitisation programme\\n\\nIn 2013 ING transferred financial as'",
      "ing_2024_annual_report:p318:c0 '42   Consolidated companies and businesses acquired and divested\\n\\nAcquisitions a'",
-     "ing_2024_annual_report:p177:c1 'Total 931,552\\n\\nThe above tables gives an overview of the collateralisation of IN'",
      "ing_2024_annual_report:p243:c3 '1.6   Consolidation\\n\\nING Group comprises ING Groep N.V. (the Parent Company), IN'",
+     "ing_2024_annual_report:p177:c1 'Total 931,552\\n\\nThe above tables gives an overview of the collateralisation of IN'",
      "ing_2024_annual_report:p315:c2 'final. However, in a separate ruling, the Court ordered the prosecution of ING’s'",
      "ing_2024_annual_report:p51:c2 'Details of the remuneration of members of the EB, including shares granted to th'",
      "ing_2024_annual_report:p445:c0 'This Annual Report may contain inactive textual addresses to internet websites o'"
@@ -1248,8 +1248,8 @@
      "commerzbank_2024_annual_report:p2:c0 'Key figures\\n\\nIncome statement 1.1. – 31.12.2024 1.1. – 31.12.2023 Operating prof'",
      "commerzbank_2024_annual_report:p4:c1 'significantly better than our most recent forecast last autumn. With an increase'",
      "commerzbank_2024_annual_report:p544:c1 'Balance sheet | €bn 2024 2023 2022 2021 2020 Total assets 554.6 517.2 477.4 467.'",
-     "commerzbank_2024_annual_report:p47:c0 'Combined Management Report\\n\\n› In the Combined Management Report, we provide in-d'",
      "commerzbank_2024_annual_report:p501:c0 '(63) Selected key regulatory figures\\n\\nThe following chart shows the composition '",
+     "commerzbank_2024_annual_report:p47:c0 'Combined Management Report\\n\\n› In the Combined Management Report, we provide in-d'",
      "commerzbank_2024_annual_report:p315:c0 'Net of non-controlling interests, a consolidated profit of €2,677m was attributa'",
      "commerzbank_2024_annual_report:p25:c1 'Commerzbank share – key figures\\n\\nWith a lower number of shares following the suc'"
     ]
@@ -1266,13 +1266,13 @@
      "deutsche_bank_2024_annual_report:p409:c1 'In 2024, Deutsche Bank AG recorded a net profit of € 2.9 billion compared to net'",
      "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
-     "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
      "deutsche_bank_2024_annual_report:p25:c2 'more predictable revenue streams. Deutsche Bank confirms its revenue goal of aro'",
+     "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
      "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p594:c1 'across all business areas, driven by net interest and noninterest income. The ba'",
      "deutsche_bank_2024_annual_report:p412:c0 'Taxes\\n\\nIn 2024, the bank recorded a tax expense of € 955 million compared to a b'",
-     "deutsche_bank_2024_annual_report:p25:c1 'disciplined execution, driving revenue growth as well as operational and capital'"
+     "deutsche_bank_2024_annual_report:p5:c0 'I\\n\\nLetter from the Chief Executive Officer\\n\\nDear Shareholders,\\n\\nOnce again, we l'"
     ]
    },
    "7": {
@@ -1282,7 +1282,7 @@
     "recall@10": 0.0,
     "precision@5": 0.0,
     "precision@10": 0.0,
-    "first_rank": 17,
+    "first_rank": 18,
     "top10": [
      "deutsche_bank_2024_annual_report:p135:c1 'consuming the risk exposure from the former and the appetite levels from the lat'",
      "deutsche_bank_2024_annual_report:p135:c0 'Risk & Control Assessment: The risk and control assessment process comprise of a'",
@@ -1290,19 +1290,19 @@
      "deutsche_bank_2024_annual_report:p425:c0 'Disclosures on climate related risk can be found in the section, “Risk and Capit'",
      "deutsche_bank_2024_annual_report:p177:c3 'All credit exposures are subject to the same credit underwriting requirements st'",
      "deutsche_bank_2024_annual_report:p593:c0 'Introduction\\n\\nThe Compensation Report for the year 2024 provides detailed inform'",
-     "deutsche_bank_2024_annual_report:p96:c1 'on Deutsche Bank’s automotive and supplier portfolio thus far with only moderate'",
      "deutsche_bank_2024_annual_report:p93:c0 'Introduction\\n\\nDisclosures in line with IFRS 7\\n\\nThe following Risk Report provide'",
+     "deutsche_bank_2024_annual_report:p96:c1 'on Deutsche Bank’s automotive and supplier portfolio thus far with only moderate'",
      "deutsche_bank_2024_annual_report:p15:c0 'XI\\n\\nIn 2024, the Risk Committee met six times – two meetings were with physical '",
-     "deutsche_bank_2024_annual_report:p118:c0 'IFRS 9 model results\\n\\nProvision for credit losses was € 1.8 billion in 2024, up '"
+     "deutsche_bank_2024_annual_report:p95:c1 'The table below shows Deutsche Bank’s overall risk position as measured by the e'"
     ]
    },
    "8": {
     "hit@5": 1.0,
     "hit@10": 1.0,
     "recall@5": 0.25,
-    "recall@10": 0.5,
+    "recall@10": 0.375,
     "precision@5": 0.6,
-    "precision@10": 0.5,
+    "precision@10": 0.4,
     "first_rank": 1,
     "top10": [
      "commerzbank_2024_annual_report:p332:c1 'strengthening its range of financing solutions, particularly for large corporate'",
@@ -1313,8 +1313,8 @@
      "commerzbank_2024_annual_report:p4:c0 'We are living in turbulent times of profound political, social and economic uphe'",
      "commerzbank_2024_annual_report:p334:c0 'Commerzbank wants to offer every customer the right model for their everyday ban'",
      "commerzbank_2024_annual_report:p8:c0 'Commerzbank implemented its strategy systematically in the 2024 financial year a'",
-     "commerzbank_2024_annual_report:p305:c0 'previous target of 12.3%. In September 2024, it still expected the cost income r'",
-     "commerzbank_2024_annual_report:p24:c2 'instruments. On 26 September 2024, Commerzbank published an update to its “Strat'"
+     "commerzbank_2024_annual_report:p24:c2 'instruments. On 26 September 2024, Commerzbank published an update to its “Strat'",
+     "commerzbank_2024_annual_report:p24:c1 'The Commerzbank share\\n\\nThe European banking sector was influenced by a number of'"
     ]
    },
    "9": {
@@ -1324,37 +1324,37 @@
     "recall@10": 0.5384615384615384,
     "precision@5": 0.6,
     "precision@10": 0.8,
-    "first_rank": 1,
+    "first_rank": 2,
     "top10": [
-     "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
-     "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
+     "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2024_annual_report:p735:c1 'Net income attributable to noncontrolling interests 139 119 134 144 129 Net inco'",
+     "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
      "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2024_annual_report:p36:c2 'Cost/income ratio3 Below 62.5%4 76.3% 75.1% Capital objectives Common Equity Tie'",
      "deutsche_bank_2024_annual_report:p727:c2 'Profit (loss) attributable to additional equity components 125 264 159 27 93 668'",
-     "deutsche_bank_2024_annual_report:p25:c1 'disciplined execution, driving revenue growth as well as operational and capital'",
-     "deutsche_bank_2024_annual_report:p5:c0 'I\\n\\nLetter from the Chief Executive Officer\\n\\nDear Shareholders,\\n\\nOnce again, we l'"
+     "deutsche_bank_2024_annual_report:p5:c0 'I\\n\\nLetter from the Chief Executive Officer\\n\\nDear Shareholders,\\n\\nOnce again, we l'",
+     "deutsche_bank_2024_annual_report:p25:c1 'disciplined execution, driving revenue growth as well as operational and capital'"
     ]
    },
    "10": {
     "hit@5": 1.0,
     "hit@10": 1.0,
     "recall@5": 0.05555555555555555,
-    "recall@10": 0.1111111111111111,
+    "recall@10": 0.16666666666666666,
     "precision@5": 0.2,
-    "precision@10": 0.2,
-    "first_rank": 4,
+    "precision@10": 0.3,
+    "first_rank": 5,
     "top10": [
      "deutsche_bank_2024_annual_report:p309:c2 'thereof: Retail 10.5 8.9 19.3 6.6 0.4 0.7 8.2 14.7 4.4 4.1 4.5 4.3\\n\\nthereof: Con'",
      "ing_2024_annual_report:p358:c2 'countries and consisted of different products, channels and self-service capabil'",
      "deutsche_bank_2024_annual_report:p310:c2 'thereof: Retail 8.8 8.7 17.0 6.5 0.3 0.6 7.1 12.7 4.4 4.1 4.5 4.4\\n\\nthereof: Cons'",
-     "deutsche_bank_2024_annual_report:p36:c1 'reaffirms its ambition to exceed its capital distribution goal of € 8 billion in'",
      "deutsche_bank_2024_annual_report:p310:c3 'thereof: Others2 41.6 41.1 107.4 41.1 4.4 8.9 18.5 38.5 4.5 3.8 4.7 4.4 In the s'",
+     "deutsche_bank_2024_annual_report:p36:c1 'reaffirms its ambition to exceed its capital distribution goal of € 8 billion in'",
      "commerzbank_2024_annual_report:p543:c0 '534 Seats on other boards 537 Report on the audit of the Sustainability Report 5'",
      "ing_2024_annual_report:p28:c3 'the back of strong growth in the number of customers and an updated pricing for '",
-     "commerzbank_2024_annual_report:p99:c2 'Our targets refer to CO2eq, which includes CO2 as well as other relevant greenho'",
+     "deutsche_bank_2024_annual_report:p5:c1 'However, if you exclude costs that are not directly related to business operatio'",
      "dz_bank_2024_annual_report:p5:c2 '€4.60 billion), primarily due to the absence of the bank levy. By contrast, ther'",
      "ing_2024_annual_report:p171:c2 'outstanding by €8.0 billion, driven by the appreciation of the US dollar against'"
     ]
@@ -1366,22 +1366,22 @@
   "lang": "de",
   "scope": "corpus",
   "variant": "s400_o50",
-  "query_s": 0.029453682899475097,
+  "query_s": 0.039616751670837405,
   "mean": {
    "hit@5": 0.8,
    "hit@10": 0.8,
-   "recall@5": 0.139996114996115,
+   "recall@5": 0.14908702408702407,
    "recall@10": 0.23948135198135198,
-   "precision@5": 0.27999999999999997,
+   "precision@5": 0.3,
    "precision@10": 0.23000000000000004
   },
   "questions": {
    "1": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 0.2727272727272727,
+    "recall@5": 0.36363636363636365,
     "recall@10": 0.36363636363636365,
-    "precision@5": 0.6,
+    "precision@5": 0.8,
     "precision@10": 0.4,
     "first_rank": 2,
     "top10": [
@@ -1389,12 +1389,12 @@
      "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
      "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
-     "deutsche_bank_2024_annual_report:p409:c1 'In 2024, Deutsche Bank AG recorded a net profit of € 2.9 billion compared to net'",
      "deutsche_bank_2024_annual_report:p25:c2 'more predictable revenue streams. Deutsche Bank confirms its revenue goal of aro'",
+     "deutsche_bank_2024_annual_report:p409:c1 'In 2024, Deutsche Bank AG recorded a net profit of € 2.9 billion compared to net'",
      "deutsche_bank_2023_annual_report:p71:c1 '7 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2023_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank reported a net profit of € 4.9 billion '",
      "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
-     "deutsche_bank_2023_annual_report:p71:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'"
+     "deutsche_bank_2024_annual_report:p412:c0 'Taxes\\n\\nIn 2024, the bank recorded a tax expense of € 955 million compared to a b'"
     ]
    },
    "2": {
@@ -1409,13 +1409,13 @@
      "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
      "commerzbank_2024_annual_report:p313:c0 'Financial performance, assets, liabilities and financial position\\n\\n2024 was anot'",
      "commerzbank_2023_annual_report:p185:c0 'Group management report\\n\\n› In the Group management report, we provide in-depth i'",
-     "commerzbank_2024_annual_report:p325:c1 'Tax expenses amounted to €213m for the year under review, compared with €410m in'",
      "commerzbank_2024_annual_report:p416:c0 '(23) Net income by measurement category\\n\\nNet income consists of remeasurements t'",
-     "commerzbank_2023_annual_report:p216:c1 'Clients segment to be significantly lower than in the previous year. As in the P'",
+     "commerzbank_2024_annual_report:p325:c1 'Tax expenses amounted to €213m for the year under review, compared with €410m in'",
      "commerzbank_2023_annual_report:p215:c1 'focused approach, Commerzbank, like mBank, seeks to achieve income that is as hi'",
+     "commerzbank_2023_annual_report:p216:c1 'Clients segment to be significantly lower than in the previous year. As in the P'",
      "commerzbank_2023_annual_report:p197:c1 'Total comprehensive income, which includes both consolidated profit/loss and oth'",
-     "commerzbank_2024_annual_report:p47:c0 'Combined Management Report\\n\\n› In the Combined Management Report, we provide in-d'",
-     "commerzbank_2023_annual_report:p215:c0 'Anticipated performance of individual earnings components\\n\\nCommerzbank’s forecas'"
+     "commerzbank_2023_annual_report:p215:c0 'Anticipated performance of individual earnings components\\n\\nCommerzbank’s forecas'",
+     "commerzbank_2024_annual_report:p47:c0 'Combined Management Report\\n\\n› In the Combined Management Report, we provide in-d'"
     ]
    },
    "3": {
@@ -1430,12 +1430,12 @@
      "dz_bank_2024_annual_report:p4:c0 'Dr. Cornelius Riese, Chief Executive Officer\\n\\nDear Shareholders,\\n\\nIn 2024, we we'",
      "dz_bank_2024_annual_report:p34:c1 'The DZ BANK Group increased its net profit to €2,390 million in 2024, compared w'",
      "dz_bank_2024_annual_report:p2:c0 'Key figures\\n\\nDZ BANK GROUP\\n\\n€ million 2024 2023\\n\\nFINANCIAL PERFORMANCE\\n\\nIncome 1'",
-     "dz_bank_2023_annual_report:p56:c1 '3 Liquidity and capital adequacy\\n\\nBased on the position at the end of the report'",
      "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'",
      "dz_bank_2024_annual_report:p5:c2 '€4.60 billion), primarily due to the absence of the bank levy. By contrast, ther'",
-     "dz_bank_2024_annual_report:p753:c2 'year financial report for the period ended June 30, 2024 and any other interim f'",
+     "dz_bank_2023_annual_report:p56:c1 '3 Liquidity and capital adequacy\\n\\nBased on the position at the end of the report'",
      "dz_bank_2024_annual_report:p32:c0 '3 Financial performance\\n\\n3.1 Financial performance at a glance Against a backdro'",
      "dz_bank_2024_annual_report:p116:c1 'relevant to DZ BANK. The mandatory minimum capital requirements relevant to the '",
+     "dz_bank_2024_annual_report:p753:c2 'year financial report for the period ended June 30, 2024 and any other interim f'",
      "dz_bank_2023_annual_report:p2:c0 'Key figures\\n\\nDZ BANK GROUP\\n\\n€ million 2023 2022\\n\\nFINANCIAL PERFORMANCE\\n\\nIncome 1'"
     ]
    },
@@ -1473,9 +1473,9 @@
      "commerzbank_2023_annual_report:p191:c1 'prolonged economic slump in Germany and sharply rising interest rates, Commerzba'",
      "commerzbank_2024_annual_report:p317:c0 'As at the reporting date, Common Equity Tier 1 capital was €26.2bn, compared wit'",
      "deutsche_bank_2023_annual_report:p72:c0 'Common Equity Tier 1 ratio (CET 1 ratio) by year end 2024 is expected to remain '",
-     "commerzbank_2024_annual_report:p544:c1 'Balance sheet | €bn 2024 2023 2022 2021 2020 Total assets 554.6 517.2 477.4 467.'",
      "commerzbank_2023_annual_report:p6:c0 'With our updated strategy communicated on 8 November 2023, we are sending a clea'",
      "commerzbank_2024_annual_report:p26:c0 'Shareholder structure and analyst recommendations\\n\\nAs of 31 December 2024, the F'",
+     "commerzbank_2024_annual_report:p544:c1 'Balance sheet | €bn 2024 2023 2022 2021 2020 Total assets 554.6 517.2 477.4 467.'",
      "commerzbank_2024_annual_report:p2:c0 'Key figures\\n\\nIncome statement 1.1. – 31.12.2024 1.1. – 31.12.2023 Operating prof'",
      "commerzbank_2024_annual_report:p318:c1 'In the Corporate Clients segment, the average volume of deposits in the fourth q'",
      "commerzbank_2024_annual_report:p24:c2 'instruments. On 26 September 2024, Commerzbank published an update to its “Strat'"
@@ -1496,10 +1496,10 @@
      "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2024_annual_report:p594:c1 'across all business areas, driven by net interest and noninterest income. The ba'",
      "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
+     "deutsche_bank_2023_annual_report:p36:c3 '7 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2023_annual_report:p73:c0 'Deutsche Bank Business segments\\n\\nCorporate Bank\\n\\nCorporate Bank revenues are exp'",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
-     "deutsche_bank_2023_annual_report:p36:c3 '7 Distributions in form of common share dividend paid and share buybacks for can'",
-     "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'"
+     "deutsche_bank_2024_annual_report:p95:c2 '1 Diversification benefit across credit, market, operational and strategic risk\\n'"
     ]
    },
    "7": {
@@ -1555,8 +1555,8 @@
     "top10": [
      "deutsche_bank_2023_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2023 2022 Group financial targets Post-tax ret'",
      "deutsche_bank_2023_annual_report:p71:c1 '7 Distributions in form of common share dividend paid and share buybacks for can'",
-     "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
+     "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2024_annual_report:p735:c1 'Net income attributable to noncontrolling interests 139 119 134 144 129 Net inco'",
      "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
@@ -1581,9 +1581,9 @@
      "commerzbank_2024_annual_report:p324:c0 'Introduction\\n\\nSupplementing the reporting on the Commerzbank Group, Commerzbank '",
      "dz_bank_2023_annual_report:p32:c0 'second half of 2024 envisage a reduction of the PEPP portfolio by an average of '",
      "dz_bank_2024_annual_report:p32:c0 '3 Financial performance\\n\\n3.1 Financial performance at a glance Against a backdro'",
+     "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'",
      "dz_bank_2024_annual_report:p520:c0 'Income statement for the period January 1 to December 31, 2024\\n\\n€ million (Note)'",
-     "commerzbank_2024_annual_report:p313:c0 'Financial performance, assets, liabilities and financial position\\n\\n2024 was anot'",
-     "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'"
+     "commerzbank_2024_annual_report:p313:c0 'Financial performance, assets, liabilities and financial position\\n\\n2024 was anot'"
     ]
    }
   }
@@ -1593,35 +1593,35 @@
   "lang": "de",
   "scope": "report",
   "variant": "s400_o50",
-  "query_s": 0.029453682899475097,
+  "query_s": 0.039616751670837405,
   "mean": {
    "hit@5": 0.8,
    "hit@10": 0.8,
-   "recall@5": 0.18177933177933178,
-   "recall@10": 0.3037296037296037,
-   "precision@5": 0.36,
-   "precision@10": 0.32
+   "recall@5": 0.19087024087024088,
+   "recall@10": 0.3128205128205128,
+   "precision@5": 0.38,
+   "precision@10": 0.32999999999999996
   },
   "questions": {
    "1": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 0.2727272727272727,
-    "recall@10": 0.36363636363636365,
-    "precision@5": 0.6,
-    "precision@10": 0.5,
+    "recall@5": 0.36363636363636365,
+    "recall@10": 0.45454545454545453,
+    "precision@5": 0.8,
+    "precision@10": 0.6,
     "first_rank": 2,
     "top10": [
      "deutsche_bank_2024_annual_report:p1:c0 'Deutsche\\xa0Bank\\n\\nAnnual Report 2024'",
      "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
      "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
-     "deutsche_bank_2024_annual_report:p409:c1 'In 2024, Deutsche Bank AG recorded a net profit of € 2.9 billion compared to net'",
      "deutsche_bank_2024_annual_report:p25:c2 'more predictable revenue streams. Deutsche Bank confirms its revenue goal of aro'",
+     "deutsche_bank_2024_annual_report:p409:c1 'In 2024, Deutsche Bank AG recorded a net profit of € 2.9 billion compared to net'",
      "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
      "deutsche_bank_2024_annual_report:p412:c0 'Taxes\\n\\nIn 2024, the bank recorded a tax expense of € 955 million compared to a b'",
      "deutsche_bank_2024_annual_report:p25:c1 'disciplined execution, driving revenue growth as well as operational and capital'",
-     "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'"
+     "deutsche_bank_2024_annual_report:p5:c0 'I\\n\\nLetter from the Chief Executive Officer\\n\\nDear Shareholders,\\n\\nOnce again, we l'"
     ]
    },
    "2": {
@@ -1635,12 +1635,12 @@
     "top10": [
      "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
      "commerzbank_2024_annual_report:p313:c0 'Financial performance, assets, liabilities and financial position\\n\\n2024 was anot'",
-     "commerzbank_2024_annual_report:p325:c1 'Tax expenses amounted to €213m for the year under review, compared with €410m in'",
      "commerzbank_2024_annual_report:p416:c0 '(23) Net income by measurement category\\n\\nNet income consists of remeasurements t'",
+     "commerzbank_2024_annual_report:p325:c1 'Tax expenses amounted to €213m for the year under review, compared with €410m in'",
      "commerzbank_2024_annual_report:p47:c0 'Combined Management Report\\n\\n› In the Combined Management Report, we provide in-d'",
      "commerzbank_2024_annual_report:p25:c1 'Commerzbank share – key figures\\n\\nWith a lower number of shares following the suc'",
-     "commerzbank_2024_annual_report:p334:c2 'Net commission income is expected to be slightly higher than in the previous yea'",
      "commerzbank_2024_annual_report:p320:c0 'revaluation effects as well as legacy portfolios and was higher than in the prio'",
+     "commerzbank_2024_annual_report:p334:c2 'Net commission income is expected to be slightly higher than in the previous yea'",
      "commerzbank_2024_annual_report:p334:c0 'Commerzbank wants to offer every customer the right model for their everyday ban'",
      "commerzbank_2024_annual_report:p314:c0 'Statement of comprehensive income I €m 2024 2023 Change\\n\\nNet interest income 8,3'"
     ]
@@ -1652,16 +1652,16 @@
     "recall@10": 0.0,
     "precision@5": 0.0,
     "precision@10": 0.0,
-    "first_rank": 19,
+    "first_rank": 20,
     "top10": [
      "dz_bank_2024_annual_report:p4:c0 'Dr. Cornelius Riese, Chief Executive Officer\\n\\nDear Shareholders,\\n\\nIn 2024, we we'",
      "dz_bank_2024_annual_report:p34:c1 'The DZ BANK Group increased its net profit to €2,390 million in 2024, compared w'",
      "dz_bank_2024_annual_report:p2:c0 'Key figures\\n\\nDZ BANK GROUP\\n\\n€ million 2024 2023\\n\\nFINANCIAL PERFORMANCE\\n\\nIncome 1'",
      "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'",
      "dz_bank_2024_annual_report:p5:c2 '€4.60 billion), primarily due to the absence of the bank levy. By contrast, ther'",
-     "dz_bank_2024_annual_report:p753:c2 'year financial report for the period ended June 30, 2024 and any other interim f'",
      "dz_bank_2024_annual_report:p32:c0 '3 Financial performance\\n\\n3.1 Financial performance at a glance Against a backdro'",
      "dz_bank_2024_annual_report:p116:c1 'relevant to DZ BANK. The mandatory minimum capital requirements relevant to the '",
+     "dz_bank_2024_annual_report:p753:c2 'year financial report for the period ended June 30, 2024 and any other interim f'",
      "dz_bank_2024_annual_report:p34:c3 '56.4 percent), whereas a slight increase had been forecast in the prior year. Re'",
      "dz_bank_2024_annual_report:p117:c1 'Not available\\n\\n1 The amount of the countercyclical capital buffer and the system'"
     ]
@@ -1683,8 +1683,8 @@
      "ing_2024_annual_report:p29:c1 'The net result (attributable to shareholders of the parent) in 2024 was €6,392 m'",
      "ing_2024_annual_report:p286:c0 'At 31 December 2024 and 2023, ING Group had no significant temporary differences'",
      "ing_2024_annual_report:p265:c1 'Closing balance -765 -1,994 -1,205 51,117 154,571 107,395\\n\\nIn 2024 ING Group ini'",
-     "ing_2024_annual_report:p155:c0 'Capital position as of 31 December 2024\\n\\nING Group capital position according to'",
-     "ing_2024_annual_report:p282:c0 'Changes in the fair value of plan assets for the period were as follows:\\n\\nChange'"
+     "ing_2024_annual_report:p282:c0 'Changes in the fair value of plan assets for the period were as follows:\\n\\nChange'",
+     "ing_2024_annual_report:p155:c0 'Capital position as of 31 December 2024\\n\\nING Group capital position according to'"
     ]
    },
    "5": {
@@ -1697,14 +1697,14 @@
     "first_rank": 1,
     "top10": [
      "commerzbank_2024_annual_report:p317:c0 'As at the reporting date, Common Equity Tier 1 capital was €26.2bn, compared wit'",
-     "commerzbank_2024_annual_report:p544:c1 'Balance sheet | €bn 2024 2023 2022 2021 2020 Total assets 554.6 517.2 477.4 467.'",
      "commerzbank_2024_annual_report:p26:c0 'Shareholder structure and analyst recommendations\\n\\nAs of 31 December 2024, the F'",
+     "commerzbank_2024_annual_report:p544:c1 'Balance sheet | €bn 2024 2023 2022 2021 2020 Total assets 554.6 517.2 477.4 467.'",
      "commerzbank_2024_annual_report:p2:c0 'Key figures\\n\\nIncome statement 1.1. – 31.12.2024 1.1. – 31.12.2023 Operating prof'",
      "commerzbank_2024_annual_report:p318:c1 'In the Corporate Clients segment, the average volume of deposits in the fourth q'",
      "commerzbank_2024_annual_report:p24:c2 'instruments. On 26 September 2024, Commerzbank published an update to its “Strat'",
-     "commerzbank_2024_annual_report:p4:c1 'significantly better than our most recent forecast last autumn. With an increase'",
      "commerzbank_2024_annual_report:p25:c1 'Commerzbank share – key figures\\n\\nWith a lower number of shares following the suc'",
      "commerzbank_2024_annual_report:p320:c0 'revaluation effects as well as legacy portfolios and was higher than in the prio'",
+     "commerzbank_2024_annual_report:p4:c1 'significantly better than our most recent forecast last autumn. With an increase'",
      "commerzbank_2024_annual_report:p335:c0 'requirement culminates in the MDA threshold, which was 10.27% at the end of 2024'"
     ]
    },
@@ -1724,9 +1724,9 @@
      "deutsche_bank_2024_annual_report:p594:c1 'across all business areas, driven by net interest and noninterest income. The ba'",
      "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
+     "deutsche_bank_2024_annual_report:p95:c2 '1 Diversification benefit across credit, market, operational and strategic risk\\n'",
      "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
-     "deutsche_bank_2024_annual_report:p25:c1 'disciplined execution, driving revenue growth as well as operational and capital'",
-     "deutsche_bank_2024_annual_report:p55:c0 'Corporate Bank\\n\\n2024 increase (decrease) from 2023\\n\\n2023 increase (decrease) fro'"
+     "deutsche_bank_2024_annual_report:p25:c1 'disciplined execution, driving revenue growth as well as operational and capital'"
     ]
    },
    "7": {
@@ -1780,16 +1780,16 @@
     "precision@10": 0.7,
     "first_rank": 1,
     "top10": [
-     "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2024_annual_report:p2:c0 'Deutsche Bank\\n\\nFinancial Summary\\n\\n2024 2023 Group targets Post-tax return on ave'",
+     "deutsche_bank_2024_annual_report:p594:c0 'Compensation of the Management Board\\n\\nExecutive Summary\\n\\nOver the past five and '",
      "deutsche_bank_2024_annual_report:p735:c1 'Net income attributable to noncontrolling interests 139 119 134 144 129 Net inco'",
      "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p36:c0 'Deutsche Bank performance\\n\\nDeutsche Bank’s net profit was € 3.5 billion in 2024,'",
      "deutsche_bank_2024_annual_report:p72:c0 'Deutsche Bank Group\\n\\nDeutsche Bank’s strategic and financial road map through 20'",
      "deutsche_bank_2024_annual_report:p418:c1 'Earnings per Share\\n\\nNotes 2024 2023 2022 Earnings per share:1 11 Basic € 1.40 € '",
+     "deutsche_bank_2024_annual_report:p36:c2 'Cost/income ratio3 Below 62.5%4 76.3% 75.1% Capital objectives Common Equity Tie'",
      "deutsche_bank_2024_annual_report:p727:c2 'Profit (loss) attributable to additional equity components 125 264 159 27 93 668'",
-     "deutsche_bank_2024_annual_report:p728:c0 '2023\\n\\nin € m. (unless stated otherwise)\\n\\nCorporate\\n\\nBank\\n\\nInvestment\\n\\nBank\\n\\nPriv'",
-     "deutsche_bank_2024_annual_report:p36:c2 'Cost/income ratio3 Below 62.5%4 76.3% 75.1% Capital objectives Common Equity Tie'"
+     "deutsche_bank_2024_annual_report:p728:c0 '2023\\n\\nin € m. (unless stated otherwise)\\n\\nCorporate\\n\\nBank\\n\\nInvestment\\n\\nBank\\n\\nPriv'"
     ]
    },
    "10": {
@@ -1807,10 +1807,10 @@
      "ing_2024_annual_report:p278:c0 'Additional information by country\\n\\nGeographical area\\n\\nCountry/Tax jurisdiction\\n\\n'",
      "commerzbank_2024_annual_report:p324:c0 'Introduction\\n\\nSupplementing the reporting on the Commerzbank Group, Commerzbank '",
      "dz_bank_2024_annual_report:p32:c0 '3 Financial performance\\n\\n3.1 Financial performance at a glance Against a backdro'",
+     "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'",
      "dz_bank_2024_annual_report:p520:c0 'Income statement for the period January 1 to December 31, 2024\\n\\n€ million (Note)'",
      "commerzbank_2024_annual_report:p313:c0 'Financial performance, assets, liabilities and financial position\\n\\n2024 was anot'",
-     "dz_bank_2024_annual_report:p34:c2 'the financial performance of the DZ BANK Group with reference to the correspondi'",
-     "ing_2024_annual_report:p4:c0 \"ING in 2024\\n\\n4      For more information see 'Definitions of our environment, so\""
+     "dz_bank_2024_annual_report:p147:c1 'Total forborne exposure1 4,186 3,424 2,698 2,088\\n\\n1 Both on and off the monitori'"
     ]
    }
   }
@@ -1820,7 +1820,7 @@
   "lang": "en",
   "scope": "corpus",
   "variant": "s400_o50",
-  "query_s": 0.011675190925598145,
+  "query_s": 0.011062693595886231,
   "mean": {
    "hit@5": 0.5,
    "hit@10": 0.5,
@@ -2047,7 +2047,7 @@
   "lang": "en",
   "scope": "report",
   "variant": "s400_o50",
-  "query_s": 0.011675190925598145,
+  "query_s": 0.011062693595886231,
   "mean": {
    "hit@5": 0.5,
    "hit@10": 0.6,
@@ -2274,7 +2274,7 @@
   "lang": "de",
   "scope": "corpus",
   "variant": "s400_o50",
-  "query_s": 0.020372796058654784,
+  "query_s": 0.021908497810363768,
   "mean": {
    "hit@5": 0.1,
    "hit@10": 0.4,
@@ -2501,7 +2501,7 @@
   "lang": "de",
   "scope": "report",
   "variant": "s400_o50",
-  "query_s": 0.020372796058654784,
+  "query_s": 0.021908497810363768,
   "mean": {
    "hit@5": 0.5,
    "hit@10": 0.7,
