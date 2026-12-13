@@ -4,6 +4,13 @@ Code: `src/finsight/embed.py` (models, resumable vector cache), `src/finsight/ve
 `scripts/embed_chunks.py`, `scripts/build_index.py`, `experiments/vector_search/compare.py`,
 `experiments/vector_search/check_qdrant.py`. Raw numbers and top-10 lists: `out/results_<variant>.json`.
 
+> **Correction (2026-12-13, task 7):** the English rows below used wrong texts for Q4, Q7 and Q10 (a loader bug read
+> the "Changes from the first draft" table; see `experiments/bm25/RESULTS.md`). German rows are not affected.
+> Corrected bge-m3 English, corpus scope: hit@5 0.80, hit@10 0.80, recall@10 0.21, precision@10 0.20 (was 0.60 / 0.60 /
+> 0.18 / 0.18); report scope: hit@10 0.80, recall@10 0.28, precision@10 0.30. Q4 rank 3 (was —), Q7 rank 2 (was 42).
+> Qwen3 and bge-small-en were not re-run. The D8 choice (bge-m3) is unchanged: the fix raises bge-m3, it does not
+> reverse a comparison.
+
 ## Setup
 
 - **Requirement (project owner):** questions in English **or German** over the English reports (decision D7).

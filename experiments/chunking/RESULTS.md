@@ -5,6 +5,10 @@ without overlap (`s400_o0`) and with ~50 tokens of overlap (`s400_o50`, the last
 same page are repeated). Code: `src/finsight/paragraphs.py`, `src/finsight/chunks.py`; build with
 `scripts/build_paragraphs.py` then `scripts/build_chunks.py`; compare with `python experiments/chunking/compare.py`.
 
+> **Correction (2026-12-13, task 7):** English Q4, Q7 and Q10 were evaluated with wrong question texts (a loader bug read the
+> "Changes from the first draft" table; see `experiments/bm25/RESULTS.md`). The overlap comparison is not re-run: overlap
+> was dropped in task 6 (D8). Corrected BM25 numbers are in `experiments/bm25/RESULTS.md`.
+
 ## The chunks
 
 | Variant | Chunks | Tokens per chunk (median / p10 / p90 / max) |
