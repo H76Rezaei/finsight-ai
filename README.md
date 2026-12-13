@@ -41,6 +41,7 @@ finsight-ai/
 │   ├── reports.json  # report URLs and SHA-256 checksums
 │   └── sources.md    # list of reports and where to download them
 ├── docs/
+│   ├── decisions.md  # design decisions and their reasons
 │   └── extraction.md # extraction output format and known weaknesses
 ├── eval/
 │   └── questions.md  # initial benchmark questions
