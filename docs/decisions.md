@@ -48,7 +48,7 @@ risk, strategy and the financial statements.
   30% (the largest is on 26% of pages). A top-strip block in which every line is a page number plus a title is removed
   as navigation.
 
-Result on all 8 reports: 10,177 blocks left out (6,212 repeated, 3,589 headers, 376 chapter menus), listed per report in
+Result on all 8 reports: 10,178 blocks left out (6,212 repeated, 3,589 headers, 377 chapter menus), listed per report in
 `data/processed/removed/<report>.tsv` by `scripts/build_paragraphs.py`. The longest removed text is 265 characters
 (a two-level DB header). Paragraphs with a section name: DB 94–96%, DZ 98–99%, ING 85–93%, Commerzbank 0% (its header
 holds only the page number and report title).
