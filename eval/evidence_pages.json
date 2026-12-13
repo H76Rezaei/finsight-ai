@@ -1,0 +1,14 @@
+{
+  "_note": "Evidence pages per benchmark question, copied from 'Where the answer is' in eval/questions.md. PDF pages (1-based). Found by text search, NOT yet checked by hand: to be confirmed by the project owner.",
+  "1": {"deutsche_bank_2024_annual_report": [2, 44]},
+  "2": {"commerzbank_2024_annual_report": [319, 494, 495]},
+  "3": {"dz_bank_2024_annual_report": [520]},
+  "4": {"ing_2024_annual_report": [28, 29]},
+  "5": {"commerzbank_2024_annual_report": [2]},
+  "6": {"deutsche_bank_2024_annual_report": [422]},
+  "7": {"deutsche_bank_2024_annual_report": [76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87]},
+  "8": {"commerzbank_2024_annual_report": [304, 305, 306, 331, 332, 333, 334, 335]},
+  "9": {"deutsche_bank_2024_annual_report": [44]},
+  "10": {"deutsche_bank_2024_annual_report": [44], "commerzbank_2024_annual_report": [494],
+         "dz_bank_2024_annual_report": [2, 32], "ing_2024_annual_report": [28]}
+}
