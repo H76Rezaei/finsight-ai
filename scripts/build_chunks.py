@@ -7,6 +7,8 @@ Variants (chosen by the project owner): ~400 tokens per chunk, without and with 
 With Docling tables in data/processed/tables/ (D10), two more variants without overlap:
   s400_o0_tables          text chunks as in s400_o0 plus table chunks ("keep both", the default)
   s400_o0_tables_replace  table chunks; PyMuPDF lines inside table boxes left out of the text chunks
+  s400_o0_tables_nolabel  as s400_o0_tables, without the "<bank> <year> Annual Report, p.N" line in table chunks
+                          (the one to use, D10)
 """
 
 from __future__ import annotations
@@ -27,7 +29,10 @@ OUT = ROOT / "data" / "processed" / "chunks"
 TABLES = ROOT / "data" / "processed" / "tables"
 
 VARIANTS = {"s400_o0": (400, 0), "s400_o50": (400, 50)}
-TABLE_VARIANTS = {"s400_o0_tables": False, "s400_o0_tables_replace": True}  # name -> replace PyMuPDF table text
+# name -> (replace PyMuPDF table text, report line in table chunk text). Names as measured in
+# experiments/tables_in_chunks/RESULTS.md; s400_o0_tables_nolabel is the one to use (D10).
+TABLE_VARIANTS = {"s400_o0_tables": (False, True), "s400_o0_tables_replace": (True, True),
+                  "s400_o0_tables_nolabel": (False, False)}
 
 
 def _report(name: str, sizes: list[int], total: int, extra: str = "") -> None:
@@ -52,7 +57,7 @@ def main() -> None:
     if not any(TABLES.glob("*_annual_report.jsonl")):
         print(f"No Docling tables in {TABLES}: table variants skipped (see docs/tables.md).")
         return
-    for name, replace in TABLE_VARIANTS.items():
+    for name, (replace, report_line) in TABLE_VARIANTS.items():
         sizes, total, n_table, skipped = [], 0, 0, 0
         for path in files:
             table_path = TABLES / path.name
@@ -60,7 +65,7 @@ def main() -> None:
                 sys.exit(f"Missing {table_path}")
             paragraphs = list(read_paragraphs(path))
             tables = list(read_tables(table_path))
-            t_chunks, used = report_table_chunks(tables, paragraphs, 400)
+            t_chunks, used = report_table_chunks(tables, paragraphs, 400, report_line)
             skipped += len(tables) - len(used)
             text_paras = text_lines_outside(paragraphs, used) if replace else paragraphs
             chunks = report_chunks(text_paras, 400, 0) + t_chunks

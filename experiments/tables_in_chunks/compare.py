@@ -4,6 +4,7 @@ Chunk sets (scripts/build_chunks.py):
   s400_o0                 text chunks only (D8, before)
   s400_o0_tables          text chunks + table chunks ("keep both", default)
   s400_o0_tables_replace  table chunks; PyMuPDF lines inside table boxes removed from text chunks
+  s400_o0_tables_nolabel  keep both, without the report/page line in table chunk text
 
 Methods: BM25 (finsight.bm25, task 7) on English, German, and German machine-translated questions
 (translations from experiments/bm25/out); bge-m3 (D8) on English and German if all chunk vectors are cached.
@@ -31,7 +32,7 @@ from finsight.config import PROCESSED_DIR  # noqa: E402
 from finsight.metrics import first_relevant_rank, hit_at_k, page_recall_at_k, precision_at_k  # noqa: E402
 
 OUT = Path(__file__).parent / "out"
-VARIANTS = ("s400_o0", "s400_o0_tables", "s400_o0_tables_replace")
+VARIANTS = ("s400_o0", "s400_o0_tables", "s400_o0_tables_replace", "s400_o0_tables_nolabel")
 KS = (5, 10)
 
 

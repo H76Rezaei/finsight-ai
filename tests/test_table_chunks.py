@@ -43,10 +43,11 @@ def test_title_is_paragraph_just_above_table():
 def test_chunk_text_has_header_and_rows_with_column_names():
     [chunk] = table_chunks(income_table(), [TITLE])
     lines = chunk.text.split("\n")
-    assert lines[0] == "DZ BANK 2024 Annual Report, p.520"
-    assert lines[1] == "Table: " + TITLE.text
-    assert lines[2] == "Columns: € million | 2024 | 2023"
-    assert lines[3] == "Line item 1 | 2024: 1,000; 2023: 1,500"
+    assert lines[0] == "Table: " + TITLE.text
+    assert lines[1] == "Columns: € million | 2024 | 2023"
+    assert lines[2] == "Line item 1 | 2024: 1,000; 2023: 1,500"
+    [labelled] = table_chunks(income_table(), [TITLE], report_line=True)
+    assert labelled.text.split("\n")[0] == "DZ BANK 2024 Annual Report, p.520"
     assert chunk.kind == "table" and chunk.section == "Income statement"
     assert chunk.chunk_id == "dz_bank_2024_annual_report:p520:t0:c0"
     assert {ln.text for ln in chunk.lines} >= {"2024", "Line item 2", "2,000"}  # cells keep boxes
@@ -55,8 +56,8 @@ def test_chunk_text_has_header_and_rows_with_column_names():
 def test_long_table_is_split_between_rows_and_header_repeats():
     chunks = table_chunks(income_table(60), [TITLE], max_tokens=120)
     assert len(chunks) > 1
-    assert all(c.text.startswith("DZ BANK 2024 Annual Report, p.520\nTable:") for c in chunks)
-    rows = [ln for c in chunks for ln in c.text.split("\n")[3:]]
+    assert all(c.text.startswith("Table: " + TITLE.text + "\nColumns:") for c in chunks)
+    rows = [ln for c in chunks for ln in c.text.split("\n")[2:]]
     assert rows == [f"Line item {r} | 2024: {r},000; 2023: {r},500" for r in range(1, 61)]  # none lost, none split
 
 

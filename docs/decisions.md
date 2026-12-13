@@ -139,8 +139,10 @@ vector search alone.
 ## D10. Docling tables become their own chunks; plain text kept for now (2026-12-13)
 
 Decided by the project owner. Each Docling table (`finsight.table_chunks`) becomes chunks of whole rows up to ~400
-tokens, with a header repeated in every chunk of the table: report and page, a title (the PyMuPDF paragraph just
-above the table, since Docling gives no caption) and the column names. Rows are written as
+tokens, with a header repeated in every chunk of the table: a title (the PyMuPDF paragraph just above the table,
+since Docling gives no caption) and the column names. No "<bank> <year> Annual Report, p.N" line in the text: with
+it, bge-m3 ranked almost every table of the asked-for bank and year above the right page (hit@10 0.80 → 0.70);
+without it 0.80 → 0.90. Bank, year and page stay in the chunk's metadata. Rows are written as
 `label | column: value; column: value`, so each number stands next to its row label and column, which the plain
 PyMuPDF text loses (DZ 2024 p.520: "Shareholders of DZ BANK / 2,221 / 2,130" without the years). Chunks are
 `kind="table"` and keep the cell boxes for highlighting.
@@ -155,4 +157,6 @@ PyMuPDF text loses (DZ 2024 p.520: "Shareholders of DZ BANK / 2,221 / 2,130" wit
 - Alternatives: one chunk per table (cash-flow table ~2,000 tokens, the needed row gets diluted); one chunk per row
   (tens of thousands of chunks without context); Markdown table only (good for the LLM, weak for keyword search).
 
-Measured in `experiments/tables_in_chunks/RESULTS.md`.
+Chunk set to use: `s400_o0_tables_nolabel` (16,280 chunks). Measured in `experiments/tables_in_chunks/RESULTS.md`:
+on the 10 benchmark questions hit@10 over all reports goes from 0.70 to 0.80 (BM25, English) and from 0.80 to 0.90
+(bge-m3, English and German).

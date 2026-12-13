@@ -1,9 +1,8 @@
 """Turn Docling tables into search chunks (decision D10 in docs/decisions.md).
 
 A table chunk is a group of whole table rows from one table, up to ``max_tokens`` tokens, with a short
-header repeated in every chunk of that table:
+header (title and column names) repeated in every chunk of that table:
 
-    DZ BANK 2024 Annual Report, p.520
     Table: Income statement for the period January 1 to December 31, 2024
     Columns: (Note) | 2024 | 2023
     Net profit | 2024: 2,390; 2023: 2,234
@@ -132,12 +131,16 @@ def _row_cells(table: Table) -> list[list[Line]]:
     return rows
 
 
-def table_chunks(table: Table, paragraphs: list[Paragraph], max_tokens: int = 400) -> list[Chunk]:
+def table_chunks(table: Table, paragraphs: list[Paragraph], max_tokens: int = 400,
+                 report_line: bool = False) -> list[Chunk]:
     """Chunks of one table: header lines + as many whole rows as fit in ``max_tokens``.
 
     A single row longer than the limit becomes a chunk of its own (rows are never split).
+    ``report_line=True`` adds a first line "<bank> <year> Annual Report, p.N". Off by default: with it, bge-m3
+    ranked nearly every table of the asked-for bank and year above the right page, because text chunks have
+    no such line (experiments/tables_in_chunks/RESULTS.md). doc_id and page stay in the chunk's metadata.
     """
-    head = [f"{report_label(table.doc_id)}, p.{table.page}"]
+    head = [f"{report_label(table.doc_id)}, p.{table.page}"] if report_line else []
     title = table_title(table, paragraphs)
     if title:
         head.append(f"Table: {title}")
@@ -174,8 +177,8 @@ def table_chunks(table: Table, paragraphs: list[Paragraph], max_tokens: int = 40
     ]
 
 
-def report_table_chunks(tables: Iterable[Table], paragraphs: Iterable[Paragraph],
-                        max_tokens: int = 400) -> tuple[list[Chunk], list[Table]]:
+def report_table_chunks(tables: Iterable[Table], paragraphs: Iterable[Paragraph], max_tokens: int = 400,
+                        report_line: bool = False) -> tuple[list[Chunk], list[Table]]:
     """Table chunks of one report, and the tables that got chunks (tables of contents are skipped)."""
     by_page: dict[int, list[Paragraph]] = {}
     for p in paragraphs:
@@ -186,7 +189,7 @@ def report_table_chunks(tables: Iterable[Table], paragraphs: Iterable[Paragraph]
         if is_contents(t):
             continue
         used.append(t)
-        chunks.extend(table_chunks(t, by_page.get(t.page, []), max_tokens))
+        chunks.extend(table_chunks(t, by_page.get(t.page, []), max_tokens, report_line))
     return chunks, used
 
 
