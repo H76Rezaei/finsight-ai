@@ -1,0 +1,13 @@
+{
+  "_note": "German versions of the 10 benchmark questions in eval/questions.md, to test German questions over the English reports. DRAFT translations by Claude, awaiting the project owner's review. Same evidence pages as the English questions (eval/evidence_pages.json).",
+  "1": "Wie hoch waren die Gesamterträge der Deutschen Bank im Geschäftsjahr 2024?",
+  "2": "Wie hoch waren die Gesamterträge der Commerzbank im Geschäftsjahr 2024, und wie haben sie sich prozentual gegenüber 2023 verändert?",
+  "3": "Wie hoch war der den Anteilseignern zurechenbare Konzernüberschuss der DZ BANK im Geschäftsjahr 2024?",
+  "4": "Wie hoch waren die operativen Aufwendungen von ING im Geschäftsjahr 2024, und wie haben sie sich gegenüber 2023 verändert?",
+  "5": "Wie hoch war die harte Kernkapitalquote (CET1) der Commerzbank Ende 2024?",
+  "6": "Wie hoch war der Cashflow aus operativer Geschäftstätigkeit der Deutschen Bank im Geschäftsjahr 2024, und war er positiv oder negativ?",
+  "7": "Welche Risiken nennt die Deutsche Bank im Geschäftsbericht 2024 im Teil „Risiken“ des Abschnitts „Risiken und Chancen“? Nenne drei ausdrücklich aufgeführte Risiken.",
+  "8": "Was waren laut Geschäftsbericht 2024 die wichtigsten strategischen Prioritäten der Commerzbank für 2025?",
+  "9": "Wie haben sich die Gesamterträge und der den Anteilseignern zurechenbare Gewinn der Deutschen Bank von 2022 bis 2024 entwickelt? Nenne die Zahlen für alle drei Jahre.",
+  "10": "Welche der Banken Deutsche Bank, Commerzbank, DZ BANK und ING hatte 2024 die höchsten Gesamterträge? Nenne die berichteten Zahlen und die Begriffe, die jede Bank dafür verwendet."
+}
