@@ -9,8 +9,9 @@ the only tool that kept column headers, empty cells, negatives and footnote colu
 own table finder failed some checks. Docling is slow (estimated ~8 h for all 4,267 pages on a 4-core CPU), so it runs
 once as a resumable batch job. It runs on all pages, not only detected table pages: completeness over ~2 h saved.
 
-Status: code and measurements on branch `claude/project-thread-mu8uh8` (`experiments/tables/RESULTS.md`,
-`experiments/docling_fit/RESULTS.md`). Not merged until the full run is done and it is clear how it fits the pipeline.
+Status: full run done on 2026-12-13 (3,178 tables on 2,203 of 4,267 pages, 0 errors), validated in
+`experiments/docling_run/RESULTS.md`. How the tables enter the chunks: D10. The run's output is not in git (like the
+PDFs); see "Tables" in the README.
 
 ## D2. Footnote markers glued to words (planned, task 5, only if needed)
 
@@ -134,3 +135,24 @@ task 15, but not used (it covers only German→English and adds a model to ship)
 exact table-label matches (e.g. Q6 cash flow). A hand-made glossary breaks on unknown words.
 Until task 15, BM25 adds nothing for German questions; task 8 checks that this does not pull hybrid search below
 vector search alone.
+
+## D10. Docling tables become their own chunks; plain text kept for now (2026-12-13)
+
+Decided by the project owner. Each Docling table (`finsight.table_chunks`) becomes chunks of whole rows up to ~400
+tokens, with a header repeated in every chunk of the table: report and page, a title (the PyMuPDF paragraph just
+above the table, since Docling gives no caption) and the column names. Rows are written as
+`label | column: value; column: value`, so each number stands next to its row label and column, which the plain
+PyMuPDF text loses (DZ 2024 p.520: "Shareholders of DZ BANK / 2,221 / 2,130" without the years). Chunks are
+`kind="table"` and keep the cell boxes for highlighting.
+
+- Plain text on table pages: **kept** ("keep both"), so a Docling mistake (merged rows, mangled multi-level headers,
+  `experiments/docling_run/RESULTS.md`) still has the plain-text version as a fallback. A "replace" variant (PyMuPDF
+  lines inside table boxes removed) is built too; the two are compared again on the golden set.
+- Tables of contents and disclosure indexes get no table chunk (`is_contents`, conservative: 33 tables).
+- Tables with more than 6 columns write rows as `label | v1 | v2 | ...` and rely on the header's column line.
+  Repeating up to 16 long column names per row had turned single tables into ~50 chunks (DB 2024 p.421) and pushed
+  them into unrelated keyword results.
+- Alternatives: one chunk per table (cash-flow table ~2,000 tokens, the needed row gets diluted); one chunk per row
+  (tens of thousands of chunks without context); Markdown table only (good for the LLM, weak for keyword search).
+
+Measured in `experiments/tables_in_chunks/RESULTS.md`.

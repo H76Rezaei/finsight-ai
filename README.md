@@ -86,6 +86,28 @@ This writes one JSON line per PDF page to `data/processed/pages/`, with each tex
 plus a readable `.txt` per report in `data/processed/text/`. The format and the problems found (tables, footnote
 markers, repeated headers, hyphenation) are in [`docs/extraction.md`](docs/extraction.md).
 
+### Tables (Docling)
+
+Table structure comes from Docling (decision D1). It runs page by page, resumably, and takes about 8 hours on a
+4-core CPU for all eight reports, so it is a separate step. Docling is not in `requirements.txt`; install it first
+(`pip install docling`, ~1.7 GB with models):
+
+```bash
+python scripts/extract_tables.py          # writes data/processed/tables/<report>.jsonl
+python scripts/validate_tables.py         # coverage, duplicates, cell boxes vs PDF text (~25 s)
+```
+
+The output is not in git. If you have the output of an earlier run as a zip (top folder `tables/`), unzip it into
+`data/processed/` so that `data/processed/tables/<report>.jsonl` exists, and run the validation.
+
+Then build paragraphs and chunks. With the tables present, `build_chunks.py` also writes the chunk sets with table
+chunks (decision D10):
+
+```bash
+python scripts/build_paragraphs.py
+python scripts/build_chunks.py
+```
+
 ## Evaluation results
 
 Not available yet. This section will hold the metrics table (faithfulness, answer relevancy, context precision and recall) and the configuration comparisons.
