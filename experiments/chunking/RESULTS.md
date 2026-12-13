@@ -22,8 +22,12 @@ one or two chunks and overlap only happens between chunks of the same page.
   This is a stand-in until vector search (task 6) and the real BM25 step (task 7).
 - **Questions:** the 10 benchmark questions in `eval/questions.md`, as written.
 - **Relevant = right page:** a retrieved chunk counts as relevant if its report and PDF page are listed in
-  `eval/evidence_pages.json` (copied from "Where the answer is"). These pages were found by text search and have
-  **not been checked by hand** yet.
+  `eval/evidence_pages.json`. The first lists came from "Where the answer is" in `eval/questions.md`. On 2026-12-13
+  every listed page was checked against the extracted text and the lists were extended with other pages that state
+  the same figure with its label (e.g. Q5: CBK CET1 ratio 15.1% also on p.309, 320, 335; Q1: DB total net revenues
+  also on p.25, 52, 454, 462, 735). Q8 now has p.330–334 (planned investments and outlook for 2025) instead of
+  p.331–335 (p.335 is risk factors and the start of the risk report). These lists are pending confirmation by the
+  project owner.
 - **Two search scopes:** *corpus* searches all 8 reports; *report* searches only the report(s) that hold the evidence,
   as if a bank/year filter had picked the right report. The second isolates chunking from the separate problem of
   finding the right report.
@@ -38,23 +42,25 @@ the question's evidence pages found in the top K; **precision@K** = share of the
 
 | Search in | Variant | hit@5 | hit@10 | recall@5 | recall@10 | precision@5 | precision@10 |
 |---|---|---|---|---|---|---|---|
-| corpus | raw (before cleanup) | 0.10 | 0.30 | 0.10 | 0.30 | 0.02 | 0.03 |
-| corpus | s400_o0 | 0.10 | 0.20 | 0.10 | 0.20 | 0.02 | 0.02 |
-| corpus | s400_o50 | 0.00 | 0.20 | 0.00 | 0.20 | 0.00 | 0.02 |
-| corpus | s400_o0+section | 0.10 | 0.20 | 0.10 | 0.20 | 0.02 | 0.02 |
-| corpus | s400_o50+section | 0.00 | 0.20 | 0.00 | 0.20 | 0.00 | 0.02 |
-| report | raw (before cleanup) | 0.30 | 0.40 | 0.30 | 0.40 | 0.08 | 0.06 |
-| report | s400_o0 | 0.20 | 0.40 | 0.20 | 0.40 | 0.06 | 0.06 |
-| report | s400_o50 | 0.30 | 0.50 | 0.30 | 0.45 | 0.08 | 0.07 |
-| report | s400_o0+section | 0.20 | 0.40 | 0.20 | 0.40 | 0.06 | 0.05 |
-| report | s400_o50+section | 0.30 | 0.50 | 0.30 | 0.45 | 0.08 | 0.06 |
+| corpus | raw (before cleanup) | 0.10 | 0.50 | 0.03 | 0.26 | 0.02 | 0.05 |
+| corpus | s400_o0 | 0.10 | 0.40 | 0.03 | 0.16 | 0.02 | 0.04 |
+| corpus | s400_o50 | 0.00 | 0.40 | 0.00 | 0.16 | 0.00 | 0.04 |
+| corpus | s400_o0+section | 0.10 | 0.40 | 0.03 | 0.16 | 0.02 | 0.04 |
+| corpus | s400_o50+section | 0.00 | 0.40 | 0.00 | 0.16 | 0.00 | 0.04 |
+| report | raw (before cleanup) | 0.50 | 0.60 | 0.26 | 0.42 | 0.12 | 0.11 |
+| report | s400_o0 | 0.40 | 0.60 | 0.16 | 0.42 | 0.10 | 0.11 |
+| report | s400_o50 | 0.50 | 0.60 | 0.26 | 0.42 | 0.12 | 0.11 |
+| report | s400_o0+section | 0.40 | 0.60 | 0.16 | 0.42 | 0.10 | 0.10 |
+| report | s400_o50+section | 0.50 | 0.60 | 0.26 | 0.42 | 0.12 | 0.10 |
+
+Recall is low partly by design: Q7 has 12 evidence pages and Q1 has 7, so the top 5 cannot hold all of them.
 
 Rank of the first relevant chunk, report scope (— = not in the top 50):
 
 | Q | raw | s400_o0 | s400_o50 |
 |---|---|---|---|
-| 1 DB total net revenues | 17 | 13 | 9 |
-| 2 CBK total income | — | — | — |
+| 1 DB total net revenues | 5 | 3 | 5 |
+| 2 CBK total income | 4 | 4 | 4 |
 | 3 DZ net profit attributable | 7 | 6 | 7 |
 | 4 ING operating expenses | — | — | — |
 | 5 CBK CET1 ratio | 1 | 2 | 2 |
@@ -68,14 +74,14 @@ Full top-10 lists per question: `out/results.json`.
 
 ## What this shows, and what it does not
 
-- **No winner between overlap and no overlap.** With 10 questions one question is 0.10 of a score. Overlap is ahead
-  by one question in the report scope (hit@10 0.50 vs 0.40: Q6 moves from rank 7 to 2) and behind by one in the
-  corpus scope at K=5. That is within noise. The choice should be made again with vector search (task 6), hybrid
-  search (task 8) and the golden set (task 11).
-- **BM25 on the questions as written is weak here.** 4 of 10 questions (2, 4, 7, 10) find no evidence page in the top
-  50 even inside the right report. Most answers sit in tables (key figures, income statements, segment tables) where
-  the text is a run of numbers and the question's wording ("total income", "operating expenses") is not used. Searching
-  all 8 reports also mixes up years: FY2023 reports compete for FY2024 questions.
+- **No winner between overlap and no overlap.** With 10 questions one question is 0.10 of a score. In the report scope
+  overlap is ahead at K=5 by one question (Q6 moves from rank 7 to 2) and equal at K=10; in the corpus scope it is
+  behind by one question at K=5. That is within noise. The choice should be made again with vector search (task 6),
+  hybrid search (task 8) and the golden set (task 11).
+- **BM25 on the questions as written is weak here.** 4 of 10 questions (4, 7, 8, 10) find no evidence page in the
+  top 10 even inside the right report, and Q4 and Q10 not even in the top 50. Many answers sit in tables (key figures,
+  income statements, segment tables) where the text is a run of numbers. Searching all 8 reports also mixes up years:
+  FY2023 reports compete for FY2024 questions.
 - **Cleanup did not improve BM25 on these questions, and partly hurt.** The raw text keeps the running header
   ("Consolidated Statement of Cash Flows", "Risks and Opportunities / Risks") inside the chunk, which helped Q6 (rank 1
   vs 7) and Q7 (rank 31 vs not found). Indexing the section name again (`+section`) gave back little (Q7 rank 27;

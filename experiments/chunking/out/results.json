@@ -5,21 +5,21 @@
   "n_chunks": 9928,
   "mean": {
    "hit@5": 0.1,
-   "hit@10": 0.3,
-   "recall@5": 0.1,
-   "recall@10": 0.3,
+   "hit@10": 0.5,
+   "recall@5": 0.025,
+   "recall@10": 0.25595238095238093,
    "precision@5": 0.02,
-   "precision@10": 0.030000000000000006
+   "precision@10": 0.05
   },
   "questions": {
    "1": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.14285714285714285,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": 41,
+    "precision@10": 0.1,
+    "first_rank": 7,
     "top10": [
      "deutsche_bank_2023_annual_report:p506:c0 '474\\n\\nDeutsche Bank Non-GAAP Financial Measures Annual Report 2023 Revenues exclu'",
      "deutsche_bank_2024_annual_report:p729:c0 '697\\n\\nDeutsche Bank Non-GAAP financial measures Annual Report 2024 Revenues exclu'",
@@ -35,12 +35,12 @@
    },
    "2": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.16666666666666666,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "precision@10": 0.1,
+    "first_rank": 10,
     "top10": [
      "ing_2023_annual_report:p167:c0 'impact on total ECL can be positive or negative. These can result from both regu'",
      "commerzbank_2024_annual_report:p315:c0 'To our Shareholders Corporate Responsibility Management Report Risk Report Finan'",
@@ -99,8 +99,8 @@
    "5": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 1.0,
-    "recall@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.25,
     "precision@5": 0.2,
     "precision@10": 0.1,
     "first_rank": 3,
@@ -230,21 +230,21 @@
   "n_chunks": 9708,
   "mean": {
    "hit@5": 0.1,
-   "hit@10": 0.2,
-   "recall@5": 0.1,
-   "recall@10": 0.2,
+   "hit@10": 0.4,
+   "recall@5": 0.025,
+   "recall@10": 0.15595238095238095,
    "precision@5": 0.02,
-   "precision@10": 0.02
+   "precision@10": 0.04
   },
   "questions": {
    "1": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.14285714285714285,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": 30,
+    "precision@10": 0.1,
+    "first_rank": 7,
     "top10": [
      "deutsche_bank_2023_annual_report:p71:c1 'Deutsche Bank reaffirms its financial targets to be achieved by 2025 of a post-t'",
      "deutsche_bank_2024_annual_report:p72:c1 'Deutsche Bank reaffirms its financial targets to be achieved by 2025 of a post-t'",
@@ -260,12 +260,12 @@
    },
    "2": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.16666666666666666,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "precision@10": 0.1,
+    "first_rank": 9,
     "top10": [
      "ing_2023_annual_report:p167:c0 'impact on total ECL can be positive or negative. These can result from both regu'",
      "commerzbank_2024_annual_report:p315:c1 'Total comprehensive income, which includes both consolidated profit/loss and oth'",
@@ -324,8 +324,8 @@
    "5": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 1.0,
-    "recall@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.25,
     "precision@5": 0.2,
     "precision@10": 0.1,
     "first_rank": 4,
@@ -455,21 +455,21 @@
   "n_chunks": 10006,
   "mean": {
    "hit@5": 0.0,
-   "hit@10": 0.2,
+   "hit@10": 0.4,
    "recall@5": 0.0,
-   "recall@10": 0.2,
+   "recall@10": 0.15595238095238095,
    "precision@5": 0.0,
-   "precision@10": 0.02
+   "precision@10": 0.04
   },
   "questions": {
    "1": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.14285714285714285,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": 16,
+    "precision@10": 0.1,
+    "first_rank": 9,
     "top10": [
      "deutsche_bank_2023_annual_report:p71:c1 '7 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
@@ -485,12 +485,12 @@
    },
    "2": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.16666666666666666,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "precision@10": 0.1,
+    "first_rank": 8,
     "top10": [
      "ing_2023_annual_report:p167:c0 'impact on total ECL can be positive or negative. These can result from both regu'",
      "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
@@ -550,7 +550,7 @@
     "hit@5": 0.0,
     "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 1.0,
+    "recall@10": 0.25,
     "precision@5": 0.0,
     "precision@10": 0.1,
     "first_rank": 7,
@@ -680,21 +680,21 @@
   "n_chunks": 9708,
   "mean": {
    "hit@5": 0.1,
-   "hit@10": 0.2,
-   "recall@5": 0.1,
-   "recall@10": 0.2,
+   "hit@10": 0.4,
+   "recall@5": 0.025,
+   "recall@10": 0.15595238095238095,
    "precision@5": 0.02,
-   "precision@10": 0.02
+   "precision@10": 0.04
   },
   "questions": {
    "1": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.14285714285714285,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": 31,
+    "precision@10": 0.1,
+    "first_rank": 9,
     "top10": [
      "deutsche_bank_2023_annual_report:p71:c1 'Deutsche Bank reaffirms its financial targets to be achieved by 2025 of a post-t'",
      "deutsche_bank_2024_annual_report:p72:c1 'Deutsche Bank reaffirms its financial targets to be achieved by 2025 of a post-t'",
@@ -710,12 +710,12 @@
    },
    "2": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.16666666666666666,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "precision@10": 0.1,
+    "first_rank": 9,
     "top10": [
      "ing_2023_annual_report:p167:c0 'impact on total ECL can be positive or negative. These can result from both regu'",
      "commerzbank_2024_annual_report:p315:c1 'Total comprehensive income, which includes both consolidated profit/loss and oth'",
@@ -774,8 +774,8 @@
    "5": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 1.0,
-    "recall@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.25,
     "precision@5": 0.2,
     "precision@10": 0.1,
     "first_rank": 4,
@@ -905,21 +905,21 @@
   "n_chunks": 10006,
   "mean": {
    "hit@5": 0.0,
-   "hit@10": 0.2,
+   "hit@10": 0.4,
    "recall@5": 0.0,
-   "recall@10": 0.2,
+   "recall@10": 0.15595238095238095,
    "precision@5": 0.0,
-   "precision@10": 0.02
+   "precision@10": 0.04
   },
   "questions": {
    "1": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.14285714285714285,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": 19,
+    "precision@10": 0.1,
+    "first_rank": 9,
     "top10": [
      "deutsche_bank_2023_annual_report:p71:c1 '7 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
@@ -935,12 +935,12 @@
    },
    "2": {
     "hit@5": 0.0,
-    "hit@10": 0.0,
+    "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 0.0,
+    "recall@10": 0.16666666666666666,
     "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "precision@10": 0.1,
+    "first_rank": 8,
     "top10": [
      "ing_2023_annual_report:p167:c0 'impact on total ECL can be positive or negative. These can result from both regu'",
      "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
@@ -1000,7 +1000,7 @@
     "hit@5": 0.0,
     "hit@10": 1.0,
     "recall@5": 0.0,
-    "recall@10": 1.0,
+    "recall@10": 0.25,
     "precision@5": 0.0,
     "precision@10": 0.1,
     "first_rank": 7,
@@ -1129,22 +1129,22 @@
   "scope": "report",
   "n_chunks": 9928,
   "mean": {
-   "hit@5": 0.3,
-   "hit@10": 0.4,
-   "recall@5": 0.3,
-   "recall@10": 0.4,
-   "precision@5": 0.08,
-   "precision@10": 0.06000000000000001
+   "hit@5": 0.5,
+   "hit@10": 0.6,
+   "recall@5": 0.25595238095238093,
+   "recall@10": 0.42023809523809524,
+   "precision@5": 0.12000000000000002,
+   "precision@10": 0.11000000000000001
   },
   "questions": {
    "1": {
-    "hit@5": 0.0,
-    "hit@10": 0.0,
-    "recall@5": 0.0,
-    "recall@10": 0.0,
-    "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": 17,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.14285714285714285,
+    "recall@10": 0.2857142857142857,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 5,
     "top10": [
      "deutsche_bank_2024_annual_report:p729:c0 '697\\n\\nDeutsche Bank Non-GAAP financial measures Annual Report 2024 Revenues exclu'",
      "deutsche_bank_2024_annual_report:p72:c1 'Deutsche Bank reaffirms its financial targets to be achieved by 2025 of a post-t'",
@@ -1159,13 +1159,13 @@
     ]
    },
    "2": {
-    "hit@5": 0.0,
-    "hit@10": 0.0,
-    "recall@5": 0.0,
-    "recall@10": 0.0,
-    "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 4,
     "top10": [
      "commerzbank_2024_annual_report:p315:c0 'To our Shareholders Corporate Responsibility Management Report Risk Report Finan'",
      "commerzbank_2024_annual_report:p104:c2 '1 The GHG emissions reported here for the Commerzbank Group follow the operation'",
@@ -1224,10 +1224,10 @@
    "5": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 1.0,
-    "recall@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.75,
     "precision@5": 0.4,
-    "precision@10": 0.2,
+    "precision@10": 0.4,
     "first_rank": 1,
     "top10": [
      "commerzbank_2024_annual_report:p2:c1 'S&P Global, New York5 A+/A/A-1 A/A-/A-2\\n\\n¹  Ratio of net income attributable to '",
@@ -1354,22 +1354,22 @@
   "scope": "report",
   "n_chunks": 9708,
   "mean": {
-   "hit@5": 0.2,
-   "hit@10": 0.4,
-   "recall@5": 0.2,
-   "recall@10": 0.4,
-   "precision@5": 0.06000000000000001,
-   "precision@10": 0.06000000000000001
+   "hit@5": 0.4,
+   "hit@10": 0.6,
+   "recall@5": 0.15595238095238095,
+   "recall@10": 0.42023809523809524,
+   "precision@5": 0.1,
+   "precision@10": 0.11000000000000001
   },
   "questions": {
    "1": {
-    "hit@5": 0.0,
-    "hit@10": 0.0,
-    "recall@5": 0.0,
-    "recall@10": 0.0,
-    "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": 13,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.14285714285714285,
+    "recall@10": 0.2857142857142857,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 3,
     "top10": [
      "deutsche_bank_2024_annual_report:p72:c1 'Deutsche Bank reaffirms its financial targets to be achieved by 2025 of a post-t'",
      "deutsche_bank_2024_annual_report:p564:c0 '43 – Country by country reporting\\n\\n§ 26a KWG requires annual disclosure of certa'",
@@ -1384,13 +1384,13 @@
     ]
    },
    "2": {
-    "hit@5": 0.0,
-    "hit@10": 0.0,
-    "recall@5": 0.0,
-    "recall@10": 0.0,
-    "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 4,
     "top10": [
      "commerzbank_2024_annual_report:p315:c1 'Total comprehensive income, which includes both consolidated profit/loss and oth'",
      "commerzbank_2024_annual_report:p104:c2 '1 The GHG emissions reported here for the Commerzbank Group follow the operation'",
@@ -1449,10 +1449,10 @@
    "5": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 1.0,
-    "recall@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.75,
     "precision@5": 0.4,
-    "precision@10": 0.2,
+    "precision@10": 0.4,
     "first_rank": 2,
     "top10": [
      "commerzbank_2024_annual_report:p317:c0 'As at the reporting date, Common Equity Tier 1 capital was €26.2bn, compared wit'",
@@ -1579,22 +1579,22 @@
   "scope": "report",
   "n_chunks": 10006,
   "mean": {
-   "hit@5": 0.3,
-   "hit@10": 0.5,
-   "recall@5": 0.3,
-   "recall@10": 0.45,
-   "precision@5": 0.08,
-   "precision@10": 0.07
+   "hit@5": 0.5,
+   "hit@10": 0.6,
+   "recall@5": 0.25595238095238093,
+   "recall@10": 0.42023809523809524,
+   "precision@5": 0.12000000000000002,
+   "precision@10": 0.11000000000000001
   },
   "questions": {
    "1": {
-    "hit@5": 0.0,
+    "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 0.0,
-    "recall@10": 0.5,
-    "precision@5": 0.0,
-    "precision@10": 0.1,
-    "first_rank": 9,
+    "recall@5": 0.14285714285714285,
+    "recall@10": 0.2857142857142857,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 5,
     "top10": [
      "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p564:c0 '43 – Country by country reporting\\n\\n§ 26a KWG requires annual disclosure of certa'",
@@ -1609,13 +1609,13 @@
     ]
    },
    "2": {
-    "hit@5": 0.0,
-    "hit@10": 0.0,
-    "recall@5": 0.0,
-    "recall@10": 0.0,
-    "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 4,
     "top10": [
      "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
      "commerzbank_2024_annual_report:p104:c2 'Scope 2 GHG emissions under operational control (market-based) 14,228 12,145 - 5'",
@@ -1674,10 +1674,10 @@
    "5": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 1.0,
-    "recall@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.75,
     "precision@5": 0.4,
-    "precision@10": 0.2,
+    "precision@10": 0.4,
     "first_rank": 2,
     "top10": [
      "commerzbank_2024_annual_report:p317:c0 'As at the reporting date, Common Equity Tier 1 capital was €26.2bn, compared wit'",
@@ -1804,22 +1804,22 @@
   "scope": "report",
   "n_chunks": 9708,
   "mean": {
-   "hit@5": 0.2,
-   "hit@10": 0.4,
-   "recall@5": 0.2,
-   "recall@10": 0.4,
-   "precision@5": 0.06000000000000001,
-   "precision@10": 0.05
+   "hit@5": 0.4,
+   "hit@10": 0.6,
+   "recall@5": 0.15595238095238095,
+   "recall@10": 0.42023809523809524,
+   "precision@5": 0.1,
+   "precision@10": 0.1
   },
   "questions": {
    "1": {
-    "hit@5": 0.0,
-    "hit@10": 0.0,
-    "recall@5": 0.0,
-    "recall@10": 0.0,
-    "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": 15,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.14285714285714285,
+    "recall@10": 0.2857142857142857,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 5,
     "top10": [
      "deutsche_bank_2024_annual_report:p72:c1 'Deutsche Bank reaffirms its financial targets to be achieved by 2025 of a post-t'",
      "deutsche_bank_2024_annual_report:p75:c0 'Private Bank\\n\\nIn 2025, Private Bank revenues are expected to be slightly higher '",
@@ -1834,13 +1834,13 @@
     ]
    },
    "2": {
-    "hit@5": 0.0,
-    "hit@10": 0.0,
-    "recall@5": 0.0,
-    "recall@10": 0.0,
-    "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 4,
     "top10": [
      "commerzbank_2024_annual_report:p315:c1 'Total comprehensive income, which includes both consolidated profit/loss and oth'",
      "commerzbank_2024_annual_report:p104:c2 '1 The GHG emissions reported here for the Commerzbank Group follow the operation'",
@@ -1899,10 +1899,10 @@
    "5": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 1.0,
-    "recall@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.75,
     "precision@5": 0.4,
-    "precision@10": 0.2,
+    "precision@10": 0.4,
     "first_rank": 2,
     "top10": [
      "commerzbank_2024_annual_report:p317:c0 'As at the reporting date, Common Equity Tier 1 capital was €26.2bn, compared wit'",
@@ -2029,22 +2029,22 @@
   "scope": "report",
   "n_chunks": 10006,
   "mean": {
-   "hit@5": 0.3,
-   "hit@10": 0.5,
-   "recall@5": 0.3,
-   "recall@10": 0.45,
-   "precision@5": 0.08,
-   "precision@10": 0.06000000000000001
+   "hit@5": 0.5,
+   "hit@10": 0.6,
+   "recall@5": 0.25595238095238093,
+   "recall@10": 0.42023809523809524,
+   "precision@5": 0.12000000000000002,
+   "precision@10": 0.1
   },
   "questions": {
    "1": {
-    "hit@5": 0.0,
+    "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 0.0,
-    "recall@10": 0.5,
-    "precision@5": 0.0,
-    "precision@10": 0.1,
-    "first_rank": 10,
+    "recall@5": 0.14285714285714285,
+    "recall@10": 0.2857142857142857,
+    "precision@5": 0.2,
+    "precision@10": 0.2,
+    "first_rank": 5,
     "top10": [
      "deutsche_bank_2024_annual_report:p72:c1 '8 Distributions in form of common share dividend paid and share buybacks for can'",
      "deutsche_bank_2024_annual_report:p75:c0 'Private Bank\\n\\nIn 2025, Private Bank revenues are expected to be slightly higher '",
@@ -2059,13 +2059,13 @@
     ]
    },
    "2": {
-    "hit@5": 0.0,
-    "hit@10": 0.0,
-    "recall@5": 0.0,
-    "recall@10": 0.0,
-    "precision@5": 0.0,
-    "precision@10": 0.0,
-    "first_rank": null,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "recall@5": 0.16666666666666666,
+    "recall@10": 0.16666666666666666,
+    "precision@5": 0.2,
+    "precision@10": 0.1,
+    "first_rank": 4,
     "top10": [
      "commerzbank_2024_annual_report:p315:c1 'Commerzbank AG also plans to propose to the Annual General Meeting a dividend of'",
      "commerzbank_2024_annual_report:p104:c2 'Scope 2 GHG emissions under operational control (market-based) 14,228 12,145 - 5'",
@@ -2124,10 +2124,10 @@
    "5": {
     "hit@5": 1.0,
     "hit@10": 1.0,
-    "recall@5": 1.0,
-    "recall@10": 1.0,
+    "recall@5": 0.25,
+    "recall@10": 0.75,
     "precision@5": 0.4,
-    "precision@10": 0.2,
+    "precision@10": 0.4,
     "first_rank": 2,
     "top10": [
      "commerzbank_2024_annual_report:p317:c0 'As at the reporting date, Common Equity Tier 1 capital was €26.2bn, compared wit'",
