@@ -115,9 +115,12 @@ answers the same way as BM25 did).
   a little on recall in English corpus scope. That is within noise for 10 questions.
   bge-m3 is ~4x cheaper to embed and ~2.5x faster per query here, and it can also produce sparse (keyword-like)
   vectors, which Qdrant can use for hybrid search in task 8.
-- **Vector search beats BM25 at finding a first relevant page** (English corpus hit@5 0.60 vs 0.10) but
-  BM25 still has the best recall@10 in report scope in English (0.36): it finds more of the many pages that repeat
-  the same figure. That is the case for hybrid search (task 8).
+- **Vector search beats BM25 at finding a first relevant page** (English corpus hit@5 0.60 vs 0.10). BM25's higher
+  mean recall@10 in English report scope (0.36 vs 0.24 for bge-m3) comes almost entirely from Q3 and Q6: each has
+  one evidence page, a table that BM25 finds by exact words ("Net cash provided by (used in) operating
+  activities", "Shareholders of DZ BANK") and the models miss, so BM25 scores recall 1.0 twice. On Q1, Q2, Q8 and Q9
+  bge-m3 has the higher recall. The two methods fail on different questions, which is the case for hybrid search
+  (task 8).
 - **Still missed by everything:** Q3 (DZ net profit attributable, an income statement table, best rank 19) and Q6
   (DB operating cash flow, a cash flow statement; only BM25 finds it, at rank 25). Both answers sit in number tables
   on one page each. Docling tables (task 4b) and hybrid search are the next levers.
