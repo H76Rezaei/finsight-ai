@@ -3,7 +3,7 @@
   python scripts/ask.py "What was Commerzbank's CET1 ratio at the end of 2024?" --bank Commerzbank --year 2024
   python scripts/ask.py "Wie hoch war die CET1-Quote der Commerzbank Ende 2024?" --bank Commerzbank --no-bm25
 
-Needs ANTHROPIC_API_KEY (or another Anthropic credential) and the indexes from build_bm25.py / build_index.py.
+Needs FINSIGHT_ANTHROPIC_API_KEY (or ANTHROPIC_API_KEY) and the indexes from build_bm25.py / build_index.py.
 """
 
 from __future__ import annotations

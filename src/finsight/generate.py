@@ -24,6 +24,7 @@ contain the answer. ``Answer.found`` is False then, and also when the model answ
 
 from __future__ import annotations
 
+import os
 import re
 import time
 from dataclasses import asdict, dataclass, field
@@ -214,6 +215,23 @@ class Answerer(Protocol):
     def answer(self, question: str, hits: list[Hit]) -> Answer: ...
 
 
+def make_client() -> Any:
+    """Create the Anthropic client from the environment.
+
+    Reads FINSIGHT_ANTHROPIC_API_KEY first, then ANTHROPIC_API_KEY. Our own name exists because
+    hosted Claude Code sessions reserve ANTHROPIC_* names for their own login (ANTHROPIC_API_KEY
+    did not reach the session; ANTHROPIC_BASE_URL points at the session's proxy). The base URL is
+    therefore set explicitly (FINSIGHT_ANTHROPIC_BASE_URL, default the public API).
+    """
+    import anthropic
+
+    key = os.environ.get("FINSIGHT_ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_API_KEY")
+    if not key:
+        raise RuntimeError("Set FINSIGHT_ANTHROPIC_API_KEY (or ANTHROPIC_API_KEY) to call the Claude API.")
+    base_url = os.environ.get("FINSIGHT_ANTHROPIC_BASE_URL", "https://api.anthropic.com")
+    return anthropic.Anthropic(api_key=key, base_url=base_url)
+
+
 @dataclass
 class ClaudeCitationsAnswerer:
     """Claude with the Messages API's built-in search-result citations (D12).
@@ -235,8 +253,7 @@ class ClaudeCitationsAnswerer:
         if not hits:
             return not_found_without_llm(question, self.model)
         if self.client is None:
-            import anthropic
-            self.client = anthropic.Anthropic()
+            self.client = make_client()
 
         blocks, units_per_hit = search_result_blocks(hits, self.kinds)
         request: dict[str, Any] = dict(
