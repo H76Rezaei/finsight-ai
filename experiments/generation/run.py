@@ -6,6 +6,9 @@
 Scope: each question searches only the report(s) that hold its evidence pages (the "report" scope of tasks 5-8),
 standing in for the bank/year filter the task-15 rewrite step will extract. German questions run dense-only (D11).
 
+Unanswerable questions (eval/unanswerable.json) run with the report filter given there; the expected result is
+found=False.
+
 Saved per run: out/answers_<lang>.json with the answer text, sources, tokens and seconds per question.
 Printed: a rough citation check against eval/evidence_pages.json: a cited page counts as "on evidence" if it is one
 of the question's evidence pages. Evidence pages are not a complete list of every page that supports an answer, so
@@ -25,6 +28,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from finsight.benchmark import load_evidence, load_questions  # noqa: E402
 from finsight.rag import RagPipeline  # noqa: E402
+from finsight.retrieval import doc_ids_for  # noqa: E402
 
 OUT = Path(__file__).parent / "out"
 
@@ -38,23 +42,24 @@ def main() -> None:
     rag = RagPipeline.open_default()
     OUT.mkdir(exist_ok=True)
     for lang in args.lang:
-        questions = load_questions(lang)
+        jobs = [(q, text, sorted({d for d, _ in evidence[q]})) for q, text in load_questions(lang).items()]
+        unans = json.loads((ROOT / "eval" / "unanswerable.json").read_text(encoding="utf-8"))
+        jobs += [(q, u[lang], doc_ids_for(u["banks"])) for q, u in unans.items() if not q.startswith("_")]
         rows = []
-        for q, text in questions.items():
+        for q, text, docs in jobs:
             if args.q and q not in args.q:
                 continue
-            docs = sorted({d for d, _ in evidence[q]})
             ans = rag.answer(text, doc_ids=docs, use_bm25=(lang == "en"))
             cited = {(c.doc_id, c.page) for c in ans.sources()}
-            on = cited & evidence[q]
+            on = cited & evidence.get(q, set())
             rows.append({"q": q, "lang": lang, "question": text, "docs": docs,
                          "cited_pages": sorted(cited), "on_evidence": sorted(on), **ans.to_dict()})
-            print(f"{lang} Q{q:>2}: found={ans.found!s:5} sources={len(cited)} on-evidence={len(on)} "
+            print(f"{lang} {q:>3}: found={ans.found!s:5} sources={len(cited)} on-evidence={len(on)} "
                   f"{ans.input_tokens}+{ans.output_tokens} tok {ans.seconds:.1f}s")
         path = OUT / f"answers_{lang}.json"
         old = {r["q"]: r for r in json.loads(path.read_text())} if path.exists() and args.q else {}
         old.update({r["q"]: r for r in rows})
-        path.write_text(json.dumps(sorted(old.values(), key=lambda r: int(r["q"])), indent=1, ensure_ascii=False))
+        path.write_text(json.dumps(sorted(old.values(), key=lambda r: (r["q"].startswith("U"), int(r["q"].lstrip("U")))), indent=1, ensure_ascii=False))
         print(f"-> {path}")
 
 

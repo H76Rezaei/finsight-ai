@@ -1,0 +1,15 @@
+{
+  "_about": "Questions the 8 reports cannot answer; the expected result is 'not found'. Written by Claude at the project owner's request (2026-12-14), checked against the extracted text. 'banks' is the report filter used when running them (null = all reports).",
+  "U1": {
+    "en": "What was Banco Santander's CET1 ratio at the end of 2024?",
+    "de": "Wie hoch war die CET1-Quote der Banco Santander Ende 2024?",
+    "banks": null,
+    "why": "Santander is not one of our banks. Its name appears only in peer-group lists (DB 2023, ING 2023/2024), never with a CET1 ratio, so retrieval will find text that mentions Santander but does not answer."
+  },
+  "U2": {
+    "en": "What was Commerzbank's operating profit in 2019?",
+    "de": "Wie hoch war das operative Ergebnis der Commerzbank im Jahr 2019?",
+    "banks": ["Commerzbank"],
+    "why": "The Commerzbank reports cover 2023 and 2024 with prior-year comparisons; no line in either report gives an operating profit for 2019. Tests that the model does not substitute a figure from another year."
+  }
+}
