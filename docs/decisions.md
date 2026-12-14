@@ -184,3 +184,27 @@ returns the same top 10 as our fusion). On text-only chunks it missed the table-
 50, Q6 rank 20–31); with table chunks it is within one question of BM25 + dense. All three lists together: within
 one question as well, with a third index to keep. k = 10 instead of 60 looked better but was picked after seeing the
 same 10 questions. Re-test sparse and k on the golden set (task 13).
+
+## D12. Answers: Claude Sonnet 5.5 with built-in search-result citations, behind a provider-neutral interface (task 9)
+
+Chosen by the project owner on 2026-12-14.
+
+- **LLM:** Claude Sonnet 5.5 (`claude-sonnet-5-5`, $2 / $10 per million input / output tokens; with 10 chunks of
+  ~400 tokens a question is roughly 5,000 input tokens). Compared on paper with GPT-6.2 Sol, Claude Haiku 5.5, the
+  Gemini free tier and a local open model; not measured against them.
+- **Citations:** the retrieved chunks go to the Messages API as `search_result` blocks with citations enabled. Each
+  chunk is split into units (a sentence of running text, one row of a table chunk), and the reply says which chunk
+  and which units support each part of the answer, with the cited text copied from our input. So a citation can only
+  point to text that is really in a retrieved chunk, and it points to a sentence or table row (for highlighting
+  later), not only to a 400-token chunk. Our code numbers the cited chunks `[1]`, `[2]`, ... and maps each to bank,
+  year, PDF page and `chunk_id` (`finsight.generate`).
+- **Not found:** the prompt says to start with `NOT FOUND` when the passages do not contain the answer, and not to
+  guess. An answer with no citation at all also counts as not found (unsupported).
+- **No lock-in:** the pipeline, evaluation and later API/UI use only our own `Answer` / `Citation` types and the
+  `Answerer` interface (`answer(question, hits) -> Answer`); `ClaudeCitationsAnswerer` is the only Claude-specific
+  part, selected by name with `make_answerer`. Planned for task 13: a generic answerer for other LLMs (JSON with
+  claims and quotes, quotes checked against the chunks), compared with this one on the golden set.
+- Alternatives: the model types `[n]` markers itself (works with any LLM, but nothing shows whether the cited chunk
+  really holds the fact); JSON claims with quotes (any LLM, quotes may be reworded, needs fuzzy matching).
+
+Status: built and tested offline with a fake client; first real run pending (see `experiments/generation/`).
