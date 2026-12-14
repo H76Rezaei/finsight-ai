@@ -1,0 +1,1794 @@
+[
+ {
+  "q": "1",
+  "lang": "de",
+  "question": "Wie hoch waren die Gesamterträge der Deutschen Bank im Geschäftsjahr 2024?",
+  "docs": [
+   "deutsche_bank_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "deutsche_bank_2024_annual_report",
+    2
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    25
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    52
+   ]
+  ],
+  "on_evidence": [
+   [
+    "deutsche_bank_2024_annual_report",
+    2
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    25
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    52
+   ]
+  ],
+  "text": "Die Deutsche Bank wies für 2024 „Total net revenues“ von 30,1 Mrd. € (2024) gegenüber 28,9 Mrd. € (2023) [1] aus.\n\nDie Segmenttabelle nennt für 2024 „Net revenues“ von 30,092 Mio. € (Total Consolidated) [2]. Das entspricht den gerundeten 30,1 Mrd. €.\n\nDer Anstieg gegenüber 2023 betrug 4 % [3].\n\nHinweis: Der Bericht verwendet die Begriffe „Total net revenues“ bzw. „Net revenues“, nicht „Gesamterträge“ oder „Total income“.",
+  "found": true,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p2:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 2,
+    "quote": "Total net revenues, in € bn | 2024: 30.1; 2023: 28.9",
+    "first_unit": 8,
+    "last_unit": 8
+   },
+   {
+    "marker": 2,
+    "chunk_id": "deutsche_bank_2024_annual_report:p52:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 52,
+    "quote": "Net revenues 1 | 7,506 | 10,558 | 9,386 | 2,649 | (6) | 30,092",
+    "first_unit": 2,
+    "last_unit": 2
+   },
+   {
+    "marker": 3,
+    "chunk_id": "deutsche_bank_2024_annual_report:p25:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 25,
+    "quote": "On revenue growth, net revenues grew to € 30.1 billion in 2024, up from € 28.9 billion, or 4%, versus 2023, in line with the bank’s guidance of around € 30 billion for 2024.",
+    "first_unit": 0,
+    "last_unit": 0
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p1:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 1,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p735:t1:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 735,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p52:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 52,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p2:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 2,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p594:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 594,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p36:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 36,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p469:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 469,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p735:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 735,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p2:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 2,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p25:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 25,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 9089,
+  "output_tokens": 283,
+  "seconds": 2.65,
+  "raw_text": "Die Deutsche Bank wies für 2024 „Total net revenues“ von 30,1 Mrd. € (2024) gegenüber 28,9 Mrd. € (2023) aus.\n\nDie Segmenttabelle nennt für 2024 „Net revenues“ von 30,092 Mio. € (Total Consolidated). Das entspricht den gerundeten 30,1 Mrd. €.\n\nDer Anstieg gegenüber 2023 betrug 4 %.\n\nHinweis: Der Bericht verwendet die Begriffe „Total net revenues“ bzw. „Net revenues“, nicht „Gesamterträge“ oder „Total income“.",
+  "notes": []
+ },
+ {
+  "q": "2",
+  "lang": "de",
+  "question": "Wie hoch waren die Gesamterträge der Commerzbank im Geschäftsjahr 2024, und wie haben sie sich prozentual gegenüber 2023 verändert?",
+  "docs": [
+   "commerzbank_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "commerzbank_2024_annual_report",
+    313
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    314
+   ]
+  ],
+  "on_evidence": [
+   [
+    "commerzbank_2024_annual_report",
+    313
+   ]
+  ],
+  "text": "NOT FOUND – Die Suchergebnisse nennen keine Kennzahl \"Gesamterträge\" (z. B. \"Income\" bzw. \"total income\") als Tabellenwert mit exaktem Vorjahresvergleich und prozentualer Veränderung.\n\nWas die Suchergebnisse enthalten:\n- Income grew by €0.6bn year on year to €11.1bn [1] – das ist eine gerundete Textangabe (\"Income\"), kein exakter Wert und keine Prozentangabe.\n- Die Einzelposten der Gewinn- und Verlustrechnung sind angegeben, z. B. Net interest income 2024: 8,331 €m; 2023: 8,368 €m [2] und Net commission income 2024: 3,638 €m; 2023: 3,386 €m [2]. Eine Summe, die dem berichteten \"Income\" entspricht, ist darin nicht ausgewiesen, und eine Berechnung aus diesen Posten wäre unsicher, da die Definition der Position nicht vorliegt.\n\nDie prozentuale Veränderung lässt sich daher nicht exakt angeben; aus den gerundeten Werten (€11.1bn, +€0.6bn) ergäbe sich nur eine grobe Näherung, die ich nicht als Berichtswert ausweisen kann.",
+  "found": false,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p313:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 313,
+    "quote": "Income grew by €0.6bn year on year to €11.1bn despite substantial charges at our Polish subsidiary mBank.",
+    "first_unit": 2,
+    "last_unit": 2
+   },
+   {
+    "marker": 2,
+    "chunk_id": "commerzbank_2024_annual_report:p314:t0:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 314,
+    "quote": "Net interest income | 2024: 8,331; 2023: 8,368; Change: - 37",
+    "first_unit": 1,
+    "last_unit": 1
+   },
+   {
+    "marker": 2,
+    "chunk_id": "commerzbank_2024_annual_report:p314:t0:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 314,
+    "quote": "Net commission income | 2024: 3,638; 2023: 3,386; Change: 252",
+    "first_unit": 4,
+    "last_unit": 4
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p416:t1:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 416,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p544:t0:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 544,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p314:t0:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 314,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p315:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 315,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p313:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 313,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p416:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 416,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p415:t1:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 415,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p25:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 25,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p25:t2:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 25,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p334:c2",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 334,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 9538,
+  "output_tokens": 501,
+  "seconds": 4.16,
+  "raw_text": "NOT FOUND – Die Suchergebnisse nennen keine Kennzahl \"Gesamterträge\" (z. B. \"Income\" bzw. \"total income\") als Tabellenwert mit exaktem Vorjahresvergleich und prozentualer Veränderung.\n\nWas die Suchergebnisse enthalten:\n- Income grew by €0.6bn year on year to €11.1bn – das ist eine gerundete Textangabe (\"Income\"), kein exakter Wert und keine Prozentangabe.\n- Die Einzelposten der Gewinn- und Verlustrechnung sind angegeben, z. B. Net interest income 2024: 8,331 €m; 2023: 8,368 €m und Net commission income 2024: 3,638 €m; 2023: 3,386 €m. Eine Summe, die dem berichteten \"Income\" entspricht, ist darin nicht ausgewiesen, und eine Berechnung aus diesen Posten wäre unsicher, da die Definition der Position nicht vorliegt.\n\nDie prozentuale Veränderung lässt sich daher nicht exakt angeben; aus den gerundeten Werten (€11.1bn, +€0.6bn) ergäbe sich nur eine grobe Näherung, die ich nicht als Berichtswert ausweisen kann.",
+  "notes": []
+ },
+ {
+  "q": "3",
+  "lang": "de",
+  "question": "Wie hoch war der den Anteilseignern zurechenbare Konzernüberschuss der DZ BANK im Geschäftsjahr 2024?",
+  "docs": [
+   "dz_bank_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "dz_bank_2024_annual_report",
+    32
+   ]
+  ],
+  "on_evidence": [],
+  "text": "NOT FOUND: Die Suchergebnisse enthalten keinen Wert für den den Anteilseignern zurechenbaren Konzernüberschuss der DZ BANK.\n\nTeilweise beantworten lässt sich die Frage über den gesamten Gewinn: Der Net profit der DZ BANK Group betrug 2024 2,390 € million (2023: 2,234 € million). [1] Dieser Wert ist der Net profit insgesamt. Eine Aufteilung auf die Anteilseigner (im Gegensatz zu nicht beherrschenden Anteilen) ist in den Passagen nicht ausgewiesen, daher darf er nicht mit dem gesuchten Wert gleichgesetzt werden.",
+  "found": false,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "dz_bank_2024_annual_report:p32:c0",
+    "doc_id": "dz_bank_2024_annual_report",
+    "bank": "DZ BANK Group",
+    "year": 2024,
+    "page": 32,
+    "quote": "Net profit 2,390 2,234",
+    "first_unit": 19,
+    "last_unit": 19
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p4:c0",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 4,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p2:t0:c0",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 2,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p2:c0",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 2,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p118:t1:c0",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 118,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p34:c2",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 34,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p2:t0:c2",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 2,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p32:c0",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 32,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p77:t0:c0",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 77,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p118:t0:c0",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 118,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p758:c2",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 758,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 10880,
+  "output_tokens": 268,
+  "seconds": 2.43,
+  "raw_text": "NOT FOUND: Die Suchergebnisse enthalten keinen Wert für den den Anteilseignern zurechenbaren Konzernüberschuss der DZ BANK.\n\nTeilweise beantworten lässt sich die Frage über den gesamten Gewinn: Der Net profit der DZ BANK Group betrug 2024 2,390 € million (2023: 2,234 € million). Dieser Wert ist der Net profit insgesamt. Eine Aufteilung auf die Anteilseigner (im Gegensatz zu nicht beherrschenden Anteilen) ist in den Passagen nicht ausgewiesen, daher darf er nicht mit dem gesuchten Wert gleichgesetzt werden.",
+  "notes": []
+ },
+ {
+  "q": "4",
+  "lang": "de",
+  "question": "Wie hoch waren die operativen Aufwendungen von ING im Geschäftsjahr 2024, und wie haben sie sich gegenüber 2023 verändert?",
+  "docs": [
+   "ing_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "ing_2024_annual_report",
+    274
+   ]
+  ],
+  "on_evidence": [
+   [
+    "ing_2024_annual_report",
+    274
+   ]
+  ],
+  "text": "Die **Operating expenses** der ING Group beliefen sich 2024 auf EUR 12,121 Mio. (ING Bank 12,116; Other 5) [1], gegenüber EUR 11,564 Mio. im Jahr 2023 [1].\n\n**Veränderung:** 12,121 − 11,564 = +557 Mio. EUR, das entspricht einem Anstieg von rund 4,8 % (557 / 11,564; eigene Berechnung).\n\nHinweis: Darin enthalten sind Regulatory expenses von 882 Mio. EUR (2024) gegenüber 1,042 Mio. EUR (2023) [1]. Die Zahlen stammen aus der Segmentberichterstattung (\"in EUR million\").",
+  "found": true,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "ing_2024_annual_report:p274:t0:c0",
+    "doc_id": "ing_2024_annual_report",
+    "bank": "ING Groep",
+    "year": 2024,
+    "page": 274,
+    "quote": "Operating expenses | 12,116 | 5 | 12,121 | 11,563 | 1 | 11,564 | 11,193 | 6 | 11,199",
+    "first_unit": 12,
+    "last_unit": 12
+   },
+   {
+    "marker": 1,
+    "chunk_id": "ing_2024_annual_report:p274:t0:c0",
+    "doc_id": "ing_2024_annual_report",
+    "bank": "ING Groep",
+    "year": 2024,
+    "page": 274,
+    "quote": "Operating expenses | 12,116 | 5 | 12,121 | 11,563 | 1 | 11,564 | 11,193 | 6 | 11,199",
+    "first_unit": 12,
+    "last_unit": 12
+   },
+   {
+    "marker": 1,
+    "chunk_id": "ing_2024_annual_report:p274:t0:c0",
+    "doc_id": "ing_2024_annual_report",
+    "bank": "ING Groep",
+    "year": 2024,
+    "page": 274,
+    "quote": "- of which Regulatory expenses | 882 | - | 882 | 1,042 | - | 1,042 | 1,250 | - | 1,250",
+    "first_unit": 13,
+    "last_unit": 13
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "ing_2024_annual_report:p4:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 4,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p274:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 274,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p1:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 1,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p314:t0:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 314,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p60:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 60,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p320:t0:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 320,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p268:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 268,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p274:t0:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 274,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p192:t0:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 192,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p264:t1:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 264,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 8956,
+  "output_tokens": 304,
+  "seconds": 2.7,
+  "raw_text": "Die **Operating expenses** der ING Group beliefen sich 2024 auf EUR 12,121 Mio. (ING Bank 12,116; Other 5), gegenüber EUR 11,564 Mio. im Jahr 2023.\n\n**Veränderung:** 12,121 − 11,564 = +557 Mio. EUR, das entspricht einem Anstieg von rund 4,8 % (557 / 11,564; eigene Berechnung).\n\nHinweis: Darin enthalten sind Regulatory expenses von 882 Mio. EUR (2024) gegenüber 1,042 Mio. EUR (2023). Die Zahlen stammen aus der Segmentberichterstattung (\"in EUR million\").",
+  "notes": []
+ },
+ {
+  "q": "5",
+  "lang": "de",
+  "question": "Wie hoch war die harte Kernkapitalquote (CET1) der Commerzbank Ende 2024?",
+  "docs": [
+   "commerzbank_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "commerzbank_2024_annual_report",
+    2
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    317
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    335
+   ]
+  ],
+  "on_evidence": [
+   [
+    "commerzbank_2024_annual_report",
+    2
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    317
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    335
+   ]
+  ],
+  "text": "Die Common-Equity-Tier-1-Quote (CET1) der Commerzbank lag zum Jahresende 2024 bei **15,1 %**. Im Vorjahr waren es 14,7 %. [1]\n\nDetails:\n- Der Geschäftsbericht gibt für den Stichtag 31.12.2024 eine Common Equity Tier 1 ratio von 15.1 % (31.12.2023: 14.7 %) [2] an.\n- Die Verbesserung beruhte laut Bericht auf höherem Common Equity Tier 1 Kapital und niedrigeren risikogewichteten Aktiva [1]. Das CET1-Kapital betrug €26.2bn, verglichen mit €25.7bn zum 31. Dezember 2023 [1].\n- Zum Vergleich mit der Aufsichtsschwelle: Die MDA-Schwelle lag Ende 2024 bei 10.27 %, gegenüber einer CET1-Quote von 15.1 %. [3]",
+  "found": true,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p317:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 317,
+    "quote": "Thanks to higher Common Equity Tier 1 capital and lower risk-weighted assets, we achieved a Common Equity Tier 1 ratio of 15.1%, compared to 14.7% in the previous year.",
+    "first_unit": 3,
+    "last_unit": 3
+   },
+   {
+    "marker": 2,
+    "chunk_id": "commerzbank_2024_annual_report:p2:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 2,
+    "quote": "Regulatory key figures 31.12.2024 31.12.2023 Tier 1 capital ratio (%) 17.6 16.5 Common Equity Tier 1 ratio2 (%) 15.1 14.7 Total capital ratio (%) 20.9 19.3 Leverage ratio (%) 4.8 4.9",
+    "first_unit": 5,
+    "last_unit": 5
+   },
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p317:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 317,
+    "quote": "Thanks to higher Common Equity Tier 1 capital and lower risk-weighted assets, we achieved a Common Equity Tier 1 ratio of 15.1%, compared to 14.7% in the previous year.",
+    "first_unit": 3,
+    "last_unit": 3
+   },
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p317:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 317,
+    "quote": "As at the reporting date, Common Equity Tier 1 capital was €26.2bn, compared with €25.7bn as at 31 December 2023.",
+    "first_unit": 0,
+    "last_unit": 0
+   },
+   {
+    "marker": 3,
+    "chunk_id": "commerzbank_2024_annual_report:p335:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 335,
+    "quote": "requirement culminates in the MDA threshold, which was 10.27% at the end of 2024.This compared with a CET1 ratio of 15.1%.",
+    "first_unit": 0,
+    "last_unit": 1
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p317:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 317,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p25:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 25,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p332:c2",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 332,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p4:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 4,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p25:t2:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 25,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p26:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 26,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p2:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 2,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p306:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 306,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p320:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 320,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p335:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 335,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 9792,
+  "output_tokens": 428,
+  "seconds": 3.41,
+  "raw_text": "Die Common-Equity-Tier-1-Quote (CET1) der Commerzbank lag zum Jahresende 2024 bei **15,1 %**. Im Vorjahr waren es 14,7 %.\n\nDetails:\n- Der Geschäftsbericht gibt für den Stichtag 31.12.2024 eine Common Equity Tier 1 ratio von 15.1 % (31.12.2023: 14.7 %) an.\n- Die Verbesserung beruhte laut Bericht auf höherem Common Equity Tier 1 Kapital und niedrigeren risikogewichteten Aktiva. Das CET1-Kapital betrug €26.2bn, verglichen mit €25.7bn zum 31. Dezember 2023.\n- Zum Vergleich mit der Aufsichtsschwelle: Die MDA-Schwelle lag Ende 2024 bei 10.27 %, gegenüber einer CET1-Quote von 15.1 %.",
+  "notes": []
+ },
+ {
+  "q": "6",
+  "lang": "de",
+  "question": "Wie hoch war der Cashflow aus operativer Geschäftstätigkeit der Deutschen Bank im Geschäftsjahr 2024, und war er positiv oder negativ?",
+  "docs": [
+   "deutsche_bank_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "deutsche_bank_2024_annual_report",
+    422
+   ]
+  ],
+  "on_evidence": [
+   [
+    "deutsche_bank_2024_annual_report",
+    422
+   ]
+  ],
+  "text": "Der Cashflow aus operativer Geschäftstätigkeit der Deutschen Bank war 2024 negativ: „Net cash provided by (used in) operating activities“ betrug 2024 (28,584) in € m. [1], also ein Mittelabfluss von € 28.584 Mio.\n\nZum Vergleich: 2023 lag der Wert bei 5,606 und 2022 bei (2,113) (jeweils in € m.) [1].",
+  "found": true,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p422:t0:c2",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 422,
+    "quote": "Net cash provided by (used in) operating activities | 2024 - 3,505: (28,584); 2023 - 4,892: 5,606; 2022 - 5,659: (2,113)",
+    "first_unit": 5,
+    "last_unit": 5
+   },
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p422:t0:c2",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 422,
+    "quote": "Net cash provided by (used in) operating activities | 2024 - 3,505: (28,584); 2023 - 4,892: 5,606; 2022 - 5,659: (2,113)",
+    "first_unit": 5,
+    "last_unit": 5
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p422:t0:c5",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 422,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p52:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 52,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p422:t0:c2",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 422,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p422:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 422,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p594:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 594,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p418:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 418,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p422:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 422,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p735:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 735,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p36:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 36,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p735:t1:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 735,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 9927,
+  "output_tokens": 187,
+  "seconds": 1.45,
+  "raw_text": "Der Cashflow aus operativer Geschäftstätigkeit der Deutschen Bank war 2024 negativ: „Net cash provided by (used in) operating activities“ betrug 2024 (28,584) in € m., also ein Mittelabfluss von € 28.584 Mio.\n\nZum Vergleich: 2023 lag der Wert bei 5,606 und 2022 bei (2,113) (jeweils in € m.).",
+  "notes": []
+ },
+ {
+  "q": "7",
+  "lang": "de",
+  "question": "Welche Risiken nennt die Deutsche Bank im Geschäftsbericht 2024 im Teil „Risiken“ des Abschnitts „Risiken und Chancen“? Nenne drei ausdrücklich aufgeführte Risiken.",
+  "docs": [
+   "deutsche_bank_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "deutsche_bank_2024_annual_report",
+    76
+   ]
+  ],
+  "on_evidence": [
+   [
+    "deutsche_bank_2024_annual_report",
+    76
+   ]
+  ],
+  "text": "Im Abschnitt „Risks and Opportunities / Risks\" nennt die Deutsche Bank unter anderem diese Risiken:\n\n1. **Herausforderndes makroökonomisches Umfeld in Europa, insbesondere Deutschland, und mögliches Wiederaufflammen von Inflationsdruck:** Die Risiken umfassen u. a. das herausfordernde makroökonomische Umfeld in Europa, insbesondere in Deutschland, sowie die Möglichkeit eines erneuten Aufflammens inflationärer Pressionen, die den Zinsausblick beeinflussen. [1]\n\n2. **Geopolitische Entwicklungen, u. a. Handelszölle:** Eine Reihe geopolitischer Trends kann diese Risiken verschärfen, darunter die mögliche breite Einführung von Handelszöllen durch die neue US-Regierung. [1]\n\n3. **Cyber-Ereignisse, regulatorische Reformen und Rechts-/Regulierungsverfahren:** Weitere Risikofaktoren sind Cyber-Ereignisse, der anhaltende Gegenwind durch regulatorische Reformen sowie die Auswirkungen auf die rechtlichen und regulatorischen Verfahren der Bank. [1]\n\nZusätzlich wird erwähnt, dass 2024 der Fokus auf den Auswirkungen höherer Zinsen auf die Portfolios lag, einschließlich Commercial Real Estate, wo sich die Marktbedingungen stabilisiert haben, eine deutliche Erholung aber nicht vor dem zweiten Halbjahr 2025 erwartet wird. [1]",
+  "found": true,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p76:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 76,
+    "quote": "These risks include but are not limited to the challenging macroeconomic environment in Europe, in particular Germany, and the potential for a re-emergence of inflationary pressures impacting the interest rate outlook.",
+    "first_unit": 4,
+    "last_unit": 4
+   },
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p76:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 76,
+    "quote": "A number of geopolitical trends may exacerbate these risks, including potential for widespread imposition of trade tariffs by the new U.S. administration.",
+    "first_unit": 5,
+    "last_unit": 5
+   },
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p76:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 76,
+    "quote": "Other risk factors include cyber events, the ongoing headwinds posed by regulatory reforms and the effects on the bank’s legal and regulatory proceedings.",
+    "first_unit": 6,
+    "last_unit": 6
+   },
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p76:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 76,
+    "quote": "In 2024, focus remained on the impacts of higher interest rates on the bank’s portfolios, including Commercial Real Estate where market conditions have stabilized but a meaningful recovery is not expected until the second half of 2025.",
+    "first_unit": 7,
+    "last_unit": 7
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p96:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 96,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p76:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 76,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p95:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 95,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p357:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 357,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p52:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 52,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p1:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 1,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p225:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 225,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p52:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 52,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p170:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 170,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p418:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 418,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 8121,
+  "output_tokens": 644,
+  "seconds": 4.34,
+  "raw_text": "Im Abschnitt „Risks and Opportunities / Risks\" nennt die Deutsche Bank unter anderem diese Risiken:\n\n1. **Herausforderndes makroökonomisches Umfeld in Europa, insbesondere Deutschland, und mögliches Wiederaufflammen von Inflationsdruck:** Die Risiken umfassen u. a. das herausfordernde makroökonomische Umfeld in Europa, insbesondere in Deutschland, sowie die Möglichkeit eines erneuten Aufflammens inflationärer Pressionen, die den Zinsausblick beeinflussen.\n\n2. **Geopolitische Entwicklungen, u. a. Handelszölle:** Eine Reihe geopolitischer Trends kann diese Risiken verschärfen, darunter die mögliche breite Einführung von Handelszöllen durch die neue US-Regierung.\n\n3. **Cyber-Ereignisse, regulatorische Reformen und Rechts-/Regulierungsverfahren:** Weitere Risikofaktoren sind Cyber-Ereignisse, der anhaltende Gegenwind durch regulatorische Reformen sowie die Auswirkungen auf die rechtlichen und regulatorischen Verfahren der Bank.\n\nZusätzlich wird erwähnt, dass 2024 der Fokus auf den Auswirkungen höherer Zinsen auf die Portfolios lag, einschließlich Commercial Real Estate, wo sich die Marktbedingungen stabilisiert haben, eine deutliche Erholung aber nicht vor dem zweiten Halbjahr 2025 erwartet wird.",
+  "notes": []
+ },
+ {
+  "q": "8",
+  "lang": "de",
+  "question": "Was waren laut Geschäftsbericht 2024 die wichtigsten strategischen Prioritäten der Commerzbank für 2025?",
+  "docs": [
+   "commerzbank_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "commerzbank_2024_annual_report",
+    305
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    330
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    331
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    332
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    334
+   ]
+  ],
+  "on_evidence": [
+   [
+    "commerzbank_2024_annual_report",
+    305
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    330
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    331
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    332
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    334
+   ]
+  ],
+  "text": "**Kurzantwort:** Die Commerzbank setzt 2025 auf ihre aktualisierte „Momentum“-Strategie, die auf Wachstum und Transformation ausgerichtet ist. Sie wurde am 13. Februar 2025 dem Kapitalmarkt vorgestellt und konzentriert sich auf Wachstum und Transformation. [1]\n\n**Wichtigste Prioritäten:**\n\n- **Profitables Wachstum und Effizienz:** Die Bank strebt profitables Wachstum in ihren Kundensegmenten an und will mit Effizienzmaßnahmen den durch die Inflation verursachten Kostendruck begrenzen. [1]\n- **Privat- und Kleingewerbekunden:** Das weitere Wachstum im Asset- und Wealth-Management gehört zu den wichtigsten Elementen der Strategie. [2] Die Zwei-Marken-Strategie soll mit stärkerer Differenzierung bei Preisen und Angeboten verfeinert werden. [3] Zum geplanten Wachstum des Segments sollen auch der Ausbau des Kreditgeschäfts und das Wachstum im Bereich Kleingewerbekunden beitragen. [2]\n- **Vermögende Kunden:** Im dritten Quartal 2024 wurde das Angebot für ultra-vermögende Privatpersonen und Family Offices ausgebaut. [4]\n- **Firmenkunden:** Das Segment Corporate Clients konzentriert sich auf internationales Wachstum und baut das Geschäft mit deutschen Kunden in den USA und Asien aus. [1] Neue Firmenkunden mit hoher RWA-Effizienz sollen das Ertragspotenzial erhöhen. [1]\n- **Weitere Wachstumsfelder:** Genannt werden außerdem die weitere Stärkung der Marktführerschaft bei KMU und das Wachstum der mBank. [3]\n- **Digitalisierung und Modernisierung:** Die Bank will ihre Produktivität durch Modernisierung und effizienten Technologieeinsatz steigern, die Digitalisierung (auch mit KI) beschleunigen und ihre IT-Infrastruktur modernisieren. [1] Für 2025 sind €0.5bn an direkten Kosten für IT-Investitionen budgetiert. [5]\n- **Kosten- und Renditeziele:** Das Ziel für 2025 ist eine Cost-Income-Ratio von 57% (2024 bereits 59%). [6] Bis 2028 werden eine Eigenkapitalrendite auf das materielle Eigenkapital (return on tangible equity) von 15.0% und eine Cost-Income-Ratio von 50% angestrebt. [6]\n- **Kapitalrückführung:** Die Ausschüttungsquote soll für das Geschäftsjahr 2025 auf 100% des Nettogewinns nach Abzug der AT-1-Coupons, aber vor Restrukturierungskosten steigen (für das vergangene Geschäftsjahr rund 71%). [6]",
+  "found": true,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p332:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 332,
+    "quote": "In view of its very good financial results for 2024, Commerzbank upgraded its strategy and announced it to the capital market on 13 February 2025.",
+    "first_unit": 12,
+    "last_unit": 12
+   },
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p332:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 332,
+    "quote": "The “Momentum” strategy focuses on growth and transformation.",
+    "first_unit": 14,
+    "last_unit": 14
+   },
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p332:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 332,
+    "quote": "The Bank is aiming for profitable growth in its customer segments, while using efficiency measures to curb cost pressures caused by inflation.",
+    "first_unit": 15,
+    "last_unit": 15
+   },
+   {
+    "marker": 2,
+    "chunk_id": "commerzbank_2024_annual_report:p334:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 334,
+    "quote": "Continued growth in asset and wealth management is one of the most important elements of the strategy.",
+    "first_unit": 2,
+    "last_unit": 2
+   },
+   {
+    "marker": 3,
+    "chunk_id": "commerzbank_2024_annual_report:p305:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 305,
+    "quote": "In the Private and Small-Business Customers segment, the Bank will refine its two-brand strategy with greater differentiation in terms of prices and offerings.",
+    "first_unit": 7,
+    "last_unit": 7
+   },
+   {
+    "marker": 2,
+    "chunk_id": "commerzbank_2024_annual_report:p334:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 334,
+    "quote": "It also expects expansion of the lending business and growth in the Small-Business Customer division to contribute to the segment’s planned growth.",
+    "first_unit": 4,
+    "last_unit": 4
+   },
+   {
+    "marker": 4,
+    "chunk_id": "commerzbank_2024_annual_report:p331:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 331,
+    "quote": "In private customer business, Commerzbank expanded its offering for ultra-high-net-worth individuals (UHNWIs) and family offices (FOs) in the third quarter of 2024 and thereby underlined its growth ambitions in this dynamic market segment.",
+    "first_unit": 5,
+    "last_unit": 5
+   },
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p332:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 332,
+    "quote": "The Corporate Clients segment will focus on international growth and expand its business with German clients in the USA and Asia.",
+    "first_unit": 0,
+    "last_unit": 0
+   },
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p332:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 332,
+    "quote": "It will increase its earnings potential by winning new corporate clients that have high risk-weighted-asset (RWA) efficiency.",
+    "first_unit": 2,
+    "last_unit": 2
+   },
+   {
+    "marker": 3,
+    "chunk_id": "commerzbank_2024_annual_report:p305:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 305,
+    "quote": "It will do so by building on its recognised strengths in business with private and small-business customers (including asset and wealth management, which is to be further expanded following recent acquisitions), further enhancement of its market leadership among SMEs and the growth of mBank.",
+    "first_unit": 5,
+    "last_unit": 5
+   },
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p332:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 332,
+    "quote": "The Bank will continue to increase its productivity, particularly through modernisation and efficient use of technology.It is therefore accelerating digitalisation, including through the use of AI and other modern technologies.Another area of its investment is systematically modernising and streamlining its IT infrastructure.",
+    "first_unit": 6,
+    "last_unit": 8
+   },
+   {
+    "marker": 5,
+    "chunk_id": "commerzbank_2024_annual_report:p330:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 330,
+    "quote": "For the 2025 financial year, we have budgeted for €0.5bn in direct costs for IT investments.",
+    "first_unit": 2,
+    "last_unit": 2
+   },
+   {
+    "marker": 6,
+    "chunk_id": "commerzbank_2024_annual_report:p332:c2",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 332,
+    "quote": "Its target for 2025 is a cost income ratio of 57%, having already achieved a good ratio of 59% in 2024.",
+    "first_unit": 1,
+    "last_unit": 1
+   },
+   {
+    "marker": 6,
+    "chunk_id": "commerzbank_2024_annual_report:p332:c2",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 332,
+    "quote": "The Bank is aiming for a return on tangible equity of 15.0% and a cost income ratio of 50% by 2028.",
+    "first_unit": 0,
+    "last_unit": 0
+   },
+   {
+    "marker": 6,
+    "chunk_id": "commerzbank_2024_annual_report:p332:c2",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 332,
+    "quote": "The payout ratio in respect of the past financial year will be around 71%, but the Bank expects it to increase for the 2025 financial year to 100% of net profit after deduction of AT-1 coupons but before restructuring costs.",
+    "first_unit": 6,
+    "last_unit": 6
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p334:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 334,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p332:c2",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 332,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p331:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 331,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p334:c2",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 334,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p8:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 8,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p47:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 47,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p305:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 305,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p544:t0:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 544,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p332:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 332,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p330:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 330,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 9299,
+  "output_tokens": 1314,
+  "seconds": 8.52,
+  "raw_text": "**Kurzantwort:** Die Commerzbank setzt 2025 auf ihre aktualisierte „Momentum“-Strategie, die auf Wachstum und Transformation ausgerichtet ist. Sie wurde am 13. Februar 2025 dem Kapitalmarkt vorgestellt und konzentriert sich auf Wachstum und Transformation.\n\n**Wichtigste Prioritäten:**\n\n- **Profitables Wachstum und Effizienz:** Die Bank strebt profitables Wachstum in ihren Kundensegmenten an und will mit Effizienzmaßnahmen den durch die Inflation verursachten Kostendruck begrenzen.\n- **Privat- und Kleingewerbekunden:** Das weitere Wachstum im Asset- und Wealth-Management gehört zu den wichtigsten Elementen der Strategie. Die Zwei-Marken-Strategie soll mit stärkerer Differenzierung bei Preisen und Angeboten verfeinert werden. Zum geplanten Wachstum des Segments sollen auch der Ausbau des Kreditgeschäfts und das Wachstum im Bereich Kleingewerbekunden beitragen.\n- **Vermögende Kunden:** Im dritten Quartal 2024 wurde das Angebot für ultra-vermögende Privatpersonen und Family Offices ausgebaut.\n- **Firmenkunden:** Das Segment Corporate Clients konzentriert sich auf internationales Wachstum und baut das Geschäft mit deutschen Kunden in den USA und Asien aus. Neue Firmenkunden mit hoher RWA-Effizienz sollen das Ertragspotenzial erhöhen.\n- **Weitere Wachstumsfelder:** Genannt werden außerdem die weitere Stärkung der Marktführerschaft bei KMU und das Wachstum der mBank.\n- **Digitalisierung und Modernisierung:** Die Bank will ihre Produktivität durch Modernisierung und effizienten Technologieeinsatz steigern, die Digitalisierung (auch mit KI) beschleunigen und ihre IT-Infrastruktur modernisieren. Für 2025 sind €0.5bn an direkten Kosten für IT-Investitionen budgetiert.\n- **Kosten- und Renditeziele:** Das Ziel für 2025 ist eine Cost-Income-Ratio von 57% (2024 bereits 59%). Bis 2028 werden eine Eigenkapitalrendite auf das materielle Eigenkapital (return on tangible equity) von 15.0% und eine Cost-Income-Ratio von 50% angestrebt.\n- **Kapitalrückführung:** Die Ausschüttungsquote soll für das Geschäftsjahr 2025 auf 100% des Nettogewinns nach Abzug der AT-1-Coupons, aber vor Restrukturierungskosten steigen (für das vergangene Geschäftsjahr rund 71%).",
+  "notes": []
+ },
+ {
+  "q": "9",
+  "lang": "de",
+  "question": "Wie haben sich die Gesamterträge und der den Anteilseignern zurechenbare Gewinn der Deutschen Bank von 2022 bis 2024 entwickelt? Nenne die Zahlen für alle drei Jahre.",
+  "docs": [
+   "deutsche_bank_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "deutsche_bank_2024_annual_report",
+    2
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    44
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    469
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    594
+   ]
+  ],
+  "on_evidence": [
+   [
+    "deutsche_bank_2024_annual_report",
+    2
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    44
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    594
+   ]
+  ],
+  "text": "Teilweise gefunden: Der Gewinn je Jahr ist belegt, die „Gesamterträge\" (Total net revenues) nur für 2023 und 2024.\n\n**Gesamterträge („Total net revenues\")**\n- 2024: € 30,1 Mrd. [1]\n- 2023: € 28,9 Mrd. [1] Das entspricht einem Anstieg von 4 % gegenüber 2023 [2].\n- 2022: In den Suchergebnissen nicht enthalten.\n\n**Den Anteilseignern der Deutschen Bank zurechenbarer Gewinn („Profit (loss) attributable to Deutsche Bank shareholders\")**\n- 2024: € 2.698 Mio. [3]\n- 2023: € 4.212 Mio. [3]\n- 2022: € 5.025 Mio. [3]\n\nDer Gewinn sank damit 2024 gegenüber 2023 um € 1.514 Mio. (36 %) [3] und 2023 gegenüber 2022 um € 813 Mio. (16 %) [3].\n\nHinweis: Davon zu unterscheiden ist der „Net income attributable to Deutsche Bank shareholders – numerator for basic earnings per share\" (2.792 / 4.274 / 5.046 Mio. € für 2024 / 2023 / 2022 [4]), der anders abgegrenzt ist.\n\n**Fehlend:** Die Gesamterträge (Total net revenues) für 2022.",
+  "found": true,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p2:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 2,
+    "quote": "Statement of Income Total net revenues, in € bn 30.1 28.9 Provision for credit losses, in € bn 1.8 1.5 Noninterest expenses, in € bn 23.0 21.7 Nonoperating costs, in € bn 2.6 1.1 Adjusted costs, in € bn4 20.4 20.6 Pre-provision profit, in € bn5 7.1 7.2 Profit (loss) before tax, in € bn 5.3 5.7 Profit (loss), in € bn 3.5 4.9 Profit (loss) attributable to Deutsche Bank shareholders, in € bn 2.7 4.2",
+    "first_unit": 3,
+    "last_unit": 3
+   },
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p2:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 2,
+    "quote": "Statement of Income Total net revenues, in € bn 30.1 28.9 Provision for credit losses, in € bn 1.8 1.5 Noninterest expenses, in € bn 23.0 21.7 Nonoperating costs, in € bn 2.6 1.1 Adjusted costs, in € bn4 20.4 20.6 Pre-provision profit, in € bn5 7.1 7.2 Profit (loss) before tax, in € bn 5.3 5.7 Profit (loss), in € bn 3.5 4.9 Profit (loss) attributable to Deutsche Bank shareholders, in € bn 2.7 4.2",
+    "first_unit": 3,
+    "last_unit": 3
+   },
+   {
+    "marker": 2,
+    "chunk_id": "deutsche_bank_2024_annual_report:p594:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 594,
+    "quote": "Net revenues grew to € 30.1 billion in 2024, up from € 28.9 billion, or 4% versus 2023, in line with the bank’s guidance of around € 30 billion for 2024.",
+    "first_unit": 7,
+    "last_unit": 7
+   },
+   {
+    "marker": 3,
+    "chunk_id": "deutsche_bank_2024_annual_report:p44:t0:c2",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 44,
+    "quote": "Profit (loss) attributable to Deutsche Bank shareholders | 2,698 | 4,212 | 5,025 | (1,514) | (36) | (813) | (16)",
+    "first_unit": 3,
+    "last_unit": 3
+   },
+   {
+    "marker": 3,
+    "chunk_id": "deutsche_bank_2024_annual_report:p44:t0:c2",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 44,
+    "quote": "Profit (loss) attributable to Deutsche Bank shareholders | 2,698 | 4,212 | 5,025 | (1,514) | (36) | (813) | (16)",
+    "first_unit": 3,
+    "last_unit": 3
+   },
+   {
+    "marker": 3,
+    "chunk_id": "deutsche_bank_2024_annual_report:p44:t0:c2",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 44,
+    "quote": "Profit (loss) attributable to Deutsche Bank shareholders | 2,698 | 4,212 | 5,025 | (1,514) | (36) | (813) | (16)",
+    "first_unit": 3,
+    "last_unit": 3
+   },
+   {
+    "marker": 3,
+    "chunk_id": "deutsche_bank_2024_annual_report:p44:t0:c2",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 44,
+    "quote": "Profit (loss) attributable to Deutsche Bank shareholders | 2,698 | 4,212 | 5,025 | (1,514) | (36) | (813) | (16)",
+    "first_unit": 3,
+    "last_unit": 3
+   },
+   {
+    "marker": 3,
+    "chunk_id": "deutsche_bank_2024_annual_report:p44:t0:c2",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 44,
+    "quote": "Profit (loss) attributable to Deutsche Bank shareholders | 2,698 | 4,212 | 5,025 | (1,514) | (36) | (813) | (16)",
+    "first_unit": 3,
+    "last_unit": 3
+   },
+   {
+    "marker": 4,
+    "chunk_id": "deutsche_bank_2024_annual_report:p469:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 469,
+    "quote": "Net income (loss) attributable to Deutsche Bank shareholders - numerator for basic earnings per share | 2024: 2,792; 2023: 4,274; 2022: 5,046",
+    "first_unit": 4,
+    "last_unit": 4
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p735:t1:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 735,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p469:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 469,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p44:t0:c2",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 44,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p735:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 735,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p735:t1:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 735,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p422:t0:c5",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 422,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p418:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 418,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p625:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 625,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p2:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 2,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p594:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 594,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 9193,
+  "output_tokens": 648,
+  "seconds": 4.06,
+  "raw_text": "Teilweise gefunden: Der Gewinn je Jahr ist belegt, die „Gesamterträge\" (Total net revenues) nur für 2023 und 2024.\n\n**Gesamterträge („Total net revenues\")**\n- 2024: € 30,1 Mrd.\n- 2023: € 28,9 Mrd. Das entspricht einem Anstieg von 4 % gegenüber 2023.\n- 2022: In den Suchergebnissen nicht enthalten.\n\n**Den Anteilseignern der Deutschen Bank zurechenbarer Gewinn („Profit (loss) attributable to Deutsche Bank shareholders\")**\n- 2024: € 2.698 Mio.\n- 2023: € 4.212 Mio.\n- 2022: € 5.025 Mio.\n\nDer Gewinn sank damit 2024 gegenüber 2023 um € 1.514 Mio. (36 %) und 2023 gegenüber 2022 um € 813 Mio. (16 %).\n\nHinweis: Davon zu unterscheiden ist der „Net income attributable to Deutsche Bank shareholders – numerator for basic earnings per share\" (2.792 / 4.274 / 5.046 Mio. € für 2024 / 2023 / 2022), der anders abgegrenzt ist.\n\n**Fehlend:** Die Gesamterträge (Total net revenues) für 2022.",
+  "notes": []
+ },
+ {
+  "q": "10",
+  "lang": "de",
+  "question": "Welche der Banken Deutsche Bank, Commerzbank, DZ BANK und ING hatte 2024 die höchsten Gesamterträge? Nenne die berichteten Zahlen und die Begriffe, die jede Bank dafür verwendet.",
+  "docs": [
+   "commerzbank_2024_annual_report",
+   "deutsche_bank_2024_annual_report",
+   "dz_bank_2024_annual_report",
+   "ing_2024_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "commerzbank_2024_annual_report",
+    47
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    52
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    462
+   ],
+   [
+    "dz_bank_2024_annual_report",
+    520
+   ]
+  ],
+  "on_evidence": [
+   [
+    "commerzbank_2024_annual_report",
+    47
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    52
+   ],
+   [
+    "deutsche_bank_2024_annual_report",
+    462
+   ]
+  ],
+  "text": "NOT FOUND (teilweise): Ein vollständiger Vergleich der Gesamterträge 2024 aller vier Banken ist mit den Suchergebnissen nicht möglich, da für DZ BANK und ING keine Gesamtertragszahl für 2024 vorliegt.\n\nWas die Suchergebnisse enthalten:\n\n- **Deutsche Bank:** Die Bank weist Net revenues von 30,092 (in € m.) als 2024 Total Consolidated [1] aus. Die Geographie-Tabelle nennt dies \"Consolidated net revenues\" 2024: 30,092 (in € m.) [2] und bezeichnet sie als total net revenues (before provision for credit losses) [3].\n- **Commerzbank:** Der Bericht sagt, dass die \"Revenues\" um rund 6 % gegenüber dem Vorjahr auf €11.1bn gestiegen sind [4].\n- **DZ BANK:** Die Gewinn- und Verlustrechnung enthält in den Ergebnissen keine Zeile für Gesamterträge. Gezeigt werden nur Teilposten und Profit before taxes von 3,303 (€ million) für 2024 [5] sowie Net profit von 2,390 (€ million) [5]. Das sind Gewinngrößen, keine Erträge.\n- **ING:** Die Segmenttabelle nennt \"Total income\" nur nach Ländern (z. B. Niederlande, Belgien, Deutschland), nicht für den Konzern. Eine Konzernsumme ist nicht angegeben.\n\nVergleich: Deutsche Bank (Net revenues, 30,092 €m) liegt deutlich vor Commerzbank (Revenues, €11.1bn). Ob DZ BANK oder ING höhere Gesamterträge hatten, lässt sich aus den Suchergebnissen nicht bestimmen. Die Begriffe sind zudem nicht identisch (Net revenues vs. Revenues vs. Total income).",
+  "found": false,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "deutsche_bank_2024_annual_report:p52:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 52,
+    "quote": "Net revenues 1 | 7,506 | 10,558 | 9,386 | 2,649 | (6) | 30,092",
+    "first_unit": 2,
+    "last_unit": 2
+   },
+   {
+    "marker": 2,
+    "chunk_id": "deutsche_bank_2024_annual_report:p462:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 462,
+    "quote": "Consolidated net revenues 1 | 2024: 30,092; 2023: 28,879; 2022: 27,210",
+    "first_unit": 10,
+    "last_unit": 10
+   },
+   {
+    "marker": 3,
+    "chunk_id": "deutsche_bank_2024_annual_report:p462:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "bank": "Deutsche Bank",
+    "year": 2024,
+    "page": 462,
+    "quote": "Table: The following table presents total net revenues (before provision for credit losses) by geographic area for the years ended December 31, 2024, 2023 and 2022 respectively. The information presented for Corporate ...",
+    "first_unit": 0,
+    "last_unit": 0
+   },
+   {
+    "marker": 4,
+    "chunk_id": "commerzbank_2024_annual_report:p47:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 47,
+    "quote": "Revenues were the main driver for this, increasing by around 6% year on year to €11.1bn thanks to strong customer business.",
+    "first_unit": 7,
+    "last_unit": 7
+   },
+   {
+    "marker": 5,
+    "chunk_id": "dz_bank_2024_annual_report:p520:t0:c1",
+    "doc_id": "dz_bank_2024_annual_report",
+    "bank": "DZ BANK Group",
+    "year": 2024,
+    "page": 520,
+    "quote": "Profit before taxes | 2024: 3,303; 2023: 3,189",
+    "first_unit": 9,
+    "last_unit": 9
+   },
+   {
+    "marker": 5,
+    "chunk_id": "dz_bank_2024_annual_report:p520:t0:c1",
+    "doc_id": "dz_bank_2024_annual_report",
+    "bank": "DZ BANK Group",
+    "year": 2024,
+    "page": 520,
+    "quote": "Net profit | 2024: 2,390; 2023: 2,234",
+    "first_unit": 11,
+    "last_unit": 11
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "ing_2024_annual_report:p278:t0:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 278,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p462:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 462,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p52:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 52,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p278:t0:c3",
+    "doc_id": "ing_2024_annual_report",
+    "page": 278,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p141:t0:c3",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 141,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p47:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 47,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p520:t0:c1",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 520,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p141:t0:c2",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 141,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p462:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 462,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "dz_bank_2024_annual_report:p574:t1:c0",
+    "doc_id": "dz_bank_2024_annual_report",
+    "page": 574,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 9683,
+  "output_tokens": 784,
+  "seconds": 5.35,
+  "raw_text": "NOT FOUND (teilweise): Ein vollständiger Vergleich der Gesamterträge 2024 aller vier Banken ist mit den Suchergebnissen nicht möglich, da für DZ BANK und ING keine Gesamtertragszahl für 2024 vorliegt.\n\nWas die Suchergebnisse enthalten:\n\n- **Deutsche Bank:** Die Bank weist Net revenues von 30,092 (in € m.) als 2024 Total Consolidated aus. Die Geographie-Tabelle nennt dies \"Consolidated net revenues\" 2024: 30,092 (in € m.) und bezeichnet sie als total net revenues (before provision for credit losses).\n- **Commerzbank:** Der Bericht sagt, dass die \"Revenues\" um rund 6 % gegenüber dem Vorjahr auf €11.1bn gestiegen sind.\n- **DZ BANK:** Die Gewinn- und Verlustrechnung enthält in den Ergebnissen keine Zeile für Gesamterträge. Gezeigt werden nur Teilposten und Profit before taxes von 3,303 (€ million) für 2024 sowie Net profit von 2,390 (€ million). Das sind Gewinngrößen, keine Erträge.\n- **ING:** Die Segmenttabelle nennt \"Total income\" nur nach Ländern (z. B. Niederlande, Belgien, Deutschland), nicht für den Konzern. Eine Konzernsumme ist nicht angegeben.\n\nVergleich: Deutsche Bank (Net revenues, 30,092 €m) liegt deutlich vor Commerzbank (Revenues, €11.1bn). Ob DZ BANK oder ING höhere Gesamterträge hatten, lässt sich aus den Suchergebnissen nicht bestimmen. Die Begriffe sind zudem nicht identisch (Net revenues vs. Revenues vs. Total income).",
+  "notes": []
+ },
+ {
+  "q": "U1",
+  "lang": "de",
+  "question": "Wie hoch war die CET1-Quote der Banco Santander Ende 2024?",
+  "docs": null,
+  "cited_pages": [],
+  "on_evidence": [],
+  "text": "NOT FOUND: Die Suchergebnisse enthalten keine Angaben zur Banco Santander, sondern nur zu ING, Commerzbank und Deutsche Bank.",
+  "found": false,
+  "citations": [],
+  "hits": [
+   {
+    "chunk_id": "ing_2024_annual_report:p27:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 27,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "commerzbank_2023_annual_report:p216:c2",
+    "doc_id": "commerzbank_2023_annual_report",
+    "page": 216,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "deutsche_bank_2023_annual_report:p72:c0",
+    "doc_id": "deutsche_bank_2023_annual_report",
+    "page": 72,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p209:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 209,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "ing_2023_annual_report:p307:t0:c0",
+    "doc_id": "ing_2023_annual_report",
+    "page": 307,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p209:t0:c0",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 209,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "deutsche_bank_2023_annual_report:p170:c3",
+    "doc_id": "deutsche_bank_2023_annual_report",
+    "page": 170,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "ing_2024_annual_report:p202:c0",
+    "doc_id": "ing_2024_annual_report",
+    "page": 202,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "ing_2023_annual_report:p307:c0",
+    "doc_id": "ing_2023_annual_report",
+    "page": 307,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "deutsche_bank_2024_annual_report:p730:t0:c1",
+    "doc_id": "deutsche_bank_2024_annual_report",
+    "page": 730,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 9520,
+  "output_tokens": 65,
+  "seconds": 0.63,
+  "raw_text": "NOT FOUND: Die Suchergebnisse enthalten keine Angaben zur Banco Santander, sondern nur zu ING, Commerzbank und Deutsche Bank.",
+  "notes": []
+ },
+ {
+  "q": "U2",
+  "lang": "de",
+  "question": "Wie hoch war das operative Ergebnis der Commerzbank im Jahr 2016?",
+  "docs": [
+   "commerzbank_2024_annual_report",
+   "commerzbank_2023_annual_report"
+  ],
+  "cited_pages": [
+   [
+    "commerzbank_2023_annual_report",
+    2
+   ],
+   [
+    "commerzbank_2024_annual_report",
+    2
+   ]
+  ],
+  "on_evidence": [],
+  "text": "NOT FOUND: Die Suchergebnisse enthalten nur Commerzbank-Berichte für 2023 und 2024 (mit Vergleichszahlen für 2022), aber keine Angaben zum operativen Ergebnis für das Jahr 2016.\n\nZum Vergleich: Der Operating profit betrug 3,837 €m im Zeitraum 1.1.–31.12.2024 und 3,421 €m im Zeitraum 1.1.–31.12.2023 [1]. Für 2022 sind 2,099 €m [2] angegeben.",
+  "found": false,
+  "citations": [
+   {
+    "marker": 1,
+    "chunk_id": "commerzbank_2024_annual_report:p2:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "bank": "Commerzbank",
+    "year": 2024,
+    "page": 2,
+    "quote": "Income statement 1.1. – 31.12.2024 1.1. – 31.12.2023 Operating profit (€m) 3,837 3,421 Operating profit per share (€) 3.23 2.75",
+    "first_unit": 1,
+    "last_unit": 1
+   },
+   {
+    "marker": 2,
+    "chunk_id": "commerzbank_2023_annual_report:p2:c0",
+    "doc_id": "commerzbank_2023_annual_report",
+    "bank": "Commerzbank",
+    "year": 2023,
+    "page": 2,
+    "quote": "Income statement 1.1.– 31.12.2023 1.1.– 31.12.2022 Operating profit (€m) 3,421 2,099 Operating profit per share (€) 2.75 1.68",
+    "first_unit": 1,
+    "last_unit": 1
+   }
+  ],
+  "hits": [
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p2:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 2,
+    "score": 0.01639344262295082
+   },
+   {
+    "chunk_id": "commerzbank_2023_annual_report:p2:c0",
+    "doc_id": "commerzbank_2023_annual_report",
+    "page": 2,
+    "score": 0.016129032258064516
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p2:t0:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 2,
+    "score": 0.015873015873015872
+   },
+   {
+    "chunk_id": "commerzbank_2023_annual_report:p203:c0",
+    "doc_id": "commerzbank_2023_annual_report",
+    "page": 203,
+    "score": 0.015625
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p321:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 321,
+    "score": 0.015384615384615385
+   },
+   {
+    "chunk_id": "commerzbank_2023_annual_report:p2:t0:c0",
+    "doc_id": "commerzbank_2023_annual_report",
+    "page": 2,
+    "score": 0.015151515151515152
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p6:c1",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 6,
+    "score": 0.014925373134328358
+   },
+   {
+    "chunk_id": "commerzbank_2023_annual_report:p340:c0",
+    "doc_id": "commerzbank_2023_annual_report",
+    "page": 340,
+    "score": 0.014705882352941176
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p511:t0:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 511,
+    "score": 0.014492753623188406
+   },
+   {
+    "chunk_id": "commerzbank_2024_annual_report:p511:c0",
+    "doc_id": "commerzbank_2024_annual_report",
+    "page": 511,
+    "score": 0.014285714285714285
+   }
+  ],
+  "model": "claude-sonnet-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 10829,
+  "output_tokens": 224,
+  "seconds": 1.77,
+  "raw_text": "NOT FOUND: Die Suchergebnisse enthalten nur Commerzbank-Berichte für 2023 und 2024 (mit Vergleichszahlen für 2022), aber keine Angaben zum operativen Ergebnis für das Jahr 2016.\n\nZum Vergleich: Der Operating profit betrug 3,837 €m im Zeitraum 1.1.–31.12.2024 und 3,421 €m im Zeitraum 1.1.–31.12.2023. Für 2022 sind 2,099 €m angegeben.",
+  "notes": []
+ }
+]

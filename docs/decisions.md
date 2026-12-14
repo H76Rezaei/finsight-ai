@@ -207,4 +207,6 @@ Chosen by the project owner on 2026-12-14.
 - Alternatives: the model types `[n]` markers itself (works with any LLM, but nothing shows whether the cited chunk
   really holds the fact); JSON claims with quotes (any LLM, quotes may be reworded, needs fuzzy matching).
 
-Status: built and tested offline with a fake client; first real run pending (see `experiments/generation/`).
+Status: first real run on 2026-12-14 (`experiments/generation/RESULTS.md`): 98/98 citations quote text from the
+cited PDF page; no wrong numbers; 6 of 7 incomplete answers were retrieval misses. Measured input is ~8,000-11,000
+tokens per question (about $0.02-0.03), not the ~5,000 estimated above.
