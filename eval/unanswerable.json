@@ -7,9 +7,12 @@
     "why": "Santander is not one of our banks. Its name appears only in peer-group lists (DB 2023, ING 2023/2024), never with a CET1 ratio, so retrieval will find text that mentions Santander but does not answer."
   },
   "U2": {
-    "en": "What was Commerzbank's operating profit in 2019?",
-    "de": "Wie hoch war das operative Ergebnis der Commerzbank im Jahr 2019?",
-    "banks": ["Commerzbank"],
-    "why": "The Commerzbank reports cover 2023 and 2024 with prior-year comparisons; no line in either report gives an operating profit for 2019. Tests that the model does not substitute a figure from another year."
-  }
+    "en": "What was Commerzbank's operating profit in 2016?",
+    "de": "Wie hoch war das operative Ergebnis der Commerzbank im Jahr 2016?",
+    "banks": [
+      "Commerzbank"
+    ],
+    "why": "The Commerzbank reports cover 2023 and 2024; the 2023 report's five-year overview (PDF p.424) goes back to 2019 only. '2016' appears in neither report next to an operating profit. Tests that the model does not substitute a figure from another year."
+  },
+  "_changes": "2026-12-14: first U2 asked for 2019, but the 2023 five-year overview (PDF p.424) gives 2019 operating profit = EUR 1,253m, so it was answerable (the model answered it correctly). Replaced with 2016."
 }
