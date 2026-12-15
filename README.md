@@ -122,6 +122,10 @@ The code reads `FINSIGHT_ANTHROPIC_API_KEY` first and falls back to `ANTHROPIC_A
 name because hosted Claude Code sessions reserve the `ANTHROPIC_*` names. Requests go to `https://api.anthropic.com`
 (override with `FINSIGHT_ANTHROPIC_BASE_URL`). First run results: `experiments/generation/RESULTS.md`.
 
+Before the answer step, a reranker (`BAAI/bge-reranker-v2-m3`, decision D13) re-sorts the top 50 search results
+and keeps the best 10. It adds about 7.5 s per question on CPU; `--no-rerank` skips it. Measurements:
+`experiments/rerank/RESULTS.md`.
+
 ## Evaluation results
 
 Not available yet. This section will hold the metrics table (faithfulness, answer relevancy, context precision and recall) and the configuration comparisons.

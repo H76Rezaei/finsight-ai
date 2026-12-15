@@ -210,3 +210,22 @@ Chosen by the project owner on 2026-12-14.
 Status: first real run on 2026-12-14 (`experiments/generation/RESULTS.md`): 98/98 citations quote text from the
 cited PDF page; no wrong numbers; 6 of 7 incomplete answers were retrieval misses. Measured input is ~8,000-11,000
 tokens per question (about $0.02-0.03), not the ~5,000 estimated above.
+
+## D13. Reranker: bge-reranker-v2-m3 on the hybrid top 50, with a report label line (task 10)
+
+Chosen by the project owner on 2026-12-15.
+
+- **Pipeline:** hybrid search (D11) returns 50 candidates; `BAAI/bge-reranker-v2-m3` (cross-encoder, Apache-2.0,
+  multilingual) scores each (question, chunk) pair; the best `k` (default 10) go to the answer step
+  (`finsight.rerank`, `RagPipeline.retrieve`). `scripts/ask.py --no-rerank` keeps the old hybrid order.
+- **Label line:** the reranker reads `"<Bank> annual report <year>, PDF page <n>, section: <section>"` above each
+  chunk. Chunk texts don't name their bank (D10), so without it the reranker can't tell banks apart when all reports
+  are searched. Stored chunks, indexes and citations are unchanged.
+- **Measured** (`experiments/rerank/RESULTS.md`, 10 EN + 10 DE questions): right page in top 5, report scope, EN
+  7/10 -> 10/10, DE 9/10 -> 10/10; Q7/Q8 rank 6/7 -> 1/2; DE Q3 rank 25 -> 3. ~7.5 s per question on the sandbox
+  CPU (0.15 s per pair, bfloat16).
+- **Alternatives:** Qwen3-Reranker-0.6B (same quality within one question, ~5x slower, DE Q3 rank 7); depth 30
+  (~3 s faster, misses DE Q3 in the top 5 when all reports are searched); jina-reranker-v2 (non-commercial
+  license); Claude as reranker (cost per question above the answer itself); English-only cross-encoders (no German).
+- **Caveat:** chosen on the same 10 questions it was measured on; re-check on the golden set (task 11/13). Answer
+  quality after reranking not yet measured.
