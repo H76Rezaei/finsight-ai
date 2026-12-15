@@ -22,3 +22,8 @@ What the checks found (2026-12-15):
 
 `key_facts` (used for automatic answer scoring) and the extra evidence pages were added by Claude.
 A script confirmed that every evidence page contains at least one key fact of its question.
+
+German versions (`question_de`): 14 questions, chosen at random by Claude at the owner's request
+(`random.Random(11)`, stratified by type: 3 table facts, 2 comparisons, 2 text, 2 two-place, 1 definition,
+2 cross-bank, 2 unanswerable). Translations by Claude. Evaluation items: 96 English + 14 German = 110.
+For text key facts of these questions, German alternatives were added (e.g. "Schweizer Franken").

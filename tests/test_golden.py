@@ -73,3 +73,8 @@ def test_duplicate_ids_rejected(tmp_path):
 
 def test_golden_path_is_in_eval():
     assert GOLDEN.parent.name == "eval"
+
+
+def test_fourteen_german_versions():
+    items = load_golden()
+    assert sum(1 for i in items if i.question_de) == 14
