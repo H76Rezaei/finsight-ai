@@ -31,15 +31,24 @@ class Reranker(Protocol):
     def scores(self, question: str, texts: list[str]) -> list[float]: ...
 
 
-def rerank(reranker: Reranker, question: str, hits: list[Hit], top: int = 10) -> list[Hit]:
-    """Score every (question, hit.text) pair and return the best ``top`` hits, best first.
+def with_header(hit: Hit) -> str:
+    """Chunk text with a first line naming its report, page and section, e.g.
+    "Commerzbank annual report 2024, PDF page 47, section: ...". Chunk texts don't name their bank (D10), so
+    without it the reranker can't tell a Commerzbank chunk from a Deutsche Bank one (experiments/rerank)."""
+    from finsight.generate import source_title
+    return f"{source_title(hit)}\n{hit.text}"
 
+
+def rerank(reranker: Reranker, question: str, hits: list[Hit], top: int = 10, header: bool = True) -> list[Hit]:
+    """Score every (question, chunk) pair and return the best ``top`` hits, best first.
+
+    ``header`` puts the report/page/section line in front of each chunk text (see ``with_header``).
     Returned hits keep their chunk fields; ``score`` becomes the reranker score and ``method`` "rerank".
     Ties keep the input (hybrid) order, so the result is stable.
     """
     if not hits:
         return []
-    s = reranker.scores(question, [h.text for h in hits])
+    s = reranker.scores(question, [with_header(h) if header else h.text for h in hits])
     order = sorted(range(len(hits)), key=lambda i: -s[i])  # sorted() is stable: ties keep hybrid order
     return [replace(hits[i], score=float(s[i]), method="rerank") for i in order[:top]]
 
