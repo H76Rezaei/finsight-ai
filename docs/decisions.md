@@ -229,3 +229,32 @@ Chosen by the project owner on 2026-12-15.
   license); Claude as reranker (cost per question above the answer itself); English-only cross-encoders (no German).
 - **Caveat:** chosen on the same 10 questions it was measured on; re-check on the golden set (task 11/13). Answer
   quality after reranking not yet measured.
+
+## D14. Evaluation: DeepEval with an outside judge (Gemini) and five scores (task 12)
+
+Chosen by the project owner on 2026-12-16.
+
+- **Framework:** DeepEval (`finsight.judge`, `scripts/evaluate.py`). Alternative: RAGAS (similar metrics; DeepEval
+  chosen by the owner).
+- **Judge = Gemini**, not Claude: the answers come from Claude Sonnet 5.5 (D12), and a model tends to grade its own
+  answers kindly (self-preference). GPT was the other outside option (needs api.openai.com allowed); Gemini's host
+  was already allowed. The judge is a one-line spec (`--judge gemini:<model>`), so a second judge can re-score the
+  same saved answers later. Key: env var `FINSIGHT_GEMINI_API_KEY`.
+- **Scores (0-1 each), per question and language:** faithfulness (answer claims backed by the 10 chunks), answer
+  relevancy (answer statements on-topic), contextual precision (useful chunks ranked first), contextual recall
+  (reference-answer facts present in the chunks), and **answer correctness** (custom GEval with fixed steps: same
+  facts as the reference answer, rounding and German number formats accepted, wrong year/bank = wrong; for
+  unanswerable questions "not in the reports" + closest info is correct). The first four never compare the answer
+  with the reference, so correctness was added at the owner's request. The task-11 rule scores (key_fact_score,
+  evidence_hit) are saved next to them.
+- **Per run:** `eval/runs/<run>/` holds answers.jsonl (answer, citations, chunks), scores.jsonl (scores + the judge's
+  reasons), settings.json and summary.json (means overall / per type / per language). Answering and judging are
+  separate, resumable stages.
+- **Judge model = Gemini 3.8 Flash on paid billing** (owner, 2026-12-16). Gemini 3.1 Pro was the first choice, but the free
+  tier allows no Pro calls and the free Flash tier was overloaded. **Cost cap $15** per run folder, enforced in code
+  (`--budget`, ledger in `judge_cost.json`). First run cost $7.50 including the noise re-runs.
+- **Measured in the first run** (`experiments/evaluation/RESULTS.md`): judge noise is zero for correctness, faithfulness
+  and recall on 20 items x 3 runs; a hand check against the PDFs agreed with 15 of 15 correctness scores. key_fact_score misses rounded
+  answers, so answer_correctness is the main correctness number.
+- **Priority (owner):** the app serves one company's employees asking about their own reports, so single-company
+  questions are the headline; cross-bank questions are low priority.

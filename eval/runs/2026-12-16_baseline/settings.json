@@ -1,0 +1,11 @@
+{
+ "created": "2026-12-16T15:23:05",
+ "git_commit": "0c71c45",
+ "pipeline": "hybrid BM25+bge-m3 RRF (D11) -> bge-reranker-v2-m3 (D13) -> Claude citations answerer (D12)",
+ "chunks": "s400_o0_tables_nolabel",
+ "note": "",
+ "answer_model": "claude-sonnet-5-5",
+ "k": 10,
+ "rerank_depth": 50,
+ "reranker": "BgeReranker"
+}
