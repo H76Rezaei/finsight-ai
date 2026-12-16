@@ -250,5 +250,11 @@ Chosen by the project owner on 2026-12-16.
 - **Per run:** `eval/runs/<run>/` holds answers.jsonl (answer, citations, chunks), scores.jsonl (scores + the judge's
   reasons), settings.json and summary.json (means overall / per type / per language). Answering and judging are
   separate, resumable stages.
-- **Not yet measured:** judge noise (same answers judged twice) and how often the judge agrees with a hand check;
-  both are part of the first Gemini run.
+- **Judge model = Gemini 3.8 Flash on paid billing** (owner, 2026-12-16). Gemini 3.1 Pro was the first choice, but the free
+  tier allows no Pro calls and the free Flash tier was overloaded. **Cost cap $15** per run folder, enforced in code
+  (`--budget`, ledger in `judge_cost.json`). First run cost $7.50 including the noise re-runs.
+- **Measured in the first run** (`experiments/evaluation/RESULTS.md`): judge noise is zero for correctness, faithfulness
+  and recall on 20 items x 3 runs; a hand check against the PDFs agreed with 15 of 15 correctness scores. key_fact_score misses rounded
+  answers, so answer_correctness is the main correctness number.
+- **Priority (owner):** the app serves one company's employees asking about their own reports, so single-company
+  questions are the headline; cross-bank questions are low priority.
