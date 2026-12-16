@@ -200,5 +200,7 @@ def judge_case(case: Any, metrics: dict[str, Any]) -> dict[str, MetricResult]:
         except BudgetExceeded:
             raise  # stop the whole run, don't record it as a metric error
         except Exception as e:  # noqa: BLE001 - record and continue
+            if "402" in str(e) and "credits are depleted" in str(e):  # Gemini prepaid balance used up: stop
+                raise BudgetExceeded(f"Gemini account out of prepaid credit: {e}"[:300]) from e
             out[name] = MetricResult(None, None, f"{type(e).__name__}: {e}"[:500])
     return out

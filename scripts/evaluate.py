@@ -24,7 +24,9 @@ import argparse
 import json
 import subprocess
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
@@ -104,29 +106,48 @@ def answer_stage(todo, path: Path, settings: dict) -> None:
         print(f"answer {n}/{len(todo)} {it.id} {lang}: found={ans.found} {ans.seconds:.1f}s", flush=True)
 
 
-def judge_stage(todo, answers: dict, path: Path, judge_spec: str, budget: float | None = None) -> None:
+def has_error(row: dict) -> bool:
+    return any(isinstance(row.get(m), dict) and row[m].get("error") for m in METRICS)
+
+
+def judge_stage(todo, answers: dict, path: Path, judge_spec: str, budget: float | None = None,
+                workers: int = 1) -> None:
+    """Judge every answered item once. Items whose saved row has a failed metric (e.g. Gemini 503 "high demand")
+    are judged again; the newer row replaces the older one when the file is read. ``workers`` items are judged at
+    the same time (each worker has its own metric objects; the judge model and cost ledger are shared)."""
     done = read_jsonl(path)
-    todo = [j for j in todo if (j[0].id, j[1]) not in done and (j[0].id, j[1]) in answers]
+    todo = [j for j in todo if (j[0].id, j[1]) in answers
+            and ((j[0].id, j[1]) not in done or has_error(done[(j[0].id, j[1])]))]
     if not todo:
         return
     judge = make_judge(judge_spec, ledger_path=path.parent / "judge_cost.json", cap_usd=budget)
-    metrics = make_metrics(judge)
-    for n, (it, lang, q) in enumerate(todo, 1):
+    local, write_lock, counter = threading.local(), threading.Lock(), iter(range(1, len(todo) + 1))
+
+    def one(job) -> None:
+        it, lang, q = job
+        if not hasattr(local, "metrics"):
+            local.metrics = make_metrics(judge)
         a = answers[(it.id, lang)]
         contexts = [context_text(c["doc_id"], c["page"], c["text"]) for c in a["contexts"]]
         t0 = time.time()
-        res = judge_case(make_case(q, a["answer"], it.answer, contexts), metrics)
+        res = judge_case(make_case(q, a["answer"], it.answer, contexts), local.metrics)
         retrieved = {(c["doc_id"], c["page"]) for c in a["contexts"]}
-        append(path, {
+        row = {
             "id": it.id, "lang": lang, "type": it.type, "judge": judge_spec,
             **{m: r.to_dict() for m, r in res.items()},
             "key_fact_score": key_fact_score(it, a["answer"]),
             "evidence_hit": evidence_hit(it, retrieved),
             "seconds": round(time.time() - t0, 1),
-        })
+        }
         line = " ".join(f"{SHORT[m]}={r.score:.2f}" if r.score is not None else f"{SHORT[m]}=ERR" for m, r in res.items())
-        spent = f" (spent ${judge.ledger.data['usd']:.2f})" if hasattr(judge, "ledger") else ""
-        print(f"judge {n}/{len(todo)} {it.id} {lang}: {line}{spent}", flush=True)
+        with write_lock:
+            append(path, row)
+            spent = f" (spent ${judge.ledger.data['usd']:.2f})" if hasattr(judge, "ledger") else ""
+            print(f"judge {next(counter)}/{len(todo)} {it.id} {lang}: {line}{spent}", flush=True)
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for f in [pool.submit(one, j) for j in todo]:
+            f.result()  # re-raises BudgetExceeded (other workers stop at their next call)
 
 
 def summarize(rows: list[dict]) -> dict:
@@ -160,6 +181,7 @@ def main() -> None:
     ap.add_argument("--lang", nargs="+", default=["en", "de"])
     ap.add_argument("--budget", type=float, help="USD cap for judge spend in this run folder (all judge tags "
                     "together); kept in judge_cost.json, the run stops before crossing it")
+    ap.add_argument("--workers", type=int, default=1, help="items judged in parallel")
     ap.add_argument("--note", default="", help="free text saved in summary.json, e.g. what changed in this run")
     args = ap.parse_args()
 
@@ -177,7 +199,7 @@ def main() -> None:
     answer_stage(todo, run / "answers.jsonl", settings)
     settings_path.write_text(json.dumps(settings, indent=1))
     answers = read_jsonl(run / "answers.jsonl")
-    judge_stage(todo, answers, run / f"scores{tag}.jsonl", args.judge, args.budget)
+    judge_stage(todo, answers, run / f"scores{tag}.jsonl", args.judge, args.budget, args.workers)
 
     rows = list(read_jsonl(run / f"scores{tag}.jsonl").values())
     summary = {"run": run.name, "judge": args.judge, "settings": settings, **summarize(rows)}
