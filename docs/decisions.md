@@ -250,7 +250,5 @@ Chosen by the project owner on 2026-12-16.
 - **Per run:** `eval/runs/<run>/` holds answers.jsonl (answer, citations, chunks), scores.jsonl (scores + the judge's
   reasons), settings.json and summary.json (means overall / per type / per language). Answering and judging are
   separate, resumable stages.
-- **Known weaknesses (smoke test, 2 questions, Claude Haiku as a stand-in judge):** answer relevancy marks supporting
-  detail (prior-year figures) as irrelevant, so it penalises our cited, detailed answers; the same answers judged
-  twice gave different scores (e.g. faithfulness 0.75 vs 1.00), so small differences between runs are noise until
-  judge variance is measured.
+- **Not yet measured:** judge noise (same answers judged twice) and how often the judge agrees with a hand check;
+  both are part of the first Gemini run.

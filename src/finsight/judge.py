@@ -19,7 +19,6 @@ kindly. ``make_judge`` takes a spec "provider:model" so the judge can be swapped
 
     judge = make_judge("gemini:gemini-3.5-flash")      # key in FINSIGHT_GEMINI_API_KEY
     judge = make_judge("openai:gpt-6-luna")            # key in FINSIGHT_OPENAI_API_KEY
-    judge = make_judge("claude:claude-haiku-5-5")      # only for smoke tests (same family as the answerer)
 
     case = make_case(question, answer_text, reference, contexts)
     scores = judge_case(case, make_metrics(judge))     # {"faithfulness": {"score": 1.0, "reason": "..."}, ...}
@@ -52,7 +51,6 @@ CORRECTNESS_STEPS = [
 KEY_ENV = {
     "gemini": ("FINSIGHT_GEMINI_API_KEY", "GEMINI_API_KEY", "GOOGLE_API_KEY"),
     "openai": ("FINSIGHT_OPENAI_API_KEY", "OPENAI_API_KEY"),
-    "claude": ("FINSIGHT_ANTHROPIC_API_KEY", "ANTHROPIC_API_KEY"),
 }
 
 
@@ -64,20 +62,15 @@ def _key(provider: str) -> str:
 
 
 def make_judge(spec: str) -> Any:
-    """A DeepEval model from "provider:model" (provider: gemini, openai or claude)."""
+    """A DeepEval model from "provider:model" (provider: gemini or openai). Claude is not offered as a judge (D14)."""
     provider, _, model = spec.partition(":")
     if provider not in KEY_ENV or not model:
-        raise ValueError(f"judge spec must be 'gemini:<model>', 'openai:<model>' or 'claude:<model>', got {spec!r}")
+        raise ValueError(f"judge spec must be 'gemini:<model>' or 'openai:<model>', got {spec!r}")
     if provider == "gemini":
         from deepeval.models import GeminiModel
         return GeminiModel(model=model, api_key=_key(provider))
-    if provider == "openai":
-        from deepeval.models import OpenAIModel
-        return OpenAIModel(model=model, api_key=_key(provider))
-    from deepeval.models import AnthropicModel
-    # ANTHROPIC_BASE_URL in hosted sessions points at the session proxy, so the public API is set explicitly.
-    return AnthropicModel(model=model, api_key=_key(provider),
-                          base_url=os.environ.get("FINSIGHT_ANTHROPIC_BASE_URL", "https://api.anthropic.com"))
+    from deepeval.models import OpenAIModel
+    return OpenAIModel(model=model, api_key=_key(provider))
 
 
 def make_metrics(judge: Any, names: tuple[str, ...] = METRICS) -> dict[str, Any]:
