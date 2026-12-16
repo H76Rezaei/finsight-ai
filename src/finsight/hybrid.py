@@ -120,15 +120,15 @@ class HybridSearcher:
         return rrf_fuse(lists, k=self.k, top=k)
 
 
-def open_default(variant: str = "s400_o0_tables_nolabel") -> HybridSearcher:
-    """Load the BM25 index, the Qdrant collection and bge-m3 as built by scripts/build_bm25.py and
-    scripts/build_index.py bge-m3."""
+def open_default(variant: str = "s400_o0_tables_nolabel", embed: str = "bge-m3") -> HybridSearcher:
+    """Load the BM25 index, the Qdrant collection and the embedding model (default bge-m3, D8) as built by
+    scripts/build_bm25.py and scripts/build_index.py <embed>."""
     from finsight.config import PROCESSED_DIR
     from finsight.embed import MODELS, encode_queries, load_model
     from finsight.vector_store import collection_name, open_client, search_hits
 
-    spec = MODELS["bge-m3"]
-    model, client, name = load_model(spec), open_client(), collection_name(variant, "bge-m3")
+    spec = MODELS[embed]
+    model, client, name = load_model(spec), open_client(), collection_name(variant, embed)
 
     def dense(question: str, depth: int, doc_ids: list[str] | None) -> list[Hit]:
         return search_hits(client, name, encode_queries(model, spec, [question])[0], depth, doc_ids)

@@ -30,10 +30,10 @@ class RagPipeline:
 
     @classmethod
     def open_default(cls, variant: str = "s400_o0_tables_nolabel", reranker: str | None = "bge",
-                     **kw) -> "RagPipeline":
+                     embed: str = "bge-m3", **kw) -> "RagPipeline":
         from finsight.hybrid import open_default
         from finsight.rerank import load_reranker
-        return cls(open_default(variant), reranker=load_reranker(reranker) if reranker else None, **kw)
+        return cls(open_default(variant, embed), reranker=load_reranker(reranker) if reranker else None, **kw)
 
     def retrieve(self, question: str, doc_ids: list[str] | None = None, use_bm25: bool = True):
         if self.reranker is None:
