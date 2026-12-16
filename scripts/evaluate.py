@@ -104,12 +104,13 @@ def answer_stage(todo, path: Path, settings: dict) -> None:
         print(f"answer {n}/{len(todo)} {it.id} {lang}: found={ans.found} {ans.seconds:.1f}s", flush=True)
 
 
-def judge_stage(todo, answers: dict, path: Path, judge_spec: str) -> None:
+def judge_stage(todo, answers: dict, path: Path, judge_spec: str, budget: float | None = None) -> None:
     done = read_jsonl(path)
     todo = [j for j in todo if (j[0].id, j[1]) not in done and (j[0].id, j[1]) in answers]
     if not todo:
         return
-    metrics = make_metrics(make_judge(judge_spec))
+    judge = make_judge(judge_spec, ledger_path=path.parent / "judge_cost.json", cap_usd=budget)
+    metrics = make_metrics(judge)
     for n, (it, lang, q) in enumerate(todo, 1):
         a = answers[(it.id, lang)]
         contexts = [context_text(c["doc_id"], c["page"], c["text"]) for c in a["contexts"]]
@@ -124,7 +125,8 @@ def judge_stage(todo, answers: dict, path: Path, judge_spec: str) -> None:
             "seconds": round(time.time() - t0, 1),
         })
         line = " ".join(f"{SHORT[m]}={r.score:.2f}" if r.score is not None else f"{SHORT[m]}=ERR" for m, r in res.items())
-        print(f"judge {n}/{len(todo)} {it.id} {lang}: {line}", flush=True)
+        spent = f" (spent ${judge.ledger.data['usd']:.2f})" if hasattr(judge, "ledger") else ""
+        print(f"judge {n}/{len(todo)} {it.id} {lang}: {line}{spent}", flush=True)
 
 
 def summarize(rows: list[dict]) -> dict:
@@ -156,6 +158,8 @@ def main() -> None:
     ap.add_argument("--judge-tag", help="suffix for scores/summary files when judging a run again with another judge")
     ap.add_argument("--ids", nargs="+", help="golden ids (default: all)")
     ap.add_argument("--lang", nargs="+", default=["en", "de"])
+    ap.add_argument("--budget", type=float, help="USD cap for judge spend in this run folder (all judge tags "
+                    "together); kept in judge_cost.json, the run stops before crossing it")
     ap.add_argument("--note", default="", help="free text saved in summary.json, e.g. what changed in this run")
     args = ap.parse_args()
 
@@ -173,7 +177,7 @@ def main() -> None:
     answer_stage(todo, run / "answers.jsonl", settings)
     settings_path.write_text(json.dumps(settings, indent=1))
     answers = read_jsonl(run / "answers.jsonl")
-    judge_stage(todo, answers, run / f"scores{tag}.jsonl", args.judge)
+    judge_stage(todo, answers, run / f"scores{tag}.jsonl", args.judge, args.budget)
 
     rows = list(read_jsonl(run / f"scores{tag}.jsonl").values())
     summary = {"run": run.name, "judge": args.judge, "settings": settings, **summarize(rows)}

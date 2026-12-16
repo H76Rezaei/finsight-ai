@@ -26,8 +26,11 @@ kindly. ``make_judge`` takes a spec "provider:model" so the judge can be swapped
 
 from __future__ import annotations
 
+import json
 import os
+import threading
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Any
 
 os.environ.setdefault("DEEPEVAL_TELEMETRY_OPT_OUT", "YES")  # DeepEval sends usage telemetry unless opted out
@@ -54,6 +57,48 @@ KEY_ENV = {
 }
 
 
+# USD per 1M tokens (paid tier, standard), thinking tokens billed as output. Source: ai.google.dev/pricing,
+# checked 2026-12-16. Gemini 3.8 Flash doubles to 1.50 / 7.50 from 2027-01-01: update this table then.
+PRICES = {
+    "gemini-3.8-flash": (0.75, 3.75),
+    "gemini-3.1-pro-preview": (2.00, 12.00),
+}
+
+
+class BudgetExceeded(RuntimeError):
+    """Raised before a judge call once the spend recorded in the ledger is too close to the cap."""
+
+
+class CostLedger:
+    """Running spend of the judge, kept in a JSON file so the cap holds across resumed runs.
+
+    Every judge reply adds its token counts (from the provider's usage report, the same numbers billing uses) and
+    their price. Before each call we check ``spent + margin < cap``; the margin covers one more call, so the total
+    stays under the cap. Failed calls (503, timeouts) return no usage and are not billed by Google.
+    """
+
+    def __init__(self, path: Path, cap_usd: float, price_in: float, price_out: float, margin_usd: float = 0.10):
+        self.path, self.cap, self.margin = Path(path), cap_usd, margin_usd
+        self.price_in, self.price_out = price_in / 1e6, price_out / 1e6
+        self.lock = threading.Lock()
+        self.data = json.loads(self.path.read_text()) if self.path.exists() else {
+            "usd": 0.0, "input_tokens": 0, "output_tokens": 0, "calls": 0}
+
+    def check(self) -> None:
+        if self.data["usd"] + self.margin >= self.cap:
+            raise BudgetExceeded(f"judge spend ${self.data['usd']:.2f} is within ${self.margin:.2f} of the "
+                                 f"${self.cap:.2f} cap; stopping")
+
+    def add(self, input_tokens: int, output_tokens: int) -> None:
+        with self.lock:
+            d = self.data
+            d["input_tokens"] += input_tokens
+            d["output_tokens"] += output_tokens
+            d["calls"] += 1
+            d["usd"] = round(d["input_tokens"] * self.price_in + d["output_tokens"] * self.price_out, 4)
+            self.path.write_text(json.dumps(d, indent=1))
+
+
 def _key(provider: str) -> str:
     for name in KEY_ENV[provider]:
         if os.environ.get(name):
@@ -61,14 +106,43 @@ def _key(provider: str) -> str:
     raise RuntimeError(f"No API key for the {provider} judge: set {KEY_ENV[provider][0]}.")
 
 
-def make_judge(spec: str) -> Any:
-    """A DeepEval model from "provider:model" (provider: gemini or openai). Claude is not offered as a judge (D14)."""
+def make_judge(spec: str, ledger_path: Path | None = None, cap_usd: float | None = None) -> Any:
+    """A DeepEval model from "provider:model" (provider: gemini or openai). Claude is not offered as a judge (D14).
+
+    With ``cap_usd`` (Gemini only), every call is counted in a CostLedger at ``ledger_path`` and the judge raises
+    BudgetExceeded before a call that could cross the cap."""
     provider, _, model = spec.partition(":")
     if provider not in KEY_ENV or not model:
         raise ValueError(f"judge spec must be 'gemini:<model>' or 'openai:<model>', got {spec!r}")
     if provider == "gemini":
         from deepeval.models import GeminiModel
-        return GeminiModel(model=model, api_key=_key(provider))
+        if cap_usd is None:
+            return GeminiModel(model=model, api_key=_key(provider))
+        if model not in PRICES:
+            raise ValueError(f"no price for {model} in judge.PRICES; add it before running with a cost cap")
+        ledger = CostLedger(ledger_path, cap_usd, *PRICES[model])
+
+        class CappedGemini(GeminiModel):
+            def generate(self, *a: Any, **kw: Any) -> Any:
+                ledger.check()
+                return super().generate(*a, **kw)
+
+            async def a_generate(self, *a: Any, **kw: Any) -> Any:
+                ledger.check()
+                return await super().a_generate(*a, **kw)
+
+            def _token_cost(self, response: Any) -> Any:
+                u = getattr(response, "usage_metadata", None)
+                ledger.add(getattr(u, "prompt_token_count", None) or 0,
+                           (getattr(u, "candidates_token_count", None) or 0)
+                           + (getattr(u, "thoughts_token_count", None) or 0))
+                return super()._token_cost(response)
+
+        judge = CappedGemini(model=model, api_key=_key(provider))
+        judge.ledger = ledger
+        return judge
+    if cap_usd is not None:
+        raise ValueError("cost cap is only implemented for the Gemini judge")
     from deepeval.models import OpenAIModel
     return OpenAIModel(model=model, api_key=_key(provider))
 
@@ -123,6 +197,8 @@ def judge_case(case: Any, metrics: dict[str, Any]) -> dict[str, MetricResult]:
             metric.measure(case)
             out[name] = MetricResult(float(metric.score), metric.reason, None,
                                      getattr(metric, "evaluation_cost", None))
+        except BudgetExceeded:
+            raise  # stop the whole run, don't record it as a metric error
         except Exception as e:  # noqa: BLE001 - record and continue
             out[name] = MetricResult(None, None, f"{type(e).__name__}: {e}"[:500])
     return out
