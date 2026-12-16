@@ -1,0 +1,18 @@
+{
+ "created": "2026-12-16T21:27:50",
+ "git_commit": "e61059d",
+ "pipeline": "hybrid BM25+bge-m3 RRF (D11) -> bge-reranker-v2-m3 (D13) -> Claude citations answerer (D12)",
+ "chunks": "s800_o0_tables_nolabel",
+ "pipe": {
+  "variant": "s800_o0_tables_nolabel",
+  "embed": "bge-m3",
+  "bm25": true,
+  "rerank": true
+ },
+ "subset": "eval/subset_55.json",
+ "note": "task 13 finalist E: ~800-token chunks, otherwise as A",
+ "answer_model": "claude-sonnet-5-5",
+ "k": 10,
+ "rerank_depth": 50,
+ "reranker": "BgeReranker"
+}
