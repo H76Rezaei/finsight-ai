@@ -38,6 +38,8 @@ from finsight.judge import METRICS, context_text, judge_case, make_case, make_ju
 from finsight.retrieval import doc_ids_for, load_reports  # noqa: E402
 
 RUNS = ROOT / "eval" / "runs"
+SHORT = {"faithfulness": "faith", "answer_relevancy": "relev", "contextual_precision": "c_prec",
+         "contextual_recall": "c_rec", "answer_correctness": "correct"}
 
 
 def scope(item: GoldenItem) -> list[str] | None:
@@ -121,7 +123,7 @@ def judge_stage(todo, answers: dict, path: Path, judge_spec: str) -> None:
             "evidence_hit": evidence_hit(it, retrieved),
             "seconds": round(time.time() - t0, 1),
         })
-        line = " ".join(f"{m[:4]}={r.score:.2f}" if r.score is not None else f"{m[:4]}=ERR" for m, r in res.items())
+        line = " ".join(f"{SHORT[m]}={r.score:.2f}" if r.score is not None else f"{SHORT[m]}=ERR" for m, r in res.items())
         print(f"judge {n}/{len(todo)} {it.id} {lang}: {line}", flush=True)
 
 

@@ -7,6 +7,12 @@ verdicts and counts them, so each score is a number in [0, 1] with a written rea
   answer_relevancy      statements in the answer that address the question / all statements      (answer vs question)
   contextual_precision  are the chunks that are useful for the reference answer ranked first?   (ranking of chunks)
   contextual_recall     statements of the reference answer found in some chunk / all statements (search coverage)
+  answer_correctness    does the answer state the same facts as the reference answer? (GEval, our own steps below)
+
+The first four never compare the answer with the reference answer, so a faithful answer built on the wrong chunk can
+still be wrong. answer_correctness closes that gap; it is a custom GEval metric (the judge follows fixed evaluation
+steps and gives a 0-10 score that DeepEval scales to 0-1). It also handles what key_fact_score (task 11) misses:
+rounding ("EUR 7.3 billion" vs "EUR 7,287 million") and German number formats.
 
 The judge is deliberately not the answer model (Claude Sonnet 5.5, D12): a model tends to grade its own answers
 kindly. ``make_judge`` takes a spec "provider:model" so the judge can be swapped and compared:
@@ -27,7 +33,21 @@ from typing import Any
 
 os.environ.setdefault("DEEPEVAL_TELEMETRY_OPT_OUT", "YES")  # DeepEval sends usage telemetry unless opted out
 
-METRICS = ("faithfulness", "answer_relevancy", "contextual_precision", "contextual_recall")
+METRICS = ("faithfulness", "answer_relevancy", "contextual_precision", "contextual_recall", "answer_correctness")
+
+CORRECTNESS_STEPS = [
+    "Compare the facts in 'actual output' with the facts in 'expected output' (the reference answer). The question "
+    "may be in German or English; judge the facts, not the language or wording.",
+    "Numbers count as equal if they agree after unit conversion and normal rounding (EUR 7,287 million = EUR 7.29 "
+    "billion = EUR 7.3 billion) or differ only in number format (7,287.5 = 7.287,5). A different year, bank, "
+    "segment or unit than asked is a wrong fact.",
+    "Heavily penalize any fact that contradicts the reference answer. Penalize missing facts that the reference "
+    "answer needs to answer the question (for comparisons: both values and the direction of change).",
+    "Extra details that are not in the reference answer do not lower the score unless they contradict it.",
+    "If the reference answer says the information is not in the reports, the actual output is correct only if it "
+    "also says so; offering the closest available information, as the reference does, raises the score. Stating a "
+    "made-up value for the missing item is wrong.",
+]
 
 KEY_ENV = {
     "gemini": ("FINSIGHT_GEMINI_API_KEY", "GEMINI_API_KEY", "GOOGLE_API_KEY"),
@@ -63,10 +83,19 @@ def make_judge(spec: str) -> Any:
 def make_metrics(judge: Any, names: tuple[str, ...] = METRICS) -> dict[str, Any]:
     from deepeval.metrics import (AnswerRelevancyMetric, ContextualPrecisionMetric, ContextualRecallMetric,
                                   FaithfulnessMetric)
-    cls = {"faithfulness": FaithfulnessMetric, "answer_relevancy": AnswerRelevancyMetric,
+    from deepeval.metrics import GEval
+    from deepeval.test_case import SingleTurnParams
+
+    def correctness(**kw: Any) -> Any:
+        return GEval(name="answer_correctness", evaluation_steps=CORRECTNESS_STEPS,
+                     evaluation_params=[SingleTurnParams.INPUT, SingleTurnParams.ACTUAL_OUTPUT,
+                                        SingleTurnParams.EXPECTED_OUTPUT], **kw)
+
+    cls = {"answer_correctness": correctness, "faithfulness": FaithfulnessMetric, "answer_relevancy": AnswerRelevancyMetric,
            "contextual_precision": ContextualPrecisionMetric, "contextual_recall": ContextualRecallMetric}
     # async_mode=False: one metric at a time, in order; easier on rate limits and gives readable errors.
-    return {n: cls[n](model=judge, include_reason=True, async_mode=False) for n in names}
+    return {n: cls[n](model=judge, async_mode=False, **({} if n == "answer_correctness" else {"include_reason": True}))
+            for n in names}
 
 
 def context_text(doc_id: str, page: int, text: str) -> str:
