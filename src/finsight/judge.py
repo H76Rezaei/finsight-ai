@@ -70,32 +70,46 @@ class BudgetExceeded(RuntimeError):
 
 
 class CostLedger:
-    """Running spend of the judge, kept in a JSON file so the cap holds across resumed runs.
+    """Running spend, kept in a JSON file so the cap holds across resumed runs.
 
-    Every judge reply adds its token counts (from the provider's usage report, the same numbers billing uses) and
+    Every LLM reply adds its token counts (from the provider's usage report, the same numbers billing uses) and
     their price. Before each call we check ``spent + margin < cap``; the margin covers one more call, so the total
     stays under the cap. Failed calls (503, timeouts) return no usage and are not billed by Google.
+
+    One ledger can count several models (task 13: Claude answers and Gemini judging share one cap): pass ``model``
+    and ``price`` (USD per 1M input / output tokens) to ``add``; without them the ledger's own prices are used.
+    The file keeps totals plus a per-model breakdown.
     """
 
     def __init__(self, path: Path, cap_usd: float, price_in: float, price_out: float, margin_usd: float = 0.10):
         self.path, self.cap, self.margin = Path(path), cap_usd, margin_usd
-        self.price_in, self.price_out = price_in / 1e6, price_out / 1e6
+        self.price_in, self.price_out = price_in, price_out
         self.lock = threading.Lock()
         self.data = json.loads(self.path.read_text()) if self.path.exists() else {
             "usd": 0.0, "input_tokens": 0, "output_tokens": 0, "calls": 0}
 
     def check(self) -> None:
         if self.data["usd"] + self.margin >= self.cap:
-            raise BudgetExceeded(f"judge spend ${self.data['usd']:.2f} is within ${self.margin:.2f} of the "
+            raise BudgetExceeded(f"spend ${self.data['usd']:.2f} is within ${self.margin:.2f} of the "
                                  f"${self.cap:.2f} cap; stopping")
 
-    def add(self, input_tokens: int, output_tokens: int) -> None:
+    def add(self, input_tokens: int, output_tokens: int, model: str | None = None,
+            price: tuple[float, float] | None = None) -> None:
+        p_in, p_out = price or (self.price_in, self.price_out)
+        usd = (input_tokens * p_in + output_tokens * p_out) / 1e6
         with self.lock:
             d = self.data
             d["input_tokens"] += input_tokens
             d["output_tokens"] += output_tokens
             d["calls"] += 1
-            d["usd"] = round(d["input_tokens"] * self.price_in + d["output_tokens"] * self.price_out, 4)
+            d["usd"] = round(d["usd"] + usd, 6)
+            if model:
+                m = d.setdefault("models", {}).setdefault(model, {"usd": 0.0, "input_tokens": 0, "output_tokens": 0,
+                                                                  "calls": 0})
+                m["input_tokens"] += input_tokens
+                m["output_tokens"] += output_tokens
+                m["calls"] += 1
+                m["usd"] = round(m["usd"] + usd, 6)
             self.path.write_text(json.dumps(d, indent=1))
 
 
@@ -135,7 +149,7 @@ def make_judge(spec: str, ledger_path: Path | None = None, cap_usd: float | None
                 u = getattr(response, "usage_metadata", None)
                 ledger.add(getattr(u, "prompt_token_count", None) or 0,
                            (getattr(u, "candidates_token_count", None) or 0)
-                           + (getattr(u, "thoughts_token_count", None) or 0))
+                           + (getattr(u, "thoughts_token_count", None) or 0), model=model)
                 return super()._token_cost(response)
 
         judge = CappedGemini(model=model, api_key=_key(provider))

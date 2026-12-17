@@ -1,0 +1,50 @@
+[
+ {
+  "config": "A",
+  "name": "baseline",
+  "n": 20,
+  "search_s": 0.083,
+  "rerank_s": 10.96,
+  "total_s": 11.04
+ },
+ {
+  "config": "B",
+  "name": "vector_only",
+  "n": 20,
+  "search_s": 0.071,
+  "rerank_s": 9.34,
+  "total_s": 9.42
+ },
+ {
+  "config": "C",
+  "name": "no_rerank",
+  "n": 20,
+  "search_s": 0.18,
+  "rerank_s": 0.0,
+  "total_s": 0.18
+ },
+ {
+  "config": "D",
+  "name": "chunks_200",
+  "n": 20,
+  "search_s": 0.07,
+  "rerank_s": 5.26,
+  "total_s": 5.33
+ },
+ {
+  "config": "E",
+  "name": "chunks_800",
+  "n": 20,
+  "search_s": 0.077,
+  "rerank_s": 22.46,
+  "total_s": 22.53
+ },
+ {
+  "config": "F",
+  "name": "qwen3_embed",
+  "n": 20,
+  "search_s": 0.144,
+  "rerank_s": 10.31,
+  "total_s": 10.44
+ }
+]

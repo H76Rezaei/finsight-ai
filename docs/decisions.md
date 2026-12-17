@@ -258,3 +258,19 @@ Chosen by the project owner on 2026-12-16.
   answers, so answer_correctness is the main correctness number.
 - **Priority (owner):** the app serves one company's employees asking about their own reports, so single-company
   questions are the headline; cross-bank questions are low priority.
+
+## D15. Pipeline configuration after the task-13 comparison: keep ~400-token chunks, reranker, bge-m3, hybrid (task 13)
+
+Chosen by the project owner on 2026-12-17. Measurements: `experiments/configs/RESULTS.md`.
+
+- **Principle (owner):** optimise for answer correctness and evidence quality, not retrieval scores in isolation. A
+  retrieval improvement counts only if it gives better answers or more reliable evidence.
+- **Chunk size stays ~400 tokens.** ~800-token chunks retrieved clearly better (hit@10 0.94 vs 0.86; single-company
+  0.99 vs 0.90; 8 items gained, none lost), but on the 49 judged items answer correctness was the same on every
+  single-company question (0.97 vs 0.96 overall, the difference from 3 cross-bank items), at ~1.6x the Claude cost per
+  answer ($0.038 vs $0.024) and 2x the reranker time on CPU (22.5 s vs 11 s). The 800-token results are kept on record.
+  ~200-token chunks were level with 400 (hit@10 0.85).
+- **Reranker stays** (off: hit@10 0.81, hit@5 0.69 vs 0.86 / 0.77).
+- **bge-m3 stays** (Qwen3-Embedding-0.6B tied it, hit@10 0.87; bge-m3 is cheaper and has sparse vectors).
+- **BM25 stays in the hybrid for now**: dense-only + reranker was within noise of hybrid (hit@10 0.88 vs 0.86, hit@5
+  0.73 vs 0.77).

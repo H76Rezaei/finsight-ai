@@ -35,6 +35,9 @@ from finsight.retrieval import Hit, load_reports
 MODEL = "claude-sonnet-5-5"  # chosen by the project owner on 2026-12-14
 EFFORT = "medium"
 MAX_TOKENS = 4000
+# USD per 1M input / output tokens (Claude API, standard rate; thinking is billed as output). Used for cost caps
+# in evaluation runs (task 13). Checked 2026-12-16.
+PRICES = {"claude-sonnet-5-5": (2.00, 10.00)}
 NOT_FOUND = "NOT FOUND"
 
 SYSTEM_PROMPT = f"""You answer questions about bank annual reports. You are given search results: passages from the \

@@ -3,12 +3,18 @@
   python scripts/evaluate.py --judge gemini:gemini-3.5-flash                    # all 110 items
   python scripts/evaluate.py --judge gemini:gemini-3.5-flash --ids ING23-01 U-01 --lang en
   python scripts/evaluate.py --judge openai:gpt-6-luna --run 2026-12-17_base     # re-judge a run's saved answers
+  python scripts/evaluate.py --judge gemini:gemini-3.8-flash --run t13_E --variant s800_o0_tables_nolabel \
+      --subset eval/subset_55.json --ledger eval/runs/task13_cost.json --budget 15   # task 13: one cap for all runs
 
 One run = one folder eval/runs/<run>/:
   answers.jsonl   one line per item and language: question, answer, citations, the 10 chunks given to the LLM
   scores.jsonl    one line per item and language: the four DeepEval scores with the judge's reasons, plus the two
                   rule-based scores from task 11 (key_fact_score, evidence_hit)
   summary.json    run settings (pipeline, answer model, judge, git commit) and mean scores overall / per type / per language
+
+Pipeline settings (task 13): --variant (chunks), --embed (embedding model), --no-bm25 (dense only), --no-rerank.
+--ledger names a cost file shared by several runs; with it, Claude answers are counted and capped too (not only the
+Gemini judge), so --budget limits the total spend of all runs that use that file.
 
 Both stages skip items already in the files, so a crashed run continues where it stopped, and the answers of one run
 can be judged again by another judge (--judge-tag keeps separate score files).
@@ -37,6 +43,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from finsight.golden import GoldenItem, evidence_hit, key_fact_score, load_golden  # noqa: E402
 from finsight.judge import METRICS, context_text, judge_case, make_case, make_judge, make_metrics  # noqa: E402
+from finsight.judge import CostLedger  # noqa: E402
 from finsight.retrieval import doc_ids_for, load_reports  # noqa: E402
 
 RUNS = ROOT / "eval" / "runs"
@@ -82,18 +89,27 @@ def git_commit() -> str | None:
         return None
 
 
-def answer_stage(todo, path: Path, settings: dict) -> None:
+def answer_stage(todo, path: Path, settings: dict, pipe: dict, ledger: CostLedger | None = None) -> None:
     done = read_jsonl(path)
     todo = [j for j in todo if (j[0].id, j[1]) not in done]
     if not todo:
         return
+    from finsight.generate import PRICES as ANSWER_PRICES
     from finsight.rag import RagPipeline
-    rag = RagPipeline.open_default()
+    rag = RagPipeline.open_default(pipe["variant"], reranker="bge" if pipe["rerank"] else None, embed=pipe["embed"])
     settings.update(answer_model=getattr(rag.answerer, "model", None), k=rag.k, rerank_depth=rag.rerank_depth,
                     reranker=type(rag.reranker).__name__ if rag.reranker else None)
     for n, (it, lang, q) in enumerate(todo, 1):
         docs = scope(it)
-        ans = rag.answer(q, doc_ids=docs, use_bm25=(lang == "en"))
+        if ledger:
+            ledger.check()
+        t0 = time.perf_counter()
+        hits = rag.retrieve(q, doc_ids=docs, use_bm25=pipe["bm25"] and lang == "en")
+        retrieve_s = time.perf_counter() - t0
+        ans = rag.answerer.answer(q, hits)
+        if ledger and ans.input_tokens is not None:
+            ledger.add(ans.input_tokens or 0, ans.output_tokens or 0, model=ans.model,
+                       price=ANSWER_PRICES.get(ans.model, ANSWER_PRICES[rag.answerer.model]))
         append(path, {
             "id": it.id, "lang": lang, "type": it.type, "question": q, "docs": docs,
             "answer": ans.raw_text or ans.text, "answer_marked": ans.text, "found": ans.found,
@@ -101,7 +117,7 @@ def answer_stage(todo, path: Path, settings: dict) -> None:
                           for c in ans.sources()],
             "contexts": [{"chunk_id": h.chunk_id, "doc_id": h.doc_id, "page": h.page, "text": h.text} for h in ans.hits],
             "model": ans.model, "input_tokens": ans.input_tokens, "output_tokens": ans.output_tokens,
-            "seconds": round(ans.seconds, 2),
+            "seconds": round(ans.seconds, 2), "retrieve_seconds": round(retrieve_s, 2),
         })
         print(f"answer {n}/{len(todo)} {it.id} {lang}: found={ans.found} {ans.seconds:.1f}s", flush=True)
 
@@ -111,7 +127,7 @@ def has_error(row: dict) -> bool:
 
 
 def judge_stage(todo, answers: dict, path: Path, judge_spec: str, budget: float | None = None,
-                workers: int = 1) -> None:
+                workers: int = 1, ledger_path: Path | None = None) -> None:
     """Judge every answered item once. Items whose saved row has a failed metric (e.g. Gemini 503 "high demand")
     are judged again; the newer row replaces the older one when the file is read. ``workers`` items are judged at
     the same time (each worker has its own metric objects; the judge model and cost ledger are shared)."""
@@ -120,7 +136,7 @@ def judge_stage(todo, answers: dict, path: Path, judge_spec: str, budget: float 
             and ((j[0].id, j[1]) not in done or has_error(done[(j[0].id, j[1])]))]
     if not todo:
         return
-    judge = make_judge(judge_spec, ledger_path=path.parent / "judge_cost.json", cap_usd=budget)
+    judge = make_judge(judge_spec, ledger_path=ledger_path or path.parent / "judge_cost.json", cap_usd=budget)
     local, write_lock, counter = threading.local(), threading.Lock(), iter(range(1, len(todo) + 1))
 
     def one(job) -> None:
@@ -183,23 +199,46 @@ def main() -> None:
                     "together); kept in judge_cost.json, the run stops before crossing it")
     ap.add_argument("--workers", type=int, default=1, help="items judged in parallel")
     ap.add_argument("--note", default="", help="free text saved in summary.json, e.g. what changed in this run")
+    ap.add_argument("--variant", default="s400_o0_tables_nolabel", help="chunk variant")
+    ap.add_argument("--embed", default="bge-m3", help="embedding model key (finsight.embed.MODELS)")
+    ap.add_argument("--no-bm25", action="store_true", help="dense search only")
+    ap.add_argument("--no-rerank", action="store_true", help="hybrid order only, no reranker")
+    ap.add_argument("--subset", help="JSON file with [id, lang] pairs: only these items")
+    ap.add_argument("--ledger", help="cost file shared across runs; counts Claude answers and Gemini judging "
+                    "against --budget together")
     args = ap.parse_args()
 
     items = [it for it in load_golden() if not args.ids or it.id in args.ids]
     todo = jobs(items, args.lang)
+    if args.subset:
+        keep = {tuple(x) for x in json.loads(Path(args.subset).read_text())}
+        todo = [j for j in todo if (j[0].id, j[1]) in keep]
+    pipe = {"variant": args.variant, "embed": args.embed, "bm25": not args.no_bm25, "rerank": not args.no_rerank}
+    ledger_path = Path(args.ledger) if args.ledger else None
+    ledger = None
+    if ledger_path:
+        if args.budget is None:
+            sys.exit("--ledger needs --budget")
+        from finsight.judge import PRICES as JUDGE_PRICES
+        jmodel = args.judge.partition(":")[2]
+        ledger = CostLedger(ledger_path, args.budget, *JUDGE_PRICES.get(jmodel, (0.0, 0.0)))
     run = RUNS / (args.run or datetime.now().strftime("%Y-%m-%d_%H%M"))
     run.mkdir(parents=True, exist_ok=True)
     tag = f"_{args.judge_tag}" if args.judge_tag else ""
     settings_path = run / "settings.json"
     settings = json.loads(settings_path.read_text()) if settings_path.exists() else {
         "created": datetime.now().isoformat(timespec="seconds"), "git_commit": git_commit(),
-        "pipeline": "hybrid BM25+bge-m3 RRF (D11) -> bge-reranker-v2-m3 (D13) -> Claude citations answerer (D12)",
-        "chunks": "s400_o0_tables_nolabel", "note": args.note}
+        "pipeline": (f"{'hybrid BM25+' if pipe['bm25'] else 'dense '}{pipe['embed']}"
+                     f"{' RRF (D11)' if pipe['bm25'] else ''}"
+                     f"{' -> bge-reranker-v2-m3 (D13)' if pipe['rerank'] else ''} -> Claude citations answerer (D12)"),
+        "chunks": args.variant, "pipe": pipe, "subset": args.subset, "note": args.note}
+    if settings.get("pipe", pipe) != pipe:
+        sys.exit(f"run {run.name} was made with {settings['pipe']}, not {pipe}")
 
-    answer_stage(todo, run / "answers.jsonl", settings)
+    answer_stage(todo, run / "answers.jsonl", settings, pipe, ledger)
     settings_path.write_text(json.dumps(settings, indent=1))
     answers = read_jsonl(run / "answers.jsonl")
-    judge_stage(todo, answers, run / f"scores{tag}.jsonl", args.judge, args.budget, args.workers)
+    judge_stage(todo, answers, run / f"scores{tag}.jsonl", args.judge, args.budget, args.workers, ledger_path)
 
     rows = list(read_jsonl(run / f"scores{tag}.jsonl").values())
     summary = {"run": run.name, "judge": args.judge, "settings": settings, **summarize(rows)}
