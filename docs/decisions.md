@@ -266,8 +266,8 @@ Chosen by the project owner on 2026-12-17. Measurements: `experiments/configs/RE
 - **Principle (owner):** optimise for answer correctness and evidence quality, not retrieval scores in isolation. A
   retrieval improvement counts only if it gives better answers or more reliable evidence.
 - **Chunk size stays ~400 tokens.** ~800-token chunks retrieved clearly better (hit@10 0.94 vs 0.86; single-company
-  0.99 vs 0.90; 8 items gained, none lost), but on the 49 judged items answer correctness was the same on every
-  single-company question (0.97 vs 0.96 overall, the difference from 3 cross-bank items), at ~1.6x the Claude cost per
+  0.99 vs 0.90; 8 items gained, none lost), but on the 55 judged items answer correctness was the same on the 44
+  single-company questions (0.995 both; 0.96 vs 0.95 overall, the difference from cross-bank/unanswerable items), at ~1.6x the Claude cost per
   answer ($0.038 vs $0.024) and 2x the reranker time on CPU (22.5 s vs 11 s). The 800-token results are kept on record.
   ~200-token chunks were level with 400 (hit@10 0.85).
 - **Reranker stays** (off: hit@10 0.81, hit@5 0.69 vs 0.86 / 0.77).

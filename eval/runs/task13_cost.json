@@ -1,8 +1,8 @@
 {
- "usd": 5.172773,
- "input_tokens": 2693214,
- "output_tokens": 495470,
- "calls": 697,
+ "usd": 5.518051,
+ "input_tokens": 2882295,
+ "output_tokens": 549728,
+ "calls": 769,
  "models": {
   "claude-sonnet-5-5": {
    "usd": 2.071758,
@@ -11,10 +11,10 @@
    "calls": 55
   },
   "gemini-3.8-flash": {
-   "usd": 3.10102,
-   "input_tokens": 1759835,
-   "output_tokens": 474970,
-   "calls": 642
+   "usd": 3.446301,
+   "input_tokens": 1948916,
+   "output_tokens": 529228,
+   "calls": 714
   }
  }
 }

@@ -64,23 +64,23 @@ input tokens and reranker time (below).
 Only E was judged: B, D and F were within 1–2 items of A in stage 1, so a judged run was not expected to show a
 difference worth its cost; C is clearly worse. The run is `eval/runs/2026-12-16_t13_E_chunks800/`.
 
-**Status: 49 of 55 items judged.** The Gemini prepaid credit ran out (HTTP 402) at item 50; 5 unanswerable items
-(U-03, U-05 EN/DE, U-06, U-07) and CBK24-02 DE are not judged yet. Numbers below are on the 49 items with all five
-scores, A from the task-12 run on the same items.
+All 55 items judged (the last 6 after the owner topped up the Gemini credit, 2026-12-17). A's scores are from the
+task-12 run on the same items. "single-company" = 44 items without cross-bank and unanswerable questions.
 
-| | A (task 12) | E |
-|---|---|---|
-| answer_correctness | 0.957 | 0.969 |
-| faithfulness | 0.997 | 1.000 |
-| answer_relevancy | 0.899 | 0.890 |
-| contextual_precision | 0.765 | 0.763 |
-| contextual_recall | 0.929 | 0.949 |
+| | A all 55 | E all 55 | A single-company 44 | E single-company 44 |
+|---|---|---|---|---|
+| answer_correctness | 0.953 | 0.960 | 0.995 | 0.995 |
+| faithfulness | 0.991 | 0.988 | 0.997 | 1.000 |
+| answer_relevancy | 0.883 | 0.891 | 0.889 | 0.897 |
+| contextual_precision | 0.759 | 0.746 | 0.808 | 0.789 |
+| contextual_recall | 0.891 | 0.909 | 0.989 | 0.989 |
 
-answer_correctness changed on 3 items, all cross-bank: X-04 0.0 → 1.0 (A gave a false "not found"), X-10 0.1 → 0.3,
-X-06 DE 1.0 → 0.4. **On every single-company item judged so far, A and E both score 1.0 on correctness.** So E's
-better retrieval does not show up as better answers on this golden set: A already answered these correctly, often
-from a neighbouring chunk or the 10 chunks together. Relevancy and precision differences are within judge noise
-(task 12: ±0.02 on relevancy).
+answer_correctness changed on 7 items, none of them single-company: cross-bank X-04 0.0 → 1.0 (A gave a false
+"not found"), X-10 0.1 → 0.3, X-06 DE 1.0 → 0.4; unanswerable U-03 1.0 → 0.7, U-05 EN 1.0 → 0.8, U-05 DE 0.8 → 1.0,
+U-06 0.9 → 1.0. **On all 44 single-company items A and E score the same correctness (0.995).** So E's better retrieval
+does not show up as better answers on this golden set: A already answered these correctly, often from a neighbouring
+chunk or the 10 chunks together. Relevancy and precision differences are within judge noise (task 12: ±0.02 on
+relevancy).
 
 ## Cost (measured)
 
@@ -91,15 +91,15 @@ from a neighbouring chunk or the 10 chunks together. Relevancy and precision dif
 
 Claude Sonnet 5.5 at $2 / $10 per 1M input / output tokens; output ~350–370 tokens per answer for both.
 
-Task-13 spend so far: **$5.17** of the $14.50 cap (`eval/runs/task13_cost.json`: Claude $2.07 for 55 answers,
-Gemini $3.10 for 642 judge calls). Stage 1 cost nothing but CPU time: about 3 h to embed D+E with bge-m3 and 4 h
+Task-13 spend in total: **$5.52** of the $14.50 cap (`eval/runs/task13_cost.json`: Claude $2.07 for 55 answers,
+Gemini $3.45 for the judge calls). Stage 1 cost nothing but CPU time: about 3 h to embed D+E with bge-m3 and 4 h
 for F with Qwen3 on 4 CPU cores.
 
 ## Decision (D15, project owner, 2026-12-17)
 
 **Keep today's pipeline A (~400-token chunks).** The owner optimises for answer correctness and evidence quality, not
 retrieval scores alone: ~800-token chunks found more evidence pages but gave the same answer correctness on the
-judged single-company items, at higher cost and latency. The 800-token results stay on record here.
+judged single-company items (0.995 both), at higher cost and latency. The 800-token results stay on record here.
 
 ## What this means
 
@@ -115,7 +115,7 @@ judged single-company items, at higher cost and latency. The 800-token results s
 
 - Stage 1 is page-level: a chunk from the right page counts even if the fact sits elsewhere on the page. Bigger
   chunks benefit from this more.
-- One judged finalist, 49 of 55 items, one judge run; the golden set is easy for A on single-company questions
+- One judged finalist, 55 items, one judge run; the golden set is easy for A on single-company questions
   (correctness ~0.98), which leaves little room to show an answer-level gain.
 - Latency is CPU-only; the reranker dominates and would shrink on a GPU, which could change the cost side of E.
 - Not tested: a generic JSON-quote answerer for other LLMs (D12; needs another LLM chosen by the owner), bge-m3
