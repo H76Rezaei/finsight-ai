@@ -95,6 +95,12 @@ Task-13 spend so far: **$5.17** of the $14.50 cap (`eval/runs/task13_cost.json`:
 Gemini $3.10 for 642 judge calls). Stage 1 cost nothing but CPU time: about 3 h to embed D+E with bge-m3 and 4 h
 for F with Qwen3 on 4 CPU cores.
 
+## Decision (D15, project owner, 2026-12-17)
+
+**Keep today's pipeline A (~400-token chunks).** The owner optimises for answer correctness and evidence quality, not
+retrieval scores alone: ~800-token chunks found more evidence pages but gave the same answer correctness on the
+judged single-company items, at higher cost and latency. The 800-token results stay on record here.
+
 ## What this means
 
 - **Reranker: keep** (C is clearly worse at hit@5 and hit@10).
