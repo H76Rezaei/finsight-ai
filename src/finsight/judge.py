@@ -5,6 +5,9 @@ verdicts and counts them, so each score is a number in [0, 1] with a written rea
 
   faithfulness          claims in the answer that the retrieved chunks support / all claims      (answer vs chunks)
   answer_relevancy      statements in the answer that address the question / all statements      (answer vs question)
+                        - DROPPED from the default set on 2026-12-21 (owner, D14): it overlaps with correctness,
+                          was the noisiest score and penalised prior-year info the owner wants. Still available
+                          by name (ALL_METRICS) to re-score old runs.
   contextual_precision  are the chunks that are useful for the reference answer ranked first?   (ranking of chunks)
   contextual_recall     statements of the reference answer found in some chunk / all statements (search coverage)
   answer_correctness    does the answer state the same facts as the reference answer? (GEval, our own steps below)
@@ -35,7 +38,9 @@ from typing import Any
 
 os.environ.setdefault("DEEPEVAL_TELEMETRY_OPT_OUT", "YES")  # DeepEval sends usage telemetry unless opted out
 
-METRICS = ("faithfulness", "answer_relevancy", "contextual_precision", "contextual_recall", "answer_correctness")
+# Scores every run computes. answer_relevancy was dropped on 2026-12-21 (owner decision, D14).
+METRICS = ("faithfulness", "contextual_precision", "contextual_recall", "answer_correctness")
+ALL_METRICS = ("faithfulness", "answer_relevancy", "contextual_precision", "contextual_recall", "answer_correctness")
 
 CORRECTNESS_STEPS = [
     "Compare the facts in 'actual output' with the facts in 'expected output' (the reference answer). The question "

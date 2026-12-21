@@ -258,6 +258,11 @@ Chosen by the project owner on 2026-12-16.
   answers, so answer_correctness is the main correctness number.
 - **Priority (owner):** the app serves one company's employees asking about their own reports, so single-company
   questions are the headline; cross-bank questions are low priority.
+- **Answer relevancy dropped (owner, 2026-12-21):** it largely repeats answer correctness (an off-topic answer is an
+  incorrect one), was the noisiest score (±0.02 between identical runs), and lowered the score of answers that added
+  prior-year or closest-available figures the owner wants. From task 15 on, runs compute four scores (faithfulness,
+  contextual precision, contextual recall, answer correctness), which also saves judge cost. Relevancy numbers in
+  earlier RESULTS files stay as historical records.
 
 ## D15. Pipeline configuration after the task-13 comparison: keep ~400-token chunks, reranker, bge-m3, hybrid (task 13)
 
