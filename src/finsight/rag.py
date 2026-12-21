@@ -1,5 +1,6 @@
 """The basic RAG pipeline: hybrid search (D11, top 50) -> reranker (D13, task 10) -> top k -> answer with
-citations (D12).
+citations (D12). Since task 14, ``answer`` runs these steps as a LangGraph graph (finsight.graph, D16); this class
+holds the loaded components the graph's steps use.
 
     from finsight.rag import RagPipeline
     rag = RagPipeline.open_default()
@@ -45,5 +46,5 @@ class RagPipeline:
                doc_ids: list[str] | None = None, use_bm25: bool = True) -> Answer:
         if doc_ids is None:
             doc_ids = doc_ids_for(banks, years)
-        hits = self.retrieve(question, doc_ids=doc_ids, use_bm25=use_bm25)
-        return self.answerer.answer(question, hits)
+        from finsight.graph import run
+        return run(self, question, doc_ids=doc_ids, use_bm25=use_bm25)["answer"]
