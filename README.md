@@ -132,4 +132,4 @@ and keeps the best 10. It adds about 7.5 s per question on CPU; `--no-rerank` sk
 
 ## Evaluation results
 
-Not available yet. This section will hold the metrics table (faithfulness, answer relevancy, context precision and recall) and the configuration comparisons.
+Not available yet. This section will hold the metrics table (faithfulness, context precision and recall, answer correctness) and the configuration comparisons.
