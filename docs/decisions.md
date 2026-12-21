@@ -274,3 +274,24 @@ Chosen by the project owner on 2026-12-17. Measurements: `experiments/configs/RE
 - **bge-m3 stays** (Qwen3-Embedding-0.6B tied it, hit@10 0.87; bge-m3 is cheaper and has sparse vectors).
 - **BM25 stays in the hybrid for now**: dense-only + reranker was within noise of hybrid (hit@10 0.88 vs 0.86, hit@5
   0.73 vs 0.77).
+
+## D16. The pipeline runs as a LangGraph graph, a straight line with no retry loop (task 14)
+
+Decided with the project owner on 2026-12-17; built 2026-12-21. Code: `src/finsight/graph.py`. Check:
+`experiments/langgraph/RESULTS.md`.
+
+- **Graph:** `START -> retrieve -> generate -> END`. `retrieve` is the existing hybrid search + reranker
+  (`RagPipeline.retrieve`, D11/D13), `generate` the existing answerer with citations (D12). `RagPipeline.answer`,
+  `scripts/ask.py` and `scripts/evaluate.py` now run through the graph. Nothing about the answers changes.
+- **State** holds only what is known about one question: `question`, `doc_ids`, `use_bm25`, `hits`, `answer`. The
+  loaded indexes, reranker and answerer are passed as LangGraph runtime context, not state.
+- **No "grade, rewrite, search again" loop** (owner): extra LLM calls cannot fix an answer that is not in the reports
+  or a weak retriever. Every question is searched once and answered once.
+- **Task 15 adds one step in front** (`prepare_query`, D9): rewrite or translate the question into the reports'
+  language before the first search, and work out the bank and the report year. The year is the *data* year: a
+  question about 2022 must search the FY2023 report (prior-year column); filtering on report year 2022 finds no report.
+- **"I didn't find that" is a good answer** when the reports do not have the data (owner, 2026-12-17); the closest
+  available figure is a bonus, no longer required. Today's prompt already behaves this way. The D14 judge rubric
+  still asks for closest info on unanswerable items and should be aligned before the next judged run.
+- **Errors are not caught** in the graph: a failed search or API call raises instead of becoming a "not found" answer.
+- **Recursion limit 10 per run** (LangGraph's default in 1.3 is 10,007 steps), so a future loop bug stops early.

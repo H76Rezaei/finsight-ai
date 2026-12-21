@@ -6,17 +6,21 @@ FinSight AI answers questions about company annual reports. It cites the documen
 
 > **Status:** early development. Sections marked *planned* describe the target design. They are not implemented yet.
 
-## How a question is answered *(planned)*
+## How a question is answered
+
+The pipeline runs as a LangGraph graph (`src/finsight/graph.py`, decision D16):
 
 ```
-question
-  → hybrid retrieval (vector search + BM25, merged with Reciprocal Rank Fusion)
-  → reranker
-  → retrieval check ── weak? → rewrite query → retrieve again
-  → LLM answer from retrieved passages only, with citations (document, page)
-  → self-verification ── unsupported? → re-retrieve, or answer "not enough information"
-  → answer + sources + confidence
+START → retrieve → generate → END
+
+retrieve   hybrid search (bge-m3 vectors + BM25, merged with Reciprocal Rank Fusion), top 50
+           → reranker keeps the best 10
+generate   Claude Sonnet 5.5 answers from those 10 passages only, citing report and page;
+           says it did not find the answer when the passages don't contain it
 ```
+
+Each question is searched once and answered once; there is no retry loop. Planned next (task 15): a `prepare_query`
+step before `retrieve` that translates the question into the reports' language and picks the bank and report year.
 
 ## Roadmap
 
@@ -27,7 +31,7 @@ question
 | 3. Retrieval | Embeddings + vector DB, BM25, hybrid search | Planned |
 | 4. Generation | RAG answers with citations, reranker | Planned |
 | 5. Evaluation | Golden question set, RAGAS/DeepEval metrics, configuration comparisons | Planned |
-| 6. Agentic layer | LangGraph workflow, query rewriting, calculator tool, self-verification | Planned |
+| 6. Agentic layer | LangGraph workflow (done: task 14), query preparation, calculator tool | In progress |
 | 7. Application | FastAPI backend, Streamlit UI, Docker | Planned |
 | 8. Finalization | Tests, architecture diagram, results write-up, demo | Planned |
 
