@@ -95,6 +95,7 @@ def answer_stage(todo, path: Path, settings: dict, pipe: dict, ledger: CostLedge
     if not todo:
         return
     from finsight.generate import PRICES as ANSWER_PRICES
+    from finsight.graph import run
     from finsight.rag import RagPipeline
     rag = RagPipeline.open_default(pipe["variant"], reranker="bge" if pipe["rerank"] else None, embed=pipe["embed"])
     settings.update(answer_model=getattr(rag.answerer, "model", None), k=rag.k, rerank_depth=rag.rerank_depth,
@@ -104,9 +105,8 @@ def answer_stage(todo, path: Path, settings: dict, pipe: dict, ledger: CostLedge
         if ledger:
             ledger.check()
         t0 = time.perf_counter()
-        hits = rag.retrieve(q, doc_ids=docs, use_bm25=pipe["bm25"] and lang == "en")
-        retrieve_s = time.perf_counter() - t0
-        ans = rag.answerer.answer(q, hits)
+        ans = run(rag, q, doc_ids=docs, use_bm25=pipe["bm25"] and lang == "en")["answer"]  # LangGraph (D16)
+        retrieve_s = time.perf_counter() - t0 - ans.seconds  # whole run minus the LLM call
         if ledger and ans.input_tokens is not None:
             ledger.add(ans.input_tokens or 0, ans.output_tokens or 0, model=ans.model,
                        price=ANSWER_PRICES.get(ans.model, ANSWER_PRICES[rag.answerer.model]))
