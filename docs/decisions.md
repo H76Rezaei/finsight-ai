@@ -292,6 +292,7 @@ Decided with the project owner on 2026-12-17; built 2026-12-21. Code: `src/finsi
   question about 2022 must search the FY2023 report (prior-year column); filtering on report year 2022 finds no report.
 - **"I didn't find that" is a good answer** when the reports do not have the data (owner, 2026-12-17); the closest
   available figure is a bonus, no longer required. Today's prompt already behaves this way. The D14 judge rubric
-  still asks for closest info on unanswerable items and should be aligned before the next judged run.
+  (answer correctness, `src/finsight/judge.py`) was changed on 2026-12-21 to match: a clear "not found" is fully correct.
+  Judged runs before that date gave extra credit for closest info, so unanswerable scores are not strictly comparable.
 - **Errors are not caught** in the graph: a failed search or API call raises instead of becoming a "not found" answer.
 - **Recursion limit 10 per run** (LangGraph's default in 1.3 is 10,007 steps), so a future loop bug stops early.

@@ -46,9 +46,10 @@ CORRECTNESS_STEPS = [
     "Heavily penalize any fact that contradicts the reference answer. Penalize missing facts that the reference "
     "answer needs to answer the question (for comparisons: both values and the direction of change).",
     "Extra details that are not in the reference answer do not lower the score unless they contradict it.",
-    "If the reference answer says the information is not in the reports, the actual output is correct only if it "
-    "also says so; offering the closest available information, as the reference does, raises the score. Stating a "
-    "made-up value for the missing item is wrong.",
+    "If the reference answer says the information is not in the reports, the actual output is fully correct if it "
+    "clearly says it did not find that information (owner's rule, D16); it does not need to offer the closest "
+    "available information. If it does offer closer information, that information must not contradict the "
+    "reference. Stating a made-up value for the missing item is wrong.",
 ]
 
 KEY_ENV = {
