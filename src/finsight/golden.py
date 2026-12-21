@@ -131,3 +131,28 @@ def evidence_hit(item: GoldenItem, retrieved: Iterable[Page]) -> bool | None:
         return None
     got = set(retrieved)
     return all(g & got for g in item.evidence_groups())
+
+
+# --- which reports a golden question searches ---------------------------------------------------------------------
+
+def evidence_scope(item: GoldenItem) -> list[str] | None:
+    """The report(s) holding the evidence (tasks 9-14). This tells the search where the answer is, which a real
+    user's question does not; kept to compare with earlier runs."""
+    if item.evidence:
+        return sorted({d for g in item.evidence for d in g})
+    return bank_scope(item)
+
+
+def bank_scope(item: GoldenItem) -> list[str] | None:
+    """All reports of the bank(s) the question is about (task 15, D17): the app is deployed for one bank and searches
+    all of its reports, without knowing which report or year holds the answer. Banks come from the evidence (or, for
+    unanswerable questions, the closest-info pages); cross-bank questions search every report of each bank named.
+    None (= all reports) if no bank is known."""
+    from finsight.retrieval import doc_ids_for, load_reports
+    bank_of = {r.doc_id: r.bank for r in load_reports()}
+    groups = item.evidence or item.closest
+    banks = sorted({bank_of[d] for g in groups for d in g if d in bank_of})
+    return doc_ids_for(banks) if banks else None
+
+
+SCOPES = {"bank": bank_scope, "evidence": evidence_scope}

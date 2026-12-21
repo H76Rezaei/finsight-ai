@@ -19,9 +19,12 @@ Gemini judge), so --budget limits the total spend of all runs that use that file
 Both stages skip items already in the files, so a crashed run continues where it stopped, and the answers of one run
 can be judged again by another judge (--judge-tag keeps separate score files).
 
-Scope: like tasks 5-10, each question searches only the report(s) holding its evidence pages, standing in for the
-bank/year filter the task-15 rewrite step will extract. Unanswerable questions search all reports of the banks in
-their "closest" evidence, or every report if none. German questions run dense-only (D11).
+Scope (--scope, D17): "bank" (default since task 15) searches all reports of the question's bank, as the deployed app
+does; "evidence" searches only the report(s) holding the evidence pages (tasks 9-14, a hint a real user doesn't give).
+
+Query preparation (task 15): --prepare rewrites each question with Claude before searching (BM25 then stays on for
+German); --prepared FILE uses saved rewrites from scripts/prepare_questions.py instead of calling the API again.
+Without either, German questions run dense-only (D11).
 """
 
 from __future__ import annotations
@@ -41,10 +44,9 @@ from statistics import mean
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from finsight.golden import GoldenItem, evidence_hit, key_fact_score, load_golden  # noqa: E402
+from finsight.golden import SCOPES, GoldenItem, evidence_hit, evidence_scope, key_fact_score, load_golden  # noqa: E402
 from finsight.judge import METRICS, context_text, judge_case, make_case, make_judge, make_metrics  # noqa: E402
 from finsight.judge import CostLedger  # noqa: E402
-from finsight.retrieval import doc_ids_for, load_reports  # noqa: E402
 
 RUNS = ROOT / "eval" / "runs"
 SHORT = {"faithfulness": "faith", "answer_relevancy": "relev", "contextual_precision": "c_prec",
@@ -52,11 +54,15 @@ SHORT = {"faithfulness": "faith", "answer_relevancy": "relev", "contextual_preci
 
 
 def scope(item: GoldenItem) -> list[str] | None:
-    if item.evidence:
-        return sorted({d for g in item.evidence for d in g})
-    banks = {r.doc_id: r.bank for r in load_reports()}
-    closest = sorted({banks[d] for g in item.closest for d in g if d in banks})
-    return doc_ids_for(closest) if closest else None
+    """Evidence scope (tasks 9-14), kept for older experiment scripts; new runs default to --scope bank (D17)."""
+    return evidence_scope(item)
+
+
+def load_prepared(path: Path) -> dict:
+    """Saved rewrites (scripts/prepare_questions.py): question text -> PreparedQuery."""
+    from finsight.query_prep import PreparedQuery
+    rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    return {r["question"]: PreparedQuery(**{k: r[k] for k in PreparedQuery.__dataclass_fields__}) for r in rows}
 
 
 def jobs(items: list[GoldenItem], langs: list[str]) -> list[tuple[GoldenItem, str, str]]:
@@ -97,21 +103,32 @@ def answer_stage(todo, path: Path, settings: dict, pipe: dict, ledger: CostLedge
     from finsight.generate import PRICES as ANSWER_PRICES
     from finsight.graph import run
     from finsight.rag import RagPipeline
-    rag = RagPipeline.open_default(pipe["variant"], reranker="bge" if pipe["rerank"] else None, embed=pipe["embed"])
+    rag = RagPipeline.open_default(pipe["variant"], reranker="bge" if pipe["rerank"] else None, embed=pipe["embed"],
+                                   preparer="claude" if pipe.get("prepare") else None,
+                                   dense_on_rewrite=pipe.get("dense_on_rewrite", False))
     settings.update(answer_model=getattr(rag.answerer, "model", None), k=rag.k, rerank_depth=rag.rerank_depth,
                     reranker=type(rag.reranker).__name__ if rag.reranker else None)
+    saved = load_prepared(Path(pipe["prepared"])) if pipe.get("prepared") else {}
     for n, (it, lang, q) in enumerate(todo, 1):
-        docs = scope(it)
+        docs = SCOPES[pipe.get("scope", "evidence")](it)
         if ledger:
             ledger.check()
+        prepared = saved.get(q)
+        if pipe.get("prepared") and prepared is None:
+            sys.exit(f"no saved rewrite for {it.id} {lang} in {pipe['prepared']}")
         t0 = time.perf_counter()
-        ans = run(rag, q, doc_ids=docs, use_bm25=pipe["bm25"] and lang == "en")["answer"]  # LangGraph (D16)
-        retrieve_s = time.perf_counter() - t0 - ans.seconds  # whole run minus the LLM call
+        state = run(rag, q, doc_ids=docs, use_bm25=pipe["bm25"] and lang == "en", prepared=prepared)  # LangGraph
+        ans, prep = state["answer"], state.get("prepared")
+        retrieve_s = time.perf_counter() - t0 - ans.seconds - (prep.seconds if prep and not prepared else 0)
         if ledger and ans.input_tokens is not None:
             ledger.add(ans.input_tokens or 0, ans.output_tokens or 0, model=ans.model,
                        price=ANSWER_PRICES.get(ans.model, ANSWER_PRICES[rag.answerer.model]))
+        if ledger and prep and not prepared:
+            ledger.add(prep.input_tokens, prep.output_tokens, model=prep.model,
+                       price=ANSWER_PRICES.get(prep.model, ANSWER_PRICES[rag.answerer.model]))
         append(path, {
             "id": it.id, "lang": lang, "type": it.type, "question": q, "docs": docs,
+            "prepared": prep.to_dict() if prep else None,
             "answer": ans.raw_text or ans.text, "answer_marked": ans.text, "found": ans.found,
             "citations": [{"marker": c.marker, "doc_id": c.doc_id, "page": c.page, "quote": c.quote}
                           for c in ans.sources()],
@@ -204,6 +221,10 @@ def main() -> None:
     ap.add_argument("--no-bm25", action="store_true", help="dense search only")
     ap.add_argument("--no-rerank", action="store_true", help="hybrid order only, no reranker")
     ap.add_argument("--subset", help="JSON file with [id, lang] pairs: only these items")
+    ap.add_argument("--scope", choices=sorted(SCOPES), default="bank", help="reports each question searches (D17)")
+    ap.add_argument("--prepare", action="store_true", help="rewrite questions with Claude first (task 15)")
+    ap.add_argument("--prepared", help="saved rewrites (JSONL from scripts/prepare_questions.py)")
+    ap.add_argument("--dense-on-rewrite", action="store_true", help="vector search + reranker use the rewrite too")
     ap.add_argument("--ledger", help="cost file shared across runs; counts Claude answers and Gemini judging "
                     "against --budget together")
     args = ap.parse_args()
@@ -213,7 +234,9 @@ def main() -> None:
     if args.subset:
         keep = {tuple(x) for x in json.loads(Path(args.subset).read_text())}
         todo = [j for j in todo if (j[0].id, j[1]) in keep]
-    pipe = {"variant": args.variant, "embed": args.embed, "bm25": not args.no_bm25, "rerank": not args.no_rerank}
+    pipe = {"variant": args.variant, "embed": args.embed, "bm25": not args.no_bm25, "rerank": not args.no_rerank,
+            "scope": args.scope, "prepare": args.prepare or bool(args.prepared), "prepared": args.prepared,
+            "dense_on_rewrite": args.dense_on_rewrite}
     ledger_path = Path(args.ledger) if args.ledger else None
     ledger = None
     if ledger_path:
@@ -228,11 +251,14 @@ def main() -> None:
     settings_path = run / "settings.json"
     settings = json.loads(settings_path.read_text()) if settings_path.exists() else {
         "created": datetime.now().isoformat(timespec="seconds"), "git_commit": git_commit(),
-        "pipeline": (f"{'hybrid BM25+' if pipe['bm25'] else 'dense '}{pipe['embed']}"
+        "pipeline": (f"{'prepare_query (Claude, D17) -> ' if pipe['prepare'] else ''}"
+                     f"{'hybrid BM25+' if pipe['bm25'] else 'dense '}{pipe['embed']}"
                      f"{' RRF (D11)' if pipe['bm25'] else ''}"
                      f"{' -> bge-reranker-v2-m3 (D13)' if pipe['rerank'] else ''} -> Claude citations answerer (D12)"),
         "chunks": args.variant, "pipe": pipe, "subset": args.subset, "note": args.note}
-    if settings.get("pipe", pipe) != pipe:
+    old_pipe = {"scope": "evidence", "prepare": False, "prepared": None, "dense_on_rewrite": False,
+                **settings.get("pipe", pipe)}  # runs before task 15 had no such keys
+    if old_pipe != pipe:
         sys.exit(f"run {run.name} was made with {settings['pipe']}, not {pipe}")
 
     answer_stage(todo, run / "answers.jsonl", settings, pipe, ledger)
