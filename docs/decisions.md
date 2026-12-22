@@ -301,3 +301,20 @@ Decided with the project owner on 2026-12-17; built 2026-12-21. Code: `src/finsi
   Judged runs before that date gave extra credit for closest info, so unanswerable scores are not strictly comparable.
 - **Errors are not caught** in the graph: a failed search or API call raises instead of becoming a "not found" answer.
 - **Recursion limit 10 per run** (LangGraph's default in 1.3 is 10,007 steps), so a future loop bug stops early.
+
+## D18. HTTP API: status label instead of a confidence number; failures are never "not found" (task 20)
+
+Status label chosen by the project owner on 2026-12-22; the rest is the design built with it. Code: `src/finsight/api.py`,
+started with `scripts/serve.py`.
+
+- **`POST /ask`** takes only `{"question": ...}`. The bank is a setting (`FINSIGHT_BANK`); every question searches all of
+  that bank's reports. A request that names a bank or report is rejected.
+- **Confidence = `status`:** `answered` (at least one citation), `not_found` (the model says the reports don't contain
+  it), `unsupported` (text without any citation). No percentage or score, because none has been measured to predict
+  correct answers. Limit: `answered` does not mean correct or complete.
+- **A failed service is an error, not an answer:** 422 bad question, 502 LLM call failed or refused, 500 search or our
+  own code, including a search that returns no passages (a bank's own reports always give some, so the index is wrong).
+  Error details go to the log only.
+- **Loaded once, one question at a time:** indexes and models load at startup; a lock queues questions, because the models
+  use all CPU cores and the in-process Qdrant folder allows one process. Not suitable for many simultaneous users.
+- **No login or rate limit.** The server listens on this computer only by default (127.0.0.1).

@@ -32,7 +32,7 @@ step before `retrieve` that translates the question into the reports' language a
 | 4. Generation | RAG answers with citations, reranker | Planned |
 | 5. Evaluation | Golden question set, RAGAS/DeepEval metrics, configuration comparisons | Planned |
 | 6. Agentic layer | LangGraph workflow (done: task 14), query preparation, calculator tool | In progress |
-| 7. Application | FastAPI backend, Streamlit UI, Docker | Planned |
+| 7. Application | FastAPI backend (built; not yet run with real Claude answers), Streamlit UI, Docker | In progress |
 | 8. Finalization | Tests, architecture diagram, results write-up, demo | Planned |
 
 ## Project structure
@@ -129,6 +129,30 @@ name because hosted Claude Code sessions reserve the `ANTHROPIC_*` names. Reques
 Before the answer step, a reranker (`BAAI/bge-reranker-v2-m3`, decision D13) re-sorts the top 50 search results
 and keeps the best 10. It adds about 7.5 s per question on CPU; `--no-rerank` skips it. Measurements:
 `experiments/rerank/RESULTS.md`.
+
+### HTTP API
+
+With the indexes and the API key in place, start the server for one bank (`Commerzbank`, `Deutsche Bank`, `ING Groep` or
+`DZ BANK Group`; decision D18):
+
+```bash
+python scripts/serve.py --bank Commerzbank     # or set FINSIGHT_BANK
+```
+
+Open `http://127.0.0.1:8000/docs` to try it in the browser, or send a question:
+
+```bash
+curl -X POST http://127.0.0.1:8000/ask -H "Content-Type: application/json" \
+     -d '{"question": "What was the CET1 ratio at the end of 2024?"}'
+```
+
+The reply has `answer` (with [n] markers), `status` (`answered`, `not_found` or `unsupported`) and `sources` (report, year,
+PDF page, exact quotes). `answered` means at least one source is cited, not that the answer is guaranteed correct.
+Failures are HTTP errors (422, 502, 500), never a "not found" answer. `GET /health` replies once everything is loaded.
+Questions are handled one at a time, and there is no login.
+
+Tested with a fake answerer, and with the real search on a live server. Real Claude answers through the API have not been
+tested yet.
 
 ## Evaluation results
 
