@@ -11,3 +11,6 @@ anthropic>=2.20  # Claude API for answer generation with citations (task 9, deci
 deepeval>=4.3  # LLM-judge metrics: faithfulness, answer relevancy, contextual precision/recall, GEval correctness (task 12, D14)
 google-genai>=1.0  # Gemini as the DeepEval judge (task 12, D14)
 langgraph>=1.3  # the pipeline as a graph: START -> retrieve -> generate -> END (task 14, D16)
+fastapi>=0.115  # HTTP API: POST /ask, GET /health (task 20, D18)
+uvicorn>=0.30  # server that runs the API (task 20)
+httpx>=0.27  # needed by FastAPI's TestClient (tests only)
